@@ -1,9 +1,2 @@
 .venv
 *.lock
-*.png
-*.jpg
-*.jpeg
-*.gif
-*.bmp
-*.tiff
-*.log

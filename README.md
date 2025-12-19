@@ -57,7 +57,7 @@ The app will launch in your browser at `http://localhost:7860`.
 ## Sample Output
 
 Here is a glimpse of how the tool looks
-![alt text](demo_screenshot.png)
+![Demo Screenshot](demo_screenshot.png)
 
 ## Deployment
 

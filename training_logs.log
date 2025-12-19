@@ -1,0 +1,4822 @@
+Streaming output truncated to the last 5000 lines.
+Step 100050 | Loss: 0.144773
+Step 100060 | Loss: 0.223346
+Step 100070 | Loss: 0.158809
+Step 100080 | Loss: 0.395959
+Step 100090 | Loss: 0.264935
+Step 100100 | Loss: 0.156220 | LR: 2.767183e-04 | Time: 16336.4s
+Step 100110 | Loss: 0.420543
+Step 100120 | Loss: 0.371699
+Step 100130 | Loss: 0.220142
+Step 100140 | Loss: 0.181384
+Step 100150 | Loss: 0.259291
+Step 100160 | Loss: 0.335041
+Step 100170 | Loss: 0.380155
+Step 100180 | Loss: 0.172413
+Step 100190 | Loss: 0.403766
+Step 100200 | Loss: 0.234242 | LR: 2.758236e-04 | Time: 16352.7s
+Step 100210 | Loss: 0.221582
+Step 100220 | Loss: 0.174090
+Step 100230 | Loss: 0.518754
+Step 100240 | Loss: 0.192512
+Step 100250 | Loss: 0.314141
+Step 100260 | Loss: 0.297782
+Step 100270 | Loss: 0.335220
+Step 100280 | Loss: 0.279845
+Step 100290 | Loss: 0.260627
+Step 100300 | Loss: 0.327974 | LR: 2.749292e-04 | Time: 16368.9s
+Step 100310 | Loss: 0.361522
+Step 100320 | Loss: 0.338231
+Step 100330 | Loss: 0.350098
+Step 100340 | Loss: 0.230397
+Step 100350 | Loss: 0.251298
+Step 100360 | Loss: 0.183016
+Step 100370 | Loss: 0.258671
+Step 100380 | Loss: 0.246671
+Step 100390 | Loss: 0.210368
+Step 100400 | Loss: 0.201932 | LR: 2.740349e-04 | Time: 16385.3s
+Step 100410 | Loss: 0.275206
+Step 100420 | Loss: 0.122167
+Step 100430 | Loss: 0.148496
+Step 100440 | Loss: 0.156048
+Step 100450 | Loss: 0.164545
+Step 100460 | Loss: 0.173751
+Step 100470 | Loss: 0.281205
+Step 100480 | Loss: 0.325947
+Step 100490 | Loss: 0.256854
+Step 100500 | Loss: 0.275145 | LR: 2.731409e-04 | Time: 16401.6s
+Step 100510 | Loss: 0.257305
+Step 100520 | Loss: 0.192526
+Step 100530 | Loss: 0.362082
+Step 100540 | Loss: 0.217537
+Step 100550 | Loss: 0.206998
+Step 100560 | Loss: 0.218004
+Step 100570 | Loss: 0.161736
+Step 100580 | Loss: 0.400717
+Step 100590 | Loss: 0.225855
+Step 100600 | Loss: 0.128448 | LR: 2.722471e-04 | Time: 16417.8s
+Step 100610 | Loss: 0.152712
+Step 100620 | Loss: 0.272587
+Step 100630 | Loss: 0.313852
+Step 100640 | Loss: 0.230322
+Step 100650 | Loss: 0.296483
+Step 100660 | Loss: 0.212977
+Step 100670 | Loss: 0.279570
+Step 100680 | Loss: 0.182284
+Step 100690 | Loss: 0.264567
+Step 100700 | Loss: 0.269011 | LR: 2.713536e-04 | Time: 16434.2s
+Step 100710 | Loss: 0.145366
+Step 100720 | Loss: 0.202657
+Step 100730 | Loss: 0.144348
+Step 100740 | Loss: 0.398919
+Step 100750 | Loss: 0.255666
+Step 100760 | Loss: 0.154006
+Step 100770 | Loss: 0.461553
+Step 100780 | Loss: 0.356859
+Step 100790 | Loss: 0.192671
+Step 100800 | Loss: 0.204417 | LR: 2.704603e-04 | Time: 16450.5s
+Step 100810 | Loss: 0.243672
+Step 100820 | Loss: 0.307137
+Step 100830 | Loss: 0.371358
+Step 100840 | Loss: 0.167176
+Step 100850 | Loss: 0.406723
+Step 100860 | Loss: 0.214735
+Step 100870 | Loss: 0.197157
+Step 100880 | Loss: 0.172943
+Step 100890 | Loss: 0.511839
+Step 100900 | Loss: 0.237148 | LR: 2.695673e-04 | Time: 16466.9s
+Step 100910 | Loss: 0.291310
+Step 100920 | Loss: 0.257057
+Step 100930 | Loss: 0.305345
+Step 100940 | Loss: 0.311615
+Step 100950 | Loss: 0.211455
+Step 100960 | Loss: 0.341360
+Step 100970 | Loss: 0.393454
+Step 100980 | Loss: 0.340329
+Step 100990 | Loss: 0.326664
+Step 101000 | Loss: 0.221924 | LR: 2.686746e-04 | Time: 16483.3s
+Step 101010 | Loss: 0.240846
+Step 101020 | Loss: 0.178294
+Step 101030 | Loss: 0.206238
+Step 101040 | Loss: 0.252388
+Step 101050 | Loss: 0.209619
+Step 101060 | Loss: 0.210552
+Step 101070 | Loss: 0.225626
+Step 101080 | Loss: 0.152379
+Step 101090 | Loss: 0.179495
+Step 101100 | Loss: 0.163891 | LR: 2.677821e-04 | Time: 16499.6s
+Step 101110 | Loss: 0.200316
+Step 101120 | Loss: 0.190046
+Step 101130 | Loss: 0.268577
+Step 101140 | Loss: 0.268779
+Step 101150 | Loss: 0.252457
+Step 101160 | Loss: 0.292245
+Step 101170 | Loss: 0.227156
+Step 101180 | Loss: 0.181720
+Step 101190 | Loss: 0.400882
+Step 101200 | Loss: 0.195514 | LR: 2.668900e-04 | Time: 16515.8s
+Step 101210 | Loss: 0.202324
+Step 101220 | Loss: 0.190774
+Step 101230 | Loss: 0.172751
+Step 101240 | Loss: 0.404979
+Step 101250 | Loss: 0.254377
+Step 101260 | Loss: 0.143558
+Step 101270 | Loss: 0.165240
+Step 101280 | Loss: 0.288216
+Step 101290 | Loss: 0.329042
+Step 101300 | Loss: 0.248239 | LR: 2.659981e-04 | Time: 16532.1s
+Step 101310 | Loss: 0.304710
+Step 101320 | Loss: 0.202357
+Step 101330 | Loss: 0.264969
+Step 101340 | Loss: 0.176990
+Step 101350 | Loss: 0.237007
+Step 101360 | Loss: 0.302042
+Step 101370 | Loss: 0.148291
+Step 101380 | Loss: 0.202265
+Step 101390 | Loss: 0.169289
+Step 101400 | Loss: 0.360390 | LR: 2.651066e-04 | Time: 16548.4s
+Step 101410 | Loss: 0.214744
+Step 101420 | Loss: 0.140827
+Step 101430 | Loss: 0.402751
+Step 101440 | Loss: 0.369839
+Step 101450 | Loss: 0.199921
+Step 101460 | Loss: 0.182175
+Step 101470 | Loss: 0.204904
+Step 101480 | Loss: 0.323646
+Step 101490 | Loss: 0.377009
+Step 101500 | Loss: 0.190682 | LR: 2.642153e-04 | Time: 16564.8s
+Step 101510 | Loss: 0.396963
+Step 101520 | Loss: 0.227048
+Step 101530 | Loss: 0.166318
+Step 101540 | Loss: 0.163745
+Step 101550 | Loss: 0.440395
+Step 101560 | Loss: 0.234246
+Step 101570 | Loss: 0.302419
+Step 101580 | Loss: 0.218278
+Step 101590 | Loss: 0.320715
+Step 101600 | Loss: 0.350677 | LR: 2.633244e-04 | Time: 16581.1s
+Step 101610 | Loss: 0.166081
+Step 101620 | Loss: 0.329821
+Step 101630 | Loss: 0.348647
+Step 101640 | Loss: 0.309838
+Step 101650 | Loss: 0.324785
+Step 101660 | Loss: 0.216900
+Step 101670 | Loss: 0.248451
+Step 101680 | Loss: 0.223489
+Step 101690 | Loss: 0.193921
+Step 101700 | Loss: 0.262692 | LR: 2.624338e-04 | Time: 16597.5s
+Step 101710 | Loss: 0.231986
+Step 101720 | Loss: 0.165514
+Step 101730 | Loss: 0.264016
+Step 101740 | Loss: 0.137746
+Step 101750 | Loss: 0.172879
+Step 101760 | Loss: 0.148728
+Step 101770 | Loss: 0.176884
+Step 101780 | Loss: 0.194444
+Step 101790 | Loss: 0.236639
+Step 101800 | Loss: 0.292610 | LR: 2.615435e-04 | Time: 16613.8s
+Step 101810 | Loss: 0.197569
+Step 101820 | Loss: 0.293255
+Step 101830 | Loss: 0.208289
+Step 101840 | Loss: 0.173828
+Step 101850 | Loss: 0.362412
+Step 101860 | Loss: 0.231551
+Step 101870 | Loss: 0.202648
+Step 101880 | Loss: 0.187054
+Step 101890 | Loss: 0.151384
+Step 101900 | Loss: 0.435587 | LR: 2.606536e-04 | Time: 16630.0s
+Step 101910 | Loss: 0.257075
+Step 101920 | Loss: 0.150590
+Step 101930 | Loss: 0.191617
+Step 101940 | Loss: 0.299674
+Step 101950 | Loss: 0.309241
+Step 101960 | Loss: 0.237265
+Step 101970 | Loss: 0.221956
+Step 101980 | Loss: 0.212705
+Step 101990 | Loss: 0.280068
+Step 102000 | Loss: 0.160989 | LR: 2.597640e-04 | Time: 16646.3s
+Step 102010 | Loss: 0.242754
+Step 102020 | Loss: 0.344315
+Step 102030 | Loss: 0.120912
+Step 102040 | Loss: 0.204422
+Step 102050 | Loss: 0.162172
+Step 102060 | Loss: 0.356371
+Step 102070 | Loss: 0.239377
+Step 102080 | Loss: 0.133356
+Step 102090 | Loss: 0.413232
+Step 102100 | Loss: 0.368652 | LR: 2.588748e-04 | Time: 16662.6s
+Step 102110 | Loss: 0.182349
+Step 102120 | Loss: 0.164645
+Step 102130 | Loss: 0.204207
+Step 102140 | Loss: 0.333238
+Step 102150 | Loss: 0.356203
+Step 102160 | Loss: 0.218641
+Step 102170 | Loss: 0.410290
+Step 102180 | Loss: 0.216801
+Step 102190 | Loss: 0.167177
+Step 102200 | Loss: 0.168183 | LR: 2.579860e-04 | Time: 16679.0s
+Step 102210 | Loss: 0.473595
+Step 102220 | Loss: 0.197122
+Step 102230 | Loss: 0.285626
+Step 102240 | Loss: 0.245473
+Step 102250 | Loss: 0.326212
+Step 102260 | Loss: 0.339416
+Step 102270 | Loss: 0.239641
+Step 102280 | Loss: 0.287941
+Step 102290 | Loss: 0.301125
+Step 102300 | Loss: 0.292268 | LR: 2.570975e-04 | Time: 16695.4s
+Step 102310 | Loss: 0.333531
+Step 102320 | Loss: 0.232932
+Step 102330 | Loss: 0.244639
+Step 102340 | Loss: 0.204935
+Step 102350 | Loss: 0.211680
+Step 102360 | Loss: 0.283328
+Step 102370 | Loss: 0.198577
+Step 102380 | Loss: 0.155715
+Step 102390 | Loss: 0.216023
+Step 102400 | Loss: 0.139352 | LR: 2.562095e-04 | Time: 16711.8s
+Step 102410 | Loss: 0.159283
+Step 102420 | Loss: 0.151940
+Step 102430 | Loss: 0.143295
+Step 102440 | Loss: 0.193902
+Step 102450 | Loss: 0.221370
+Step 102460 | Loss: 0.295296
+Step 102470 | Loss: 0.197984
+Step 102480 | Loss: 0.279602
+Step 102490 | Loss: 0.201933
+Step 102500 | Loss: 0.203679 | LR: 2.553218e-04 | Time: 16728.2s
+Step 102510 | Loss: 0.380866
+Step 102520 | Loss: 0.171078
+Step 102530 | Loss: 0.185144
+Step 102540 | Loss: 0.172158
+Step 102550 | Loss: 0.149295
+Step 102560 | Loss: 0.382090
+Step 102570 | Loss: 0.331531
+Step 102580 | Loss: 0.145242
+Step 102590 | Loss: 0.158091
+Step 102600 | Loss: 0.260568 | LR: 2.544345e-04 | Time: 16744.5s
+Step 102610 | Loss: 0.290896
+Step 102620 | Loss: 0.190731
+Step 102630 | Loss: 0.198301
+Step 102640 | Loss: 0.191064
+Step 102650 | Loss: 0.268071
+Step 102660 | Loss: 0.173774
+Step 102670 | Loss: 0.232883
+Step 102680 | Loss: 0.289123
+Step 102690 | Loss: 0.125013
+Step 102700 | Loss: 0.185015 | LR: 2.535476e-04 | Time: 16760.8s
+Step 102710 | Loss: 0.161332
+Step 102720 | Loss: 0.334051
+Step 102730 | Loss: 0.226844
+Step 102740 | Loss: 0.177664
+Step 102750 | Loss: 0.400096
+Step 102760 | Loss: 0.333849
+Step 102770 | Loss: 0.202077
+Step 102780 | Loss: 0.213584
+Step 102790 | Loss: 0.220808
+Step 102800 | Loss: 0.323498 | LR: 2.526612e-04 | Time: 16777.2s
+Step 102810 | Loss: 0.356231
+Step 102820 | Loss: 0.200505
+Step 102830 | Loss: 0.401103
+Step 102840 | Loss: 0.194705
+Step 102850 | Loss: 0.170340
+Step 102860 | Loss: 0.183245
+Step 102870 | Loss: 0.474417
+Step 102880 | Loss: 0.198635
+Step 102890 | Loss: 0.302898
+Step 102900 | Loss: 0.201062 | LR: 2.517751e-04 | Time: 16793.4s
+Step 102910 | Loss: 0.292906
+Step 102920 | Loss: 0.296582
+Step 102930 | Loss: 0.176523
+Step 102940 | Loss: 0.304928
+Step 102950 | Loss: 0.281616
+Step 102960 | Loss: 0.273355
+Step 102970 | Loss: 0.322181
+Step 102980 | Loss: 0.213929
+Step 102990 | Loss: 0.222784
+Step 103000 | Loss: 0.182408 | LR: 2.508895e-04 | Time: 16809.6s
+Step 103010 | Loss: 0.203461
+Step 103020 | Loss: 0.210774
+Step 103030 | Loss: 0.202412
+Step 103040 | Loss: 0.163811
+Step 103050 | Loss: 0.219525
+Step 103060 | Loss: 0.109327
+Step 103070 | Loss: 0.141876
+Step 103080 | Loss: 0.113701
+Step 103090 | Loss: 0.156737
+Step 103100 | Loss: 0.195300 | LR: 2.500044e-04 | Time: 16826.0s
+Step 103110 | Loss: 0.259539
+Step 103120 | Loss: 0.295619
+Step 103130 | Loss: 0.227873
+Step 103140 | Loss: 0.206399
+Step 103150 | Loss: 0.245536
+Step 103160 | Loss: 0.195253
+Step 103170 | Loss: 0.355128
+Step 103180 | Loss: 0.178567
+Step 103190 | Loss: 0.170526
+Step 103200 | Loss: 0.150642 | LR: 2.491197e-04 | Time: 16842.4s
+Step 103210 | Loss: 0.155082
+Step 103220 | Loss: 0.334687
+Step 103230 | Loss: 0.333300
+Step 103240 | Loss: 0.153828
+Step 103250 | Loss: 0.128134
+Step 103260 | Loss: 0.239762
+Step 103270 | Loss: 0.351632
+Step 103280 | Loss: 0.159676
+Step 103290 | Loss: 0.193368
+Step 103300 | Loss: 0.185548 | LR: 2.482354e-04 | Time: 16858.6s
+Step 103310 | Loss: 0.257072
+Step 103320 | Loss: 0.178867
+Step 103330 | Loss: 0.260675
+Step 103340 | Loss: 0.264379
+Step 103350 | Loss: 0.110992
+Step 103360 | Loss: 0.207243
+Step 103370 | Loss: 0.150342
+Step 103380 | Loss: 0.345830
+Step 103390 | Loss: 0.256574
+Step 103400 | Loss: 0.212363 | LR: 2.473516e-04 | Time: 16875.0s
+Step 103410 | Loss: 0.333760
+Step 103420 | Loss: 0.320050
+Step 103430 | Loss: 0.163829
+Step 103440 | Loss: 0.210889
+Step 103450 | Loss: 0.214666
+Step 103460 | Loss: 0.320447
+Step 103470 | Loss: 0.374929
+Step 103480 | Loss: 0.175988
+Step 103490 | Loss: 0.385313
+Step 103500 | Loss: 0.199309 | LR: 2.464683e-04 | Time: 16891.3s
+Step 103510 | Loss: 0.189919
+Step 103520 | Loss: 0.148166
+Step 103530 | Loss: 0.430093
+Step 103540 | Loss: 0.183872
+Step 103550 | Loss: 0.291914
+Step 103560 | Loss: 0.225955
+Step 103570 | Loss: 0.286947
+Step 103580 | Loss: 0.258405
+Step 103590 | Loss: 0.151168
+Step 103600 | Loss: 0.300884 | LR: 2.455854e-04 | Time: 16907.5s
+Step 103610 | Loss: 0.279232
+Step 103620 | Loss: 0.265680
+Step 103630 | Loss: 0.301685
+Step 103640 | Loss: 0.207171
+Step 103650 | Loss: 0.222535
+Step 103660 | Loss: 0.187872
+Step 103670 | Loss: 0.192692
+Step 103680 | Loss: 0.214368
+Step 103690 | Loss: 0.221225
+Step 103700 | Loss: 0.179776 | LR: 2.447031e-04 | Time: 16923.9s
+Step 103710 | Loss: 0.236777
+Step 103720 | Loss: 0.132240
+Step 103730 | Loss: 0.174570
+Step 103740 | Loss: 0.114864
+Step 103750 | Loss: 0.150029
+Step 103760 | Loss: 0.175258
+Step 103770 | Loss: 0.281048
+Step 103780 | Loss: 0.279802
+Step 103790 | Loss: 0.197226
+Step 103800 | Loss: 0.214507 | LR: 2.438212e-04 | Time: 16940.2s
+Step 103810 | Loss: 0.204616
+Step 103820 | Loss: 0.127336
+Step 103830 | Loss: 0.386482
+Step 103840 | Loss: 0.154140
+Step 103850 | Loss: 0.194382
+Step 103860 | Loss: 0.159184
+Step 103870 | Loss: 0.124224
+Step 103880 | Loss: 0.301003
+Step 103890 | Loss: 0.247047
+Step 103900 | Loss: 0.159612 | LR: 2.429399e-04 | Time: 16956.5s
+Step 103910 | Loss: 0.178657
+Step 103920 | Loss: 0.215473
+Step 103930 | Loss: 0.312243
+Step 103940 | Loss: 0.187390
+Step 103950 | Loss: 0.216417
+Step 103960 | Loss: 0.176075
+Step 103970 | Loss: 0.259068
+Step 103980 | Loss: 0.154995
+Step 103990 | Loss: 0.222284
+Step 104000 | Loss: 0.296277 | LR: 2.420590e-04 | Time: 16972.7s
+Step 104010 | Loss: 0.095139
+Step 104020 | Loss: 0.169096
+Step 104030 | Loss: 0.114553
+Step 104040 | Loss: 0.339540
+Step 104050 | Loss: 0.231454
+Step 104060 | Loss: 0.142131
+Step 104070 | Loss: 0.351322
+Step 104080 | Loss: 0.377740
+Step 104090 | Loss: 0.172136
+Step 104100 | Loss: 0.182109 | LR: 2.411787e-04 | Time: 16989.1s
+Step 104110 | Loss: 0.172303
+Step 104120 | Loss: 0.290098
+Step 104130 | Loss: 0.314670
+Step 104140 | Loss: 0.183708
+Step 104150 | Loss: 0.354051
+Step 104160 | Loss: 0.207699
+Step 104170 | Loss: 0.158292
+Step 104180 | Loss: 0.181036
+Step 104190 | Loss: 0.390919
+Step 104200 | Loss: 0.197462 | LR: 2.402989e-04 | Time: 17005.3s
+Step 104210 | Loss: 0.282956
+Step 104220 | Loss: 0.230213
+Step 104230 | Loss: 0.303908
+Step 104240 | Loss: 0.263827
+Step 104250 | Loss: 0.167609
+Step 104260 | Loss: 0.286707
+Step 104270 | Loss: 0.248092
+Step 104280 | Loss: 0.280492
+Step 104290 | Loss: 0.327026
+Step 104300 | Loss: 0.212498 | LR: 2.394196e-04 | Time: 17021.6s
+Step 104310 | Loss: 0.207742
+Step 104320 | Loss: 0.156728
+Step 104330 | Loss: 0.200970
+Step 104340 | Loss: 0.262811
+Step 104350 | Loss: 0.185270
+Step 104360 | Loss: 0.164319
+Step 104370 | Loss: 0.260096
+Step 104380 | Loss: 0.155368
+Step 104390 | Loss: 0.166976
+Step 104400 | Loss: 0.138961 | LR: 2.385409e-04 | Time: 17037.9s
+Step 104410 | Loss: 0.164711
+Step 104420 | Loss: 0.156538
+Step 104430 | Loss: 0.275524
+Step 104440 | Loss: 0.253308
+Step 104450 | Loss: 0.196144
+Step 104460 | Loss: 0.191448
+Step 104470 | Loss: 0.228959
+Step 104480 | Loss: 0.164234
+Step 104490 | Loss: 0.310555
+Step 104500 | Loss: 0.171496 | LR: 2.376627e-04 | Time: 17054.2s
+Step 104510 | Loss: 0.213679
+Step 104520 | Loss: 0.165203
+Step 104530 | Loss: 0.153034
+Step 104540 | Loss: 0.269626
+Step 104550 | Loss: 0.290268
+Step 104560 | Loss: 0.137531
+Step 104570 | Loss: 0.131619
+Step 104580 | Loss: 0.250223
+Step 104590 | Loss: 0.267550
+Step 104600 | Loss: 0.171544 | LR: 2.367851e-04 | Time: 17070.6s
+Step 104610 | Loss: 0.196657
+Step 104620 | Loss: 0.194433
+Step 104630 | Loss: 0.242707
+Step 104640 | Loss: 0.185132
+Step 104650 | Loss: 0.209905
+Step 104660 | Loss: 0.372397
+Step 104670 | Loss: 0.074709
+Step 104680 | Loss: 0.165434
+Step 104690 | Loss: 0.143119
+Step 104700 | Loss: 0.329609 | LR: 2.359081e-04 | Time: 17086.9s
+Step 104710 | Loss: 0.228994
+Step 104720 | Loss: 0.168634
+Step 104730 | Loss: 0.317564
+Step 104740 | Loss: 0.350654
+Step 104750 | Loss: 0.170050
+Step 104760 | Loss: 0.187041
+Step 104770 | Loss: 0.166156
+Step 104780 | Loss: 0.266628
+Step 104790 | Loss: 0.312446
+Step 104800 | Loss: 0.173312 | LR: 2.350316e-04 | Time: 17103.2s
+Step 104810 | Loss: 0.332730
+Step 104820 | Loss: 0.211230
+Step 104830 | Loss: 0.195838
+Step 104840 | Loss: 0.172002
+Step 104850 | Loss: 0.427136
+Step 104860 | Loss: 0.219944
+Step 104870 | Loss: 0.277456
+Step 104880 | Loss: 0.228146
+Step 104890 | Loss: 0.290876
+Step 104900 | Loss: 0.264408 | LR: 2.341557e-04 | Time: 17119.5s
+Step 104910 | Loss: 0.156408
+Step 104920 | Loss: 0.314836
+Step 104930 | Loss: 0.328739
+Step 104940 | Loss: 0.269375
+Step 104950 | Loss: 0.273324
+Step 104960 | Loss: 0.179846
+Step 104970 | Loss: 0.257941
+Step 104980 | Loss: 0.193883
+Step 104990 | Loss: 0.142965
+Step 105000 | Loss: 0.210534 | LR: 2.332804e-04 | Time: 17135.9s
+Step 105010 | Loss: 0.163007
+Step 105020 | Loss: 0.122190
+Step 105030 | Loss: 0.243542
+Step 105040 | Loss: 0.169802
+Step 105050 | Loss: 0.171528
+Step 105060 | Loss: 0.141409
+Step 105070 | Loss: 0.149036
+Step 105080 | Loss: 0.166835
+Step 105090 | Loss: 0.260556
+Step 105100 | Loss: 0.231802 | LR: 2.324057e-04 | Time: 17152.3s
+Step 105110 | Loss: 0.179357
+Step 105120 | Loss: 0.262461
+Step 105130 | Loss: 0.197411
+Step 105140 | Loss: 0.138107
+Step 105150 | Loss: 0.330746
+Step 105160 | Loss: 0.175699
+Step 105170 | Loss: 0.202739
+Step 105180 | Loss: 0.162324
+Step 105190 | Loss: 0.119104
+Step 105200 | Loss: 0.330480 | LR: 2.315316e-04 | Time: 17168.7s
+Step 105210 | Loss: 0.264202
+Step 105220 | Loss: 0.132737
+Step 105230 | Loss: 0.127902
+Step 105240 | Loss: 0.244616
+Step 105250 | Loss: 0.275760
+Step 105260 | Loss: 0.146150
+Step 105270 | Loss: 0.228556
+Step 105280 | Loss: 0.186784
+Step 105290 | Loss: 0.232811
+Step 105300 | Loss: 0.145949 | LR: 2.306581e-04 | Time: 17185.0s
+Step 105310 | Loss: 0.215843
+Step 105320 | Loss: 0.322147
+Step 105330 | Loss: 0.084729
+Step 105340 | Loss: 0.183341
+Step 105350 | Loss: 0.170808
+Step 105360 | Loss: 0.336705
+Step 105370 | Loss: 0.173384
+Step 105380 | Loss: 0.145280
+Step 105390 | Loss: 0.366262
+Step 105400 | Loss: 0.309677 | LR: 2.297852e-04 | Time: 17201.2s
+Step 105410 | Loss: 0.182660
+Step 105420 | Loss: 0.177738
+Step 105430 | Loss: 0.183492
+Step 105440 | Loss: 0.301641
+Step 105450 | Loss: 0.361824
+Step 105460 | Loss: 0.152285
+Step 105470 | Loss: 0.376987
+Step 105480 | Loss: 0.238379
+Step 105490 | Loss: 0.165150
+Step 105500 | Loss: 0.158311 | LR: 2.289130e-04 | Time: 17217.6s
+Step 105510 | Loss: 0.383887
+Step 105520 | Loss: 0.216459
+Step 105530 | Loss: 0.245478
+Step 105540 | Loss: 0.229894
+Step 105550 | Loss: 0.265154
+Step 105560 | Loss: 0.218956
+Step 105570 | Loss: 0.172079
+Step 105580 | Loss: 0.317006
+Step 105590 | Loss: 0.284779
+Step 105600 | Loss: 0.232640 | LR: 2.280414e-04 | Time: 17233.8s
+Step 105610 | Loss: 0.255640
+Step 105620 | Loss: 0.197123
+Step 105630 | Loss: 0.231026
+Step 105640 | Loss: 0.155428
+Step 105650 | Loss: 0.160586
+Step 105660 | Loss: 0.227790
+Step 105670 | Loss: 0.168401
+Step 105680 | Loss: 0.142128
+Step 105690 | Loss: 0.299072
+Step 105700 | Loss: 0.125461 | LR: 2.271704e-04 | Time: 17250.0s
+Step 105710 | Loss: 0.168939
+Step 105720 | Loss: 0.133419
+Step 105730 | Loss: 0.146868
+Step 105740 | Loss: 0.131297
+Step 105750 | Loss: 0.228107
+Step 105760 | Loss: 0.228193
+Step 105770 | Loss: 0.186405
+Step 105780 | Loss: 0.240775
+Step 105790 | Loss: 0.238398
+Step 105800 | Loss: 0.228199 | LR: 2.263001e-04 | Time: 17266.3s
+Step 105810 | Loss: 0.324044
+Step 105820 | Loss: 0.167501
+Step 105830 | Loss: 0.174247
+Step 105840 | Loss: 0.195292
+Step 105850 | Loss: 0.104887
+Step 105860 | Loss: 0.329130
+Step 105870 | Loss: 0.254615
+Step 105880 | Loss: 0.102972
+Step 105890 | Loss: 0.123613
+Step 105900 | Loss: 0.190877 | LR: 2.254305e-04 | Time: 17282.6s
+Step 105910 | Loss: 0.264753
+Step 105920 | Loss: 0.129825
+Step 105930 | Loss: 0.162114
+Step 105940 | Loss: 0.162727
+Step 105950 | Loss: 0.278758
+Step 105960 | Loss: 0.169239
+Step 105970 | Loss: 0.207467
+Step 105980 | Loss: 0.312683
+Step 105990 | Loss: 0.089277
+Step 106000 | Loss: 0.161290 | LR: 2.245615e-04 | Time: 17298.9s
+Step 106010 | Loss: 0.154285
+Step 106020 | Loss: 0.295038
+Step 106030 | Loss: 0.180756
+Step 106040 | Loss: 0.146734
+Step 106050 | Loss: 0.319969
+Step 106060 | Loss: 0.312536
+Step 106070 | Loss: 0.147370
+Step 106080 | Loss: 0.136743
+Step 106090 | Loss: 0.177009
+Step 106100 | Loss: 0.278679 | LR: 2.236932e-04 | Time: 17315.2s
+Step 106110 | Loss: 0.314654
+Step 106120 | Loss: 0.149073
+Step 106130 | Loss: 0.332498
+Step 106140 | Loss: 0.175694
+Step 106150 | Loss: 0.150983
+Step 106160 | Loss: 0.138410
+Step 106170 | Loss: 0.430607
+Step 106180 | Loss: 0.148410
+Step 106190 | Loss: 0.261032
+Step 106200 | Loss: 0.236283 | LR: 2.228256e-04 | Time: 17331.4s
+Step 106210 | Loss: 0.268570
+Step 106220 | Loss: 0.296497
+Step 106230 | Loss: 0.223327
+Step 106240 | Loss: 0.281415
+Step 106250 | Loss: 0.255229
+Step 106260 | Loss: 0.255510
+Step 106270 | Loss: 0.271111
+Step 106280 | Loss: 0.184268
+Step 106290 | Loss: 0.209911
+Step 106300 | Loss: 0.159934 | LR: 2.219587e-04 | Time: 17347.7s
+Step 106310 | Loss: 0.139703
+Step 106320 | Loss: 0.196771
+Step 106330 | Loss: 0.198986
+Step 106340 | Loss: 0.136027
+Step 106350 | Loss: 0.274903
+Step 106360 | Loss: 0.106225
+Step 106370 | Loss: 0.136630
+Step 106380 | Loss: 0.128806
+Step 106390 | Loss: 0.160008
+Step 106400 | Loss: 0.142566 | LR: 2.210924e-04 | Time: 17364.0s
+Step 106410 | Loss: 0.240394
+Step 106420 | Loss: 0.257059
+Step 106430 | Loss: 0.179611
+Step 106440 | Loss: 0.222037
+Step 106450 | Loss: 0.187638
+Step 106460 | Loss: 0.205199
+Step 106470 | Loss: 0.329402
+Step 106480 | Loss: 0.176449
+Step 106490 | Loss: 0.158406
+Step 106500 | Loss: 0.154882 | LR: 2.202269e-04 | Time: 17380.4s
+Step 106510 | Loss: 0.111653
+Step 106520 | Loss: 0.347746
+Step 106530 | Loss: 0.240969
+Step 106540 | Loss: 0.112787
+Step 106550 | Loss: 0.120055
+Step 106560 | Loss: 0.219873
+Step 106570 | Loss: 0.286940
+Step 106580 | Loss: 0.192143
+Step 106590 | Loss: 0.183754
+Step 106600 | Loss: 0.155429 | LR: 2.193621e-04 | Time: 17396.8s
+Step 106610 | Loss: 0.258086
+Step 106620 | Loss: 0.180081
+Step 106630 | Loss: 0.189245
+Step 106640 | Loss: 0.242331
+Step 106650 | Loss: 0.097262
+Step 106660 | Loss: 0.167611
+Step 106670 | Loss: 0.110817
+Step 106680 | Loss: 0.308674
+Step 106690 | Loss: 0.166574
+Step 106700 | Loss: 0.154933 | LR: 2.184980e-04 | Time: 17413.0s
+Step 106710 | Loss: 0.298869
+Step 106720 | Loss: 0.333447
+Step 106730 | Loss: 0.189135
+Step 106740 | Loss: 0.174458
+Step 106750 | Loss: 0.166279
+Step 106760 | Loss: 0.254408
+Step 106770 | Loss: 0.299531
+Step 106780 | Loss: 0.137410
+Step 106790 | Loss: 0.349015
+Step 106800 | Loss: 0.198618 | LR: 2.176347e-04 | Time: 17429.3s
+Step 106810 | Loss: 0.160875
+Step 106820 | Loss: 0.153856
+Step 106830 | Loss: 0.399769
+Step 106840 | Loss: 0.211273
+Step 106850 | Loss: 0.232702
+Step 106860 | Loss: 0.216132
+Step 106870 | Loss: 0.261132
+Step 106880 | Loss: 0.289935
+Step 106890 | Loss: 0.172322
+Step 106900 | Loss: 0.318340 | LR: 2.167721e-04 | Time: 17445.5s
+Step 106910 | Loss: 0.266234
+Step 106920 | Loss: 0.253662
+Step 106930 | Loss: 0.240207
+Step 106940 | Loss: 0.187584
+Step 106950 | Loss: 0.194485
+Step 106960 | Loss: 0.167616
+Step 106970 | Loss: 0.130479
+Step 106980 | Loss: 0.184555
+Step 106990 | Loss: 0.270668
+Step 107000 | Loss: 0.125026 | LR: 2.159102e-04 | Time: 17461.8s
+Step 107010 | Loss: 0.255865
+Step 107020 | Loss: 0.101362
+Step 107030 | Loss: 0.145226
+Step 107040 | Loss: 0.138957
+Step 107050 | Loss: 0.133238
+Step 107060 | Loss: 0.160506
+Step 107070 | Loss: 0.209788
+Step 107080 | Loss: 0.218597
+Step 107090 | Loss: 0.154998
+Step 107100 | Loss: 0.215639 | LR: 2.150491e-04 | Time: 17478.0s
+Step 107110 | Loss: 0.182761
+Step 107120 | Loss: 0.154462
+Step 107130 | Loss: 0.308345
+Step 107140 | Loss: 0.124088
+Step 107150 | Loss: 0.146871
+Step 107160 | Loss: 0.190959
+Step 107170 | Loss: 0.096005
+Step 107180 | Loss: 0.294298
+Step 107190 | Loss: 0.245545
+Step 107200 | Loss: 0.117868 | LR: 2.141887e-04 | Time: 17494.3s
+Step 107210 | Loss: 0.107962
+Step 107220 | Loss: 0.168670
+Step 107230 | Loss: 0.247432
+Step 107240 | Loss: 0.152202
+Step 107250 | Loss: 0.197541
+Step 107260 | Loss: 0.153930
+Step 107270 | Loss: 0.221878
+Step 107280 | Loss: 0.152023
+Step 107290 | Loss: 0.191102
+Step 107300 | Loss: 0.255909 | LR: 2.133291e-04 | Time: 17510.5s
+Step 107310 | Loss: 0.106305
+Step 107320 | Loss: 0.152782
+Step 107330 | Loss: 0.138154
+Step 107340 | Loss: 0.311950
+Step 107350 | Loss: 0.198439
+Step 107360 | Loss: 0.200652
+Step 107370 | Loss: 0.331999
+Step 107380 | Loss: 0.280952
+Step 107390 | Loss: 0.160219
+Step 107400 | Loss: 0.138481 | LR: 2.124703e-04 | Time: 17526.8s
+Step 107410 | Loss: 0.237038
+Step 107420 | Loss: 0.238044
+Step 107430 | Loss: 0.288164
+Step 107440 | Loss: 0.151111
+Step 107450 | Loss: 0.302670
+Step 107460 | Loss: 0.204022
+Step 107470 | Loss: 0.131546
+Step 107480 | Loss: 0.153406
+Step 107490 | Loss: 0.413188
+Step 107500 | Loss: 0.151081 | LR: 2.116123e-04 | Time: 17543.0s
+Step 107510 | Loss: 0.276278
+Step 107520 | Loss: 0.208336
+Step 107530 | Loss: 0.251456
+Step 107540 | Loss: 0.249644
+Step 107550 | Loss: 0.168618
+Step 107560 | Loss: 0.295708
+Step 107570 | Loss: 0.255300
+Step 107580 | Loss: 0.258961
+Step 107590 | Loss: 0.275428
+Step 107600 | Loss: 0.168619 | LR: 2.107551e-04 | Time: 17559.3s
+Step 107610 | Loss: 0.214529
+Step 107620 | Loss: 0.185614
+Step 107630 | Loss: 0.151979
+Step 107640 | Loss: 0.157822
+Step 107650 | Loss: 0.237221
+Step 107660 | Loss: 0.125315
+Step 107670 | Loss: 0.275414
+Step 107680 | Loss: 0.087472
+Step 107690 | Loss: 0.116008
+Step 107700 | Loss: 0.137228 | LR: 2.098986e-04 | Time: 17575.6s
+Step 107710 | Loss: 0.127437
+Step 107720 | Loss: 0.134195
+Step 107730 | Loss: 0.196776
+Step 107740 | Loss: 0.224329
+Step 107750 | Loss: 0.199645
+Step 107760 | Loss: 0.204754
+Step 107770 | Loss: 0.200370
+Step 107780 | Loss: 0.146155
+Step 107790 | Loss: 0.277819
+Step 107800 | Loss: 0.125640 | LR: 2.090430e-04 | Time: 17591.8s
+Step 107810 | Loss: 0.143804
+Step 107820 | Loss: 0.174445
+Step 107830 | Loss: 0.107012
+Step 107840 | Loss: 0.283098
+Step 107850 | Loss: 0.209045
+Step 107860 | Loss: 0.118190
+Step 107870 | Loss: 0.147866
+Step 107880 | Loss: 0.183183
+Step 107890 | Loss: 0.262619
+Step 107900 | Loss: 0.185962 | LR: 2.081882e-04 | Time: 17608.1s
+Step 107910 | Loss: 0.180253
+Step 107920 | Loss: 0.165027
+Step 107930 | Loss: 0.218385
+Step 107940 | Loss: 0.140515
+Step 107950 | Loss: 0.175842
+Step 107960 | Loss: 0.240510
+Step 107970 | Loss: 0.103258
+Step 107980 | Loss: 0.160868
+Step 107990 | Loss: 0.104911
+Step 108000 | Loss: 0.288585 | LR: 2.073342e-04 | Time: 17624.3s
+Step 108010 | Loss: 0.178951
+Step 108020 | Loss: 0.188140
+Step 108030 | Loss: 0.295144
+Step 108040 | Loss: 0.265008
+Step 108050 | Loss: 0.149494
+Step 108060 | Loss: 0.168291
+Step 108070 | Loss: 0.174592
+Step 108080 | Loss: 0.239117
+Step 108090 | Loss: 0.295328
+Step 108100 | Loss: 0.141821 | LR: 2.064810e-04 | Time: 17640.6s
+Step 108110 | Loss: 0.325510
+Step 108120 | Loss: 0.176384
+Step 108130 | Loss: 0.143634
+Step 108140 | Loss: 0.144416
+Step 108150 | Loss: 0.356217
+Step 108160 | Loss: 0.245183
+Step 108170 | Loss: 0.233193
+Step 108180 | Loss: 0.240692
+Step 108190 | Loss: 0.266539
+Step 108200 | Loss: 0.236899 | LR: 2.056287e-04 | Time: 17657.1s
+Step 108210 | Loss: 0.158923
+Step 108220 | Loss: 0.270738
+Step 108230 | Loss: 0.243512
+Step 108240 | Loss: 0.218153
+Step 108250 | Loss: 0.251639
+Step 108260 | Loss: 0.162865
+Step 108270 | Loss: 0.182922
+Step 108280 | Loss: 0.138969
+Step 108290 | Loss: 0.102468
+Step 108300 | Loss: 0.218681 | LR: 2.047772e-04 | Time: 17673.4s
+Step 108310 | Loss: 0.198808
+Step 108320 | Loss: 0.125638
+Step 108330 | Loss: 0.261736
+Step 108340 | Loss: 0.093326
+Step 108350 | Loss: 0.121658
+Step 108360 | Loss: 0.101172
+Step 108370 | Loss: 0.128822
+Step 108380 | Loss: 0.146735
+Step 108390 | Loss: 0.173155
+Step 108400 | Loss: 0.229035 | LR: 2.039266e-04 | Time: 17689.9s
+Step 108410 | Loss: 0.185493
+Step 108420 | Loss: 0.209171
+Step 108430 | Loss: 0.234900
+Step 108440 | Loss: 0.150100
+Step 108450 | Loss: 0.284427
+Step 108460 | Loss: 0.156200
+Step 108470 | Loss: 0.148957
+Step 108480 | Loss: 0.147964
+Step 108490 | Loss: 0.092237
+Step 108500 | Loss: 0.284284 | LR: 2.030768e-04 | Time: 17706.1s
+Step 108510 | Loss: 0.196309
+Step 108520 | Loss: 0.117586
+Step 108530 | Loss: 0.121400
+Step 108540 | Loss: 0.196317
+Step 108550 | Loss: 0.236420
+Step 108560 | Loss: 0.203517
+Step 108570 | Loss: 0.167629
+Step 108580 | Loss: 0.194146
+Step 108590 | Loss: 0.215936
+Step 108600 | Loss: 0.131533 | LR: 2.022279e-04 | Time: 17722.5s
+Step 108610 | Loss: 0.200215
+Step 108620 | Loss: 0.229130
+Step 108630 | Loss: 0.094445
+Step 108640 | Loss: 0.196476
+Step 108650 | Loss: 0.085791
+Step 108660 | Loss: 0.286377
+Step 108670 | Loss: 0.181589
+Step 108680 | Loss: 0.117351
+Step 108690 | Loss: 0.301530
+Step 108700 | Loss: 0.318337 | LR: 2.013799e-04 | Time: 17738.8s
+Step 108710 | Loss: 0.136286
+Step 108720 | Loss: 0.153552
+Step 108730 | Loss: 0.163219
+Step 108740 | Loss: 0.216370
+Step 108750 | Loss: 0.273938
+Step 108760 | Loss: 0.146624
+Step 108770 | Loss: 0.313741
+Step 108780 | Loss: 0.160309
+Step 108790 | Loss: 0.141525
+Step 108800 | Loss: 0.118416 | LR: 2.005327e-04 | Time: 17755.2s
+Step 108810 | Loss: 0.345172
+Step 108820 | Loss: 0.176829
+Step 108830 | Loss: 0.245773
+Step 108840 | Loss: 0.202611
+Step 108850 | Loss: 0.275053
+Step 108860 | Loss: 0.278762
+Step 108870 | Loss: 0.183514
+Step 108880 | Loss: 0.265719
+Step 108890 | Loss: 0.243805
+Step 108900 | Loss: 0.244407 | LR: 1.996865e-04 | Time: 17771.6s
+Step 108910 | Loss: 0.304274
+Step 108920 | Loss: 0.196336
+Step 108930 | Loss: 0.167445
+Step 108940 | Loss: 0.146735
+Step 108950 | Loss: 0.153198
+Step 108960 | Loss: 0.224132
+Step 108970 | Loss: 0.167425
+Step 108980 | Loss: 0.133861
+Step 108990 | Loss: 0.212162
+Step 109000 | Loss: 0.097831 | LR: 1.988411e-04 | Time: 17788.1s
+Step 109010 | Loss: 0.102853
+Step 109020 | Loss: 0.087100
+Step 109030 | Loss: 0.129154
+Step 109040 | Loss: 0.138650
+Step 109050 | Loss: 0.191404
+Step 109060 | Loss: 0.210191
+Step 109070 | Loss: 0.172146
+Step 109080 | Loss: 0.197639
+Step 109090 | Loss: 0.183883
+Step 109100 | Loss: 0.119650 | LR: 1.979967e-04 | Time: 17804.4s
+Step 109110 | Loss: 0.271676
+Step 109120 | Loss: 0.116590
+Step 109130 | Loss: 0.128766
+Step 109140 | Loss: 0.128064
+Step 109150 | Loss: 0.104532
+Step 109160 | Loss: 0.241456
+Step 109170 | Loss: 0.183573
+Step 109180 | Loss: 0.098780
+Step 109190 | Loss: 0.149570
+Step 109200 | Loss: 0.191901 | LR: 1.971531e-04 | Time: 17820.8s
+Step 109210 | Loss: 0.238239
+Step 109220 | Loss: 0.182435
+Step 109230 | Loss: 0.185646
+Step 109240 | Loss: 0.165464
+Step 109250 | Loss: 0.234160
+Step 109260 | Loss: 0.136859
+Step 109270 | Loss: 0.187555
+Step 109280 | Loss: 0.212825
+Step 109290 | Loss: 0.088535
+Step 109300 | Loss: 0.205299 | LR: 1.963105e-04 | Time: 17837.2s
+Step 109310 | Loss: 0.112990
+Step 109320 | Loss: 0.281705
+Step 109330 | Loss: 0.160620
+Step 109340 | Loss: 0.111669
+Step 109350 | Loss: 0.270860
+Step 109360 | Loss: 0.352884
+Step 109370 | Loss: 0.136437
+Step 109380 | Loss: 0.142103
+Step 109390 | Loss: 0.173794
+Step 109400 | Loss: 0.217496 | LR: 1.954688e-04 | Time: 17853.7s
+Step 109410 | Loss: 0.256093
+Step 109420 | Loss: 0.147205
+Step 109430 | Loss: 0.276962
+Step 109440 | Loss: 0.186564
+Step 109450 | Loss: 0.148881
+Step 109460 | Loss: 0.142382
+Step 109470 | Loss: 0.342191
+Step 109480 | Loss: 0.150956
+Step 109490 | Loss: 0.224749
+Step 109500 | Loss: 0.194937 | LR: 1.946281e-04 | Time: 17870.1s
+Step 109510 | Loss: 0.258782
+Step 109520 | Loss: 0.261307
+Step 109530 | Loss: 0.202366
+Step 109540 | Loss: 0.258619
+Step 109550 | Loss: 0.307057
+Step 109560 | Loss: 0.211819
+Step 109570 | Loss: 0.292545
+Step 109580 | Loss: 0.174439
+Step 109590 | Loss: 0.188937
+Step 109600 | Loss: 0.147665 | LR: 1.937883e-04 | Time: 17886.5s
+Step 109610 | Loss: 0.121494
+Step 109620 | Loss: 0.217700
+Step 109630 | Loss: 0.147864
+Step 109640 | Loss: 0.107610
+Step 109650 | Loss: 0.217537
+Step 109660 | Loss: 0.088290
+Step 109670 | Loss: 0.122760
+Step 109680 | Loss: 0.124517
+Step 109690 | Loss: 0.153680
+Step 109700 | Loss: 0.106668 | LR: 1.929494e-04 | Time: 17902.8s
+Step 109710 | Loss: 0.208769
+Step 109720 | Loss: 0.189340
+Step 109730 | Loss: 0.166998
+Step 109740 | Loss: 0.210499
+Step 109750 | Loss: 0.148159
+Step 109760 | Loss: 0.124563
+Step 109770 | Loss: 0.311314
+Step 109780 | Loss: 0.124713
+Step 109790 | Loss: 0.159769
+Step 109800 | Loss: 0.136214 | LR: 1.921115e-04 | Time: 17919.1s
+Step 109810 | Loss: 0.107496
+Step 109820 | Loss: 0.229137
+Step 109830 | Loss: 0.189777
+Step 109840 | Loss: 0.103841
+Step 109850 | Loss: 0.117640
+Step 109860 | Loss: 0.183465
+Step 109870 | Loss: 0.235488
+Step 109880 | Loss: 0.144574
+Step 109890 | Loss: 0.171625
+Step 109900 | Loss: 0.178536 | LR: 1.912746e-04 | Time: 17935.4s
+Step 109910 | Loss: 0.191574
+Step 109920 | Loss: 0.134703
+Step 109930 | Loss: 0.159918
+Step 109940 | Loss: 0.236369
+Step 109950 | Loss: 0.082561
+Step 109960 | Loss: 0.155148
+Step 109970 | Loss: 0.084989
+Step 109980 | Loss: 0.272799
+Step 109990 | Loss: 0.178342
+Step 110000 | Loss: 0.126725 | LR: 1.904387e-04 | Time: 17951.7s
+Step 110010 | Loss: 0.268410
+Step 110020 | Loss: 0.248300
+Step 110030 | Loss: 0.173678
+Step 110040 | Loss: 0.104417
+Step 110050 | Loss: 0.172309
+Step 110060 | Loss: 0.208137
+Step 110070 | Loss: 0.259277
+Step 110080 | Loss: 0.129815
+Step 110090 | Loss: 0.284820
+Step 110100 | Loss: 0.192646 | LR: 1.896037e-04 | Time: 17968.0s
+Step 110110 | Loss: 0.151306
+Step 110120 | Loss: 0.127424
+Step 110130 | Loss: 0.329193
+Step 110140 | Loss: 0.160303
+Step 110150 | Loss: 0.238354
+Step 110160 | Loss: 0.208273
+Step 110170 | Loss: 0.245691
+Step 110180 | Loss: 0.238434
+Step 110190 | Loss: 0.184092
+Step 110200 | Loss: 0.242694 | LR: 1.887697e-04 | Time: 17984.2s
+Step 110210 | Loss: 0.258429
+Step 110220 | Loss: 0.199802
+Step 110230 | Loss: 0.310290
+Step 110240 | Loss: 0.194352
+Step 110250 | Loss: 0.179932
+Step 110260 | Loss: 0.179800
+Step 110270 | Loss: 0.147441
+Step 110280 | Loss: 0.206384
+Step 110290 | Loss: 0.173846
+Step 110300 | Loss: 0.111385 | LR: 1.879367e-04 | Time: 18000.5s
+Step 110310 | Loss: 0.203017
+Step 110320 | Loss: 0.130028
+Step 110330 | Loss: 0.138809
+Step 110340 | Loss: 0.087757
+Step 110350 | Loss: 0.105905
+Step 110360 | Loss: 0.175349
+Step 110370 | Loss: 0.169234
+Step 110380 | Loss: 0.215389
+Step 110390 | Loss: 0.164428
+Step 110400 | Loss: 0.234613 | LR: 1.871047e-04 | Time: 18016.9s
+Step 110410 | Loss: 0.149639
+Step 110420 | Loss: 0.156864
+Step 110430 | Loss: 0.269287
+Step 110440 | Loss: 0.108198
+Step 110450 | Loss: 0.118716
+Step 110460 | Loss: 0.107555
+Step 110470 | Loss: 0.110155
+Step 110480 | Loss: 0.236709
+Step 110490 | Loss: 0.207609
+Step 110500 | Loss: 0.119806 | LR: 1.862737e-04 | Time: 18033.2s
+Step 110510 | Loss: 0.137226
+Step 110520 | Loss: 0.161263
+Step 110530 | Loss: 0.211368
+Step 110540 | Loss: 0.126836
+Step 110550 | Loss: 0.166312
+Step 110560 | Loss: 0.153368
+Step 110570 | Loss: 0.234360
+Step 110580 | Loss: 0.117899
+Step 110590 | Loss: 0.139632
+Step 110600 | Loss: 0.216664 | LR: 1.854438e-04 | Time: 18049.4s
+Step 110610 | Loss: 0.076657
+Step 110620 | Loss: 0.178178
+Step 110630 | Loss: 0.097255
+Step 110640 | Loss: 0.284108
+Step 110650 | Loss: 0.155384
+Step 110660 | Loss: 0.102419
+Step 110670 | Loss: 0.250227
+Step 110680 | Loss: 0.261499
+Step 110690 | Loss: 0.177978
+Step 110700 | Loss: 0.111265 | LR: 1.846148e-04 | Time: 18065.8s
+Step 110710 | Loss: 0.145391
+Step 110720 | Loss: 0.199159
+Step 110730 | Loss: 0.239271
+Step 110740 | Loss: 0.112492
+Step 110750 | Loss: 0.252128
+Step 110760 | Loss: 0.164690
+Step 110770 | Loss: 0.148408
+Step 110780 | Loss: 0.150259
+Step 110790 | Loss: 0.312363
+Step 110800 | Loss: 0.150355 | LR: 1.837869e-04 | Time: 18082.1s
+Step 110810 | Loss: 0.200416
+Step 110820 | Loss: 0.184728
+Step 110830 | Loss: 0.239338
+Step 110840 | Loss: 0.234821
+Step 110850 | Loss: 0.209599
+Step 110860 | Loss: 0.237168
+Step 110870 | Loss: 0.226950
+Step 110880 | Loss: 0.243740
+Step 110890 | Loss: 0.242136
+Step 110900 | Loss: 0.201905 | LR: 1.829601e-04 | Time: 18098.3s
+Step 110910 | Loss: 0.172609
+Step 110920 | Loss: 0.142135
+Step 110930 | Loss: 0.109561
+Step 110940 | Loss: 0.188720
+Step 110950 | Loss: 0.147307
+Step 110960 | Loss: 0.115730
+Step 110970 | Loss: 0.191097
+Step 110980 | Loss: 0.103783
+Step 110990 | Loss: 0.097638
+Step 111000 | Loss: 0.128381 | LR: 1.821343e-04 | Time: 18114.6s
+Step 111010 | Loss: 0.126191
+Step 111020 | Loss: 0.127814
+Step 111030 | Loss: 0.170915
+Step 111040 | Loss: 0.181138
+Step 111050 | Loss: 0.133843
+Step 111060 | Loss: 0.191441
+Step 111070 | Loss: 0.130979
+Step 111080 | Loss: 0.127167
+Step 111090 | Loss: 0.285140
+Step 111100 | Loss: 0.123125 | LR: 1.813095e-04 | Time: 18130.8s
+Step 111110 | Loss: 0.144606
+Step 111120 | Loss: 0.110327
+Step 111130 | Loss: 0.117819
+Step 111140 | Loss: 0.295481
+Step 111150 | Loss: 0.173578
+Step 111160 | Loss: 0.111067
+Step 111170 | Loss: 0.108456
+Step 111180 | Loss: 0.166022
+Step 111190 | Loss: 0.193720
+Step 111200 | Loss: 0.160329 | LR: 1.804858e-04 | Time: 18147.1s
+Step 111210 | Loss: 0.153491
+Step 111220 | Loss: 0.136571
+Step 111230 | Loss: 0.201934
+Step 111240 | Loss: 0.121521
+Step 111250 | Loss: 0.141107
+Step 111260 | Loss: 0.218809
+Step 111270 | Loss: 0.086448
+Step 111280 | Loss: 0.191989
+Step 111290 | Loss: 0.106806
+Step 111300 | Loss: 0.272961 | LR: 1.796632e-04 | Time: 18163.4s
+Step 111310 | Loss: 0.195855
+Step 111320 | Loss: 0.099016
+Step 111330 | Loss: 0.232185
+Step 111340 | Loss: 0.239537
+Step 111350 | Loss: 0.155989
+Step 111360 | Loss: 0.129632
+Step 111370 | Loss: 0.122608
+Step 111380 | Loss: 0.184390
+Step 111390 | Loss: 0.217202
+Step 111400 | Loss: 0.120609 | LR: 1.788417e-04 | Time: 18179.8s
+Step 111410 | Loss: 0.273297
+Step 111420 | Loss: 0.150083
+Step 111430 | Loss: 0.128590
+Step 111440 | Loss: 0.113089
+Step 111450 | Loss: 0.359844
+Step 111460 | Loss: 0.162870
+Step 111470 | Loss: 0.234794
+Step 111480 | Loss: 0.201551
+Step 111490 | Loss: 0.206751
+Step 111500 | Loss: 0.188408 | LR: 1.780212e-04 | Time: 18196.1s
+Step 111510 | Loss: 0.148973
+Step 111520 | Loss: 0.233390
+Step 111530 | Loss: 0.218198
+Step 111540 | Loss: 0.201713
+Step 111550 | Loss: 0.262521
+Step 111560 | Loss: 0.167056
+Step 111570 | Loss: 0.181770
+Step 111580 | Loss: 0.134116
+Step 111590 | Loss: 0.120187
+Step 111600 | Loss: 0.189271 | LR: 1.772018e-04 | Time: 18212.4s
+Step 111610 | Loss: 0.134557
+Step 111620 | Loss: 0.110934
+Step 111630 | Loss: 0.207219
+Step 111640 | Loss: 0.099105
+Step 111650 | Loss: 0.142107
+Step 111660 | Loss: 0.090075
+Step 111670 | Loss: 0.105341
+Step 111680 | Loss: 0.112731
+Step 111690 | Loss: 0.143071
+Step 111700 | Loss: 0.179440 | LR: 1.763836e-04 | Time: 18228.9s
+Step 111710 | Loss: 0.129736
+Step 111720 | Loss: 0.167008
+Step 111730 | Loss: 0.117806
+Step 111740 | Loss: 0.105422
+Step 111750 | Loss: 0.228288
+Step 111760 | Loss: 0.128793
+Step 111770 | Loss: 0.110631
+Step 111780 | Loss: 0.118504
+Step 111790 | Loss: 0.115874
+Step 111800 | Loss: 0.259474 | LR: 1.755664e-04 | Time: 18245.2s
+Step 111810 | Loss: 0.222533
+Step 111820 | Loss: 0.104816
+Step 111830 | Loss: 0.090272
+Step 111840 | Loss: 0.142895
+Step 111850 | Loss: 0.207806
+Step 111860 | Loss: 0.133423
+Step 111870 | Loss: 0.142721
+Step 111880 | Loss: 0.141863
+Step 111890 | Loss: 0.189345
+Step 111900 | Loss: 0.107301 | LR: 1.747504e-04 | Time: 18261.4s
+Step 111910 | Loss: 0.142365
+Step 111920 | Loss: 0.224339
+Step 111930 | Loss: 0.128374
+Step 111940 | Loss: 0.153710
+Step 111950 | Loss: 0.101777
+Step 111960 | Loss: 0.246515
+Step 111970 | Loss: 0.130115
+Step 111980 | Loss: 0.093246
+Step 111990 | Loss: 0.249690
+Step 112000 | Loss: 0.242192 | LR: 1.739354e-04 | Time: 18277.6s
+Step 112010 | Loss: 0.165192
+Step 112020 | Loss: 0.110270
+Step 112030 | Loss: 0.116136
+Step 112040 | Loss: 0.203733
+Step 112050 | Loss: 0.187763
+Step 112060 | Loss: 0.171009
+Step 112070 | Loss: 0.229473
+Step 112080 | Loss: 0.177212
+Step 112090 | Loss: 0.107648
+Step 112100 | Loss: 0.133802 | LR: 1.731216e-04 | Time: 18293.9s
+Step 112110 | Loss: 0.316636
+Step 112120 | Loss: 0.134380
+Step 112130 | Loss: 0.203785
+Step 112140 | Loss: 0.215134
+Step 112150 | Loss: 0.231771
+Step 112160 | Loss: 0.195660
+Step 112170 | Loss: 0.180244
+Step 112180 | Loss: 0.216951
+Step 112190 | Loss: 0.222084
+Step 112200 | Loss: 0.209587 | LR: 1.723090e-04 | Time: 18310.2s
+Step 112210 | Loss: 0.260286
+Step 112220 | Loss: 0.174254
+Step 112230 | Loss: 0.164081
+Step 112240 | Loss: 0.152336
+Step 112250 | Loss: 0.101774
+Step 112260 | Loss: 0.213947
+Step 112270 | Loss: 0.140304
+Step 112280 | Loss: 0.108664
+Step 112290 | Loss: 0.211940
+Step 112300 | Loss: 0.125851 | LR: 1.714975e-04 | Time: 18326.5s
+Step 112310 | Loss: 0.105360
+Step 112320 | Loss: 0.074974
+Step 112330 | Loss: 0.111289
+Step 112340 | Loss: 0.118615
+Step 112350 | Loss: 0.148306
+Step 112360 | Loss: 0.163281
+Step 112370 | Loss: 0.130629
+Step 112380 | Loss: 0.156134
+Step 112390 | Loss: 0.112985
+Step 112400 | Loss: 0.127780 | LR: 1.706871e-04 | Time: 18342.8s
+Step 112410 | Loss: 0.245384
+Step 112420 | Loss: 0.130012
+Step 112430 | Loss: 0.116668
+Step 112440 | Loss: 0.102908
+Step 112450 | Loss: 0.094637
+Step 112460 | Loss: 0.260772
+Step 112470 | Loss: 0.283882
+Step 112480 | Loss: 0.086913
+Step 112490 | Loss: 0.095155
+Step 112500 | Loss: 0.175347 | LR: 1.698779e-04 | Time: 18359.0s
+Step 112510 | Loss: 0.210936
+Step 112520 | Loss: 0.137902
+Step 112530 | Loss: 0.141999
+Step 112540 | Loss: 0.162126
+Step 112550 | Loss: 0.202827
+Step 112560 | Loss: 0.099609
+Step 112570 | Loss: 0.136493
+Step 112580 | Loss: 0.201694
+Step 112590 | Loss: 0.089436
+Step 112600 | Loss: 0.161150 | LR: 1.690699e-04 | Time: 18375.3s
+Step 112610 | Loss: 0.088940
+Step 112620 | Loss: 0.227997
+Step 112630 | Loss: 0.152800
+Step 112640 | Loss: 0.113019
+Step 112650 | Loss: 0.250520
+Step 112660 | Loss: 0.215514
+Step 112670 | Loss: 0.164905
+Step 112680 | Loss: 0.113382
+Step 112690 | Loss: 0.101282
+Step 112700 | Loss: 0.181731 | LR: 1.682630e-04 | Time: 18391.6s
+Step 112710 | Loss: 0.191826
+Step 112720 | Loss: 0.119229
+Step 112730 | Loss: 0.238627
+Step 112740 | Loss: 0.133006
+Step 112750 | Loss: 0.113504
+Step 112760 | Loss: 0.120752
+Step 112770 | Loss: 0.303195
+Step 112780 | Loss: 0.133194
+Step 112790 | Loss: 0.233779
+Step 112800 | Loss: 0.184249 | LR: 1.674573e-04 | Time: 18407.7s
+Step 112810 | Loss: 0.214113
+Step 112820 | Loss: 0.194531
+Step 112830 | Loss: 0.151314
+Step 112840 | Loss: 0.232812
+Step 112850 | Loss: 0.228982
+Step 112860 | Loss: 0.200615
+Step 112870 | Loss: 0.264122
+Step 112880 | Loss: 0.147100
+Step 112890 | Loss: 0.135403
+Step 112900 | Loss: 0.141384 | LR: 1.666528e-04 | Time: 18423.9s
+Step 112910 | Loss: 0.123471
+Step 112920 | Loss: 0.190781
+Step 112930 | Loss: 0.141550
+Step 112940 | Loss: 0.096277
+Step 112950 | Loss: 0.220627
+Step 112960 | Loss: 0.112091
+Step 112970 | Loss: 0.099267
+Step 112980 | Loss: 0.087134
+Step 112990 | Loss: 0.120991
+Step 113000 | Loss: 0.113173 | LR: 1.658495e-04 | Time: 18440.2s
+Step 113010 | Loss: 0.124506
+Step 113020 | Loss: 0.149625
+Step 113030 | Loss: 0.120956
+Step 113040 | Loss: 0.169767
+Step 113050 | Loss: 0.114167
+Step 113060 | Loss: 0.107880
+Step 113070 | Loss: 0.203007
+Step 113080 | Loss: 0.110604
+Step 113090 | Loss: 0.099936
+Step 113100 | Loss: 0.091070 | LR: 1.650474e-04 | Time: 18456.5s
+Step 113110 | Loss: 0.136087
+Step 113120 | Loss: 0.197056
+Step 113130 | Loss: 0.223870
+Step 113140 | Loss: 0.103757
+Step 113150 | Loss: 0.087844
+Step 113160 | Loss: 0.182805
+Step 113170 | Loss: 0.194559
+Step 113180 | Loss: 0.150709
+Step 113190 | Loss: 0.134602
+Step 113200 | Loss: 0.139046 | LR: 1.642465e-04 | Time: 18472.8s
+Step 113210 | Loss: 0.199189
+Step 113220 | Loss: 0.103047
+Step 113230 | Loss: 0.136193
+Step 113240 | Loss: 0.188036
+Step 113250 | Loss: 0.098080
+Step 113260 | Loss: 0.147081
+Step 113270 | Loss: 0.096400
+Step 113280 | Loss: 0.222378
+Step 113290 | Loss: 0.173557
+Step 113300 | Loss: 0.086528 | LR: 1.634468e-04 | Time: 18489.0s
+Step 113310 | Loss: 0.226065
+Step 113320 | Loss: 0.242818
+Step 113330 | Loss: 0.114466
+Step 113340 | Loss: 0.124794
+Step 113350 | Loss: 0.098054
+Step 113360 | Loss: 0.184152
+Step 113370 | Loss: 0.186310
+Step 113380 | Loss: 0.110331
+Step 113390 | Loss: 0.239223
+Step 113400 | Loss: 0.120020 | LR: 1.626483e-04 | Time: 18505.2s
+Step 113410 | Loss: 0.109888
+Step 113420 | Loss: 0.119887
+Step 113430 | Loss: 0.286341
+Step 113440 | Loss: 0.117685
+Step 113450 | Loss: 0.198145
+Step 113460 | Loss: 0.161994
+Step 113470 | Loss: 0.199025
+Step 113480 | Loss: 0.167511
+Step 113490 | Loss: 0.167594
+Step 113500 | Loss: 0.222200 | LR: 1.618511e-04 | Time: 18521.3s
+Step 113510 | Loss: 0.245581
+Step 113520 | Loss: 0.182816
+Step 113530 | Loss: 0.243557
+Step 113540 | Loss: 0.134983
+Step 113550 | Loss: 0.141337
+Step 113560 | Loss: 0.135501
+Step 113570 | Loss: 0.149133
+Step 113580 | Loss: 0.210720
+Step 113590 | Loss: 0.143078
+Step 113600 | Loss: 0.106033 | LR: 1.610551e-04 | Time: 18537.5s
+Step 113610 | Loss: 0.215018
+Step 113620 | Loss: 0.111581
+Step 113630 | Loss: 0.083507
+Step 113640 | Loss: 0.086027
+Step 113650 | Loss: 0.103448
+Step 113660 | Loss: 0.115156
+Step 113670 | Loss: 0.160117
+Step 113680 | Loss: 0.131546
+Step 113690 | Loss: 0.126308
+Step 113700 | Loss: 0.151643 | LR: 1.602603e-04 | Time: 18553.9s
+Step 113710 | Loss: 0.093398
+Step 113720 | Loss: 0.090637
+Step 113730 | Loss: 0.190330
+Step 113740 | Loss: 0.112950
+Step 113750 | Loss: 0.122184
+Step 113760 | Loss: 0.125608
+Step 113770 | Loss: 0.081381
+Step 113780 | Loss: 0.184847
+Step 113790 | Loss: 0.192546
+Step 113800 | Loss: 0.086439 | LR: 1.594668e-04 | Time: 18570.3s
+Step 113810 | Loss: 0.148242
+Step 113820 | Loss: 0.131094
+Step 113830 | Loss: 0.184135
+Step 113840 | Loss: 0.138861
+Step 113850 | Loss: 0.149552
+Step 113860 | Loss: 0.146007
+Step 113870 | Loss: 0.154181
+Step 113880 | Loss: 0.083042
+Step 113890 | Loss: 0.133432
+Step 113900 | Loss: 0.185588 | LR: 1.586746e-04 | Time: 18586.7s
+Step 113910 | Loss: 0.106183
+Step 113920 | Loss: 0.137107
+Step 113930 | Loss: 0.128301
+Step 113940 | Loss: 0.204863
+Step 113950 | Loss: 0.169195
+Step 113960 | Loss: 0.130611
+Step 113970 | Loss: 0.212986
+Step 113980 | Loss: 0.203875
+Step 113990 | Loss: 0.108805
+Step 114000 | Loss: 0.148055 | LR: 1.578836e-04 | Time: 18602.9s
+Step 114010 | Loss: 0.128180
+Step 114020 | Loss: 0.159640
+Step 114030 | Loss: 0.169861
+Step 114040 | Loss: 0.092839
+Step 114050 | Loss: 0.219037
+Step 114060 | Loss: 0.110699
+Step 114070 | Loss: 0.093402
+Step 114080 | Loss: 0.110010
+Step 114090 | Loss: 0.270925
+Step 114100 | Loss: 0.115293 | LR: 1.570939e-04 | Time: 18619.2s
+Step 114110 | Loss: 0.200086
+Step 114120 | Loss: 0.163163
+Step 114130 | Loss: 0.240847
+Step 114140 | Loss: 0.177602
+Step 114150 | Loss: 0.135667
+Step 114160 | Loss: 0.260950
+Step 114170 | Loss: 0.216957
+Step 114180 | Loss: 0.174225
+Step 114190 | Loss: 0.259457
+Step 114200 | Loss: 0.145039 | LR: 1.563055e-04 | Time: 18635.4s
+Step 114210 | Loss: 0.145481
+Step 114220 | Loss: 0.124428
+Step 114230 | Loss: 0.150534
+Step 114240 | Loss: 0.171966
+Step 114250 | Loss: 0.127774
+Step 114260 | Loss: 0.103297
+Step 114270 | Loss: 0.192192
+Step 114280 | Loss: 0.102080
+Step 114290 | Loss: 0.077812
+Step 114300 | Loss: 0.069774 | LR: 1.555184e-04 | Time: 18651.7s
+Step 114310 | Loss: 0.111269
+Step 114320 | Loss: 0.099757
+Step 114330 | Loss: 0.163464
+Step 114340 | Loss: 0.141564
+Step 114350 | Loss: 0.110555
+Step 114360 | Loss: 0.162359
+Step 114370 | Loss: 0.111271
+Step 114380 | Loss: 0.089627
+Step 114390 | Loss: 0.207227
+Step 114400 | Loss: 0.094447 | LR: 1.547325e-04 | Time: 18668.1s
+Step 114410 | Loss: 0.114013
+Step 114420 | Loss: 0.095077
+Step 114430 | Loss: 0.078948
+Step 114440 | Loss: 0.233363
+Step 114450 | Loss: 0.194945
+Step 114460 | Loss: 0.072084
+Step 114470 | Loss: 0.086406
+Step 114480 | Loss: 0.112367
+Step 114490 | Loss: 0.196994
+Step 114500 | Loss: 0.128753 | LR: 1.539480e-04 | Time: 18684.3s
+Step 114510 | Loss: 0.121691
+Step 114520 | Loss: 0.106188
+Step 114530 | Loss: 0.185461
+Step 114540 | Loss: 0.090930
+Step 114550 | Loss: 0.107322
+Step 114560 | Loss: 0.202706
+Step 114570 | Loss: 0.077502
+Step 114580 | Loss: 0.164085
+Step 114590 | Loss: 0.105799
+Step 114600 | Loss: 0.190108 | LR: 1.531647e-04 | Time: 18700.5s
+Step 114610 | Loss: 0.174995
+Step 114620 | Loss: 0.113338
+Step 114630 | Loss: 0.189385
+Step 114640 | Loss: 0.192096
+Step 114650 | Loss: 0.095401
+Step 114660 | Loss: 0.121679
+Step 114670 | Loss: 0.113579
+Step 114680 | Loss: 0.143738
+Step 114690 | Loss: 0.155387
+Step 114700 | Loss: 0.082590 | LR: 1.523828e-04 | Time: 18716.8s
+Step 114710 | Loss: 0.198696
+Step 114720 | Loss: 0.110276
+Step 114730 | Loss: 0.124984
+Step 114740 | Loss: 0.119476
+Step 114750 | Loss: 0.277761
+Step 114760 | Loss: 0.158066
+Step 114770 | Loss: 0.192005
+Step 114780 | Loss: 0.160394
+Step 114790 | Loss: 0.204274
+Step 114800 | Loss: 0.163196 | LR: 1.516022e-04 | Time: 18733.0s
+Step 114810 | Loss: 0.151597
+Step 114820 | Loss: 0.231899
+Step 114830 | Loss: 0.224167
+Step 114840 | Loss: 0.175792
+Step 114850 | Loss: 0.228359
+Step 114860 | Loss: 0.125424
+Step 114870 | Loss: 0.131716
+Step 114880 | Loss: 0.135791
+Step 114890 | Loss: 0.103517
+Step 114900 | Loss: 0.158517 | LR: 1.508229e-04 | Time: 18749.3s
+Step 114910 | Loss: 0.135336
+Step 114920 | Loss: 0.132078
+Step 114930 | Loss: 0.202195
+Step 114940 | Loss: 0.143823
+Step 114950 | Loss: 0.078805
+Step 114960 | Loss: 0.097180
+Step 114970 | Loss: 0.091808
+Step 114980 | Loss: 0.123089
+Step 114990 | Loss: 0.134835
+Step 115000 | Loss: 0.133675 | LR: 1.500450e-04 | Time: 18765.5s
+Step 115010 | Loss: 0.115082
+Step 115020 | Loss: 0.164921
+Step 115030 | Loss: 0.107147
+Step 115040 | Loss: 0.080668
+Step 115050 | Loss: 0.275604
+Step 115060 | Loss: 0.106236
+Step 115070 | Loss: 0.106549
+Step 115080 | Loss: 0.100185
+Step 115090 | Loss: 0.072425
+Step 115100 | Loss: 0.189897 | LR: 1.492684e-04 | Time: 18781.8s
+Step 115110 | Loss: 0.137025
+Step 115120 | Loss: 0.083218
+Step 115130 | Loss: 0.094109
+Step 115140 | Loss: 0.115847
+Step 115150 | Loss: 0.167911
+Step 115160 | Loss: 0.111128
+Step 115170 | Loss: 0.132132
+Step 115180 | Loss: 0.124225
+Step 115190 | Loss: 0.166165
+Step 115200 | Loss: 0.075832 | LR: 1.484932e-04 | Time: 18798.1s
+Step 115210 | Loss: 0.120479
+Step 115220 | Loss: 0.169903
+Step 115230 | Loss: 0.057310
+Step 115240 | Loss: 0.110126
+Step 115250 | Loss: 0.083224
+Step 115260 | Loss: 0.182419
+Step 115270 | Loss: 0.139239
+Step 115280 | Loss: 0.145935
+Step 115290 | Loss: 0.201067
+Step 115300 | Loss: 0.174662 | LR: 1.477193e-04 | Time: 18814.4s
+Step 115310 | Loss: 0.122166
+Step 115320 | Loss: 0.092714
+Step 115330 | Loss: 0.194628
+Step 115340 | Loss: 0.143056
+Step 115350 | Loss: 0.149470
+Step 115360 | Loss: 0.084475
+Step 115370 | Loss: 0.216924
+Step 115380 | Loss: 0.109022
+Step 115390 | Loss: 0.122301
+Step 115400 | Loss: 0.098235 | LR: 1.469468e-04 | Time: 18830.7s
+Step 115410 | Loss: 0.285850
+Step 115420 | Loss: 0.113477
+Step 115430 | Loss: 0.164768
+Step 115440 | Loss: 0.158652
+Step 115450 | Loss: 0.192123
+Step 115460 | Loss: 0.165006
+Step 115470 | Loss: 0.122269
+Step 115480 | Loss: 0.219170
+Step 115490 | Loss: 0.190855
+Step 115500 | Loss: 0.140592 | LR: 1.461756e-04 | Time: 18847.0s
+Step 115510 | Loss: 0.191659
+Step 115520 | Loss: 0.131102
+Step 115530 | Loss: 0.133561
+Step 115540 | Loss: 0.175990
+Step 115550 | Loss: 0.123747
+Step 115560 | Loss: 0.163758
+Step 115570 | Loss: 0.111904
+Step 115580 | Loss: 0.123122
+Step 115590 | Loss: 0.186298
+Step 115600 | Loss: 0.099479 | LR: 1.454058e-04 | Time: 18863.3s
+Step 115610 | Loss: 0.088114
+Step 115620 | Loss: 0.084496
+Step 115630 | Loss: 0.085866
+Step 115640 | Loss: 0.119852
+Step 115650 | Loss: 0.164516
+Step 115660 | Loss: 0.135199
+Step 115670 | Loss: 0.131613
+Step 115680 | Loss: 0.160836
+Step 115690 | Loss: 0.079744
+Step 115700 | Loss: 0.086084 | LR: 1.446374e-04 | Time: 18879.5s
+Step 115710 | Loss: 0.202205
+Step 115720 | Loss: 0.126443
+Step 115730 | Loss: 0.083956
+Step 115740 | Loss: 0.086112
+Step 115750 | Loss: 0.082614
+Step 115760 | Loss: 0.181705
+Step 115770 | Loss: 0.132889
+Step 115780 | Loss: 0.062637
+Step 115790 | Loss: 0.082509
+Step 115800 | Loss: 0.134604 | LR: 1.438704e-04 | Time: 18895.8s
+Step 115810 | Loss: 0.188837
+Step 115820 | Loss: 0.095637
+Step 115830 | Loss: 0.153537
+Step 115840 | Loss: 0.122493
+Step 115850 | Loss: 0.168312
+Step 115860 | Loss: 0.099171
+Step 115870 | Loss: 0.126102
+Step 115880 | Loss: 0.172595
+Step 115890 | Loss: 0.053459
+Step 115900 | Loss: 0.111092 | LR: 1.431048e-04 | Time: 18912.1s
+Step 115910 | Loss: 0.119019
+Step 115920 | Loss: 0.176796
+Step 115930 | Loss: 0.115866
+Step 115940 | Loss: 0.095555
+Step 115950 | Loss: 0.176607
+Step 115960 | Loss: 0.198897
+Step 115970 | Loss: 0.081638
+Step 115980 | Loss: 0.091539
+Step 115990 | Loss: 0.167142
+Step 116000 | Loss: 0.132106 | LR: 1.423406e-04 | Time: 18928.3s
+Step 116010 | Loss: 0.125654
+Step 116020 | Loss: 0.077131
+Step 116030 | Loss: 0.203465
+Step 116040 | Loss: 0.142268
+Step 116050 | Loss: 0.126458
+Step 116060 | Loss: 0.113231
+Step 116070 | Loss: 0.248198
+Step 116080 | Loss: 0.114605
+Step 116090 | Loss: 0.164228
+Step 116100 | Loss: 0.153450 | LR: 1.415779e-04 | Time: 18944.6s
+Step 116110 | Loss: 0.178115
+Step 116120 | Loss: 0.169786
+Step 116130 | Loss: 0.134939
+Step 116140 | Loss: 0.214899
+Step 116150 | Loss: 0.164592
+Step 116160 | Loss: 0.134605
+Step 116170 | Loss: 0.209910
+Step 116180 | Loss: 0.131950
+Step 116190 | Loss: 0.113645
+Step 116200 | Loss: 0.123209 | LR: 1.408165e-04 | Time: 18960.9s
+Step 116210 | Loss: 0.108059
+Step 116220 | Loss: 0.150402
+Step 116230 | Loss: 0.107970
+Step 116240 | Loss: 0.088486
+Step 116250 | Loss: 0.157380
+Step 116260 | Loss: 0.084029
+Step 116270 | Loss: 0.112258
+Step 116280 | Loss: 0.081333
+Step 116290 | Loss: 0.131390
+Step 116300 | Loss: 0.090761 | LR: 1.400565e-04 | Time: 18977.2s
+Step 116310 | Loss: 0.152851
+Step 116320 | Loss: 0.131617
+Step 116330 | Loss: 0.129744
+Step 116340 | Loss: 0.142020
+Step 116350 | Loss: 0.078549
+Step 116360 | Loss: 0.085017
+Step 116370 | Loss: 0.193333
+Step 116380 | Loss: 0.099044
+Step 116390 | Loss: 0.107882
+Step 116400 | Loss: 0.084399 | LR: 1.392980e-04 | Time: 18993.4s
+Step 116410 | Loss: 0.077281
+Step 116420 | Loss: 0.171975
+Step 116430 | Loss: 0.111369
+Step 116440 | Loss: 0.063222
+Step 116450 | Loss: 0.092080
+Step 116460 | Loss: 0.116900
+Step 116470 | Loss: 0.224258
+Step 116480 | Loss: 0.093523
+Step 116490 | Loss: 0.141436
+Step 116500 | Loss: 0.108743 | LR: 1.385410e-04 | Time: 19009.6s
+Step 116510 | Loss: 0.140946
+Step 116520 | Loss: 0.070553
+Step 116530 | Loss: 0.115869
+Step 116540 | Loss: 0.143848
+Step 116550 | Loss: 0.040732
+Step 116560 | Loss: 0.097546
+Step 116570 | Loss: 0.085613
+Step 116580 | Loss: 0.171032
+Step 116590 | Loss: 0.112076
+Step 116600 | Loss: 0.097731 | LR: 1.377853e-04 | Time: 19026.0s
+Step 116610 | Loss: 0.176835
+Step 116620 | Loss: 0.176974
+Step 116630 | Loss: 0.097099
+Step 116640 | Loss: 0.122329
+Step 116650 | Loss: 0.107003
+Step 116660 | Loss: 0.107708
+Step 116670 | Loss: 0.115541
+Step 116680 | Loss: 0.077095
+Step 116690 | Loss: 0.206478
+Step 116700 | Loss: 0.161006 | LR: 1.370312e-04 | Time: 19042.4s
+Step 116710 | Loss: 0.137878
+Step 116720 | Loss: 0.112620
+Step 116730 | Loss: 0.235050
+Step 116740 | Loss: 0.147497
+Step 116750 | Loss: 0.145936
+Step 116760 | Loss: 0.148010
+Step 116770 | Loss: 0.169599
+Step 116780 | Loss: 0.175368
+Step 116790 | Loss: 0.114799
+Step 116800 | Loss: 0.192075 | LR: 1.362785e-04 | Time: 19058.8s
+Step 116810 | Loss: 0.160785
+Step 116820 | Loss: 0.153015
+Step 116830 | Loss: 0.205433
+Step 116840 | Loss: 0.112864
+Step 116850 | Loss: 0.115323
+Step 116860 | Loss: 0.115040
+Step 116870 | Loss: 0.113020
+Step 116880 | Loss: 0.134667
+Step 116890 | Loss: 0.112234
+Step 116900 | Loss: 0.100470 | LR: 1.355272e-04 | Time: 19075.1s
+Step 116910 | Loss: 0.174095
+Step 116920 | Loss: 0.088210
+Step 116930 | Loss: 0.096338
+Step 116940 | Loss: 0.094977
+Step 116950 | Loss: 0.120379
+Step 116960 | Loss: 0.088477
+Step 116970 | Loss: 0.132980
+Step 116980 | Loss: 0.151823
+Step 116990 | Loss: 0.122581
+Step 117000 | Loss: 0.124189 | LR: 1.347774e-04 | Time: 19091.5s
+Step 117010 | Loss: 0.088825
+Step 117020 | Loss: 0.105484
+Step 117030 | Loss: 0.206845
+Step 117040 | Loss: 0.103241
+Step 117050 | Loss: 0.083332
+Step 117060 | Loss: 0.079403
+Step 117070 | Loss: 0.083717
+Step 117080 | Loss: 0.167998
+Step 117090 | Loss: 0.123079
+Step 117100 | Loss: 0.065013 | LR: 1.340291e-04 | Time: 19107.7s
+Step 117110 | Loss: 0.090567
+Step 117120 | Loss: 0.132921
+Step 117130 | Loss: 0.180401
+Step 117140 | Loss: 0.098313
+Step 117150 | Loss: 0.130460
+Step 117160 | Loss: 0.099531
+Step 117170 | Loss: 0.143185
+Step 117180 | Loss: 0.072749
+Step 117190 | Loss: 0.119689
+Step 117200 | Loss: 0.178417 | LR: 1.332823e-04 | Time: 19124.1s
+Step 117210 | Loss: 0.045902
+Step 117220 | Loss: 0.119526
+Step 117230 | Loss: 0.069129
+Step 117240 | Loss: 0.164227
+Step 117250 | Loss: 0.117851
+Step 117260 | Loss: 0.092335
+Step 117270 | Loss: 0.208695
+Step 117280 | Loss: 0.183727
+Step 117290 | Loss: 0.091845
+Step 117300 | Loss: 0.092062 | LR: 1.325370e-04 | Time: 19140.4s
+Step 117310 | Loss: 0.089809
+Step 117320 | Loss: 0.118322
+Step 117330 | Loss: 0.105264
+Step 117340 | Loss: 0.092580
+Step 117350 | Loss: 0.183204
+Step 117360 | Loss: 0.137765
+Step 117370 | Loss: 0.101920
+Step 117380 | Loss: 0.120924
+Step 117390 | Loss: 0.224697
+Step 117400 | Loss: 0.116959 | LR: 1.317932e-04 | Time: 19156.7s
+Step 117410 | Loss: 0.157942
+Step 117420 | Loss: 0.148400
+Step 117430 | Loss: 0.168139
+Step 117440 | Loss: 0.155059
+Step 117450 | Loss: 0.103248
+Step 117460 | Loss: 0.205277
+Step 117470 | Loss: 0.176118
+Step 117480 | Loss: 0.142079
+Step 117490 | Loss: 0.180748
+Step 117500 | Loss: 0.144306 | LR: 1.310509e-04 | Time: 19173.1s
+Step 117510 | Loss: 0.102600
+Step 117520 | Loss: 0.106304
+Step 117530 | Loss: 0.106698
+Step 117540 | Loss: 0.149364
+Step 117550 | Loss: 0.103172
+Step 117560 | Loss: 0.085960
+Step 117570 | Loss: 0.187754
+Step 117580 | Loss: 0.081154
+Step 117590 | Loss: 0.087294
+Step 117600 | Loss: 0.080947 | LR: 1.303101e-04 | Time: 19189.3s
+Step 117610 | Loss: 0.077149
+Step 117620 | Loss: 0.092240
+Step 117630 | Loss: 0.116192
+Step 117640 | Loss: 0.113725
+Step 117650 | Loss: 0.111235
+Step 117660 | Loss: 0.130092
+Step 117670 | Loss: 0.078382
+Step 117680 | Loss: 0.088569
+Step 117690 | Loss: 0.232192
+Step 117700 | Loss: 0.098756 | LR: 1.295708e-04 | Time: 19205.7s
+Step 117710 | Loss: 0.101856
+Step 117720 | Loss: 0.079688
+Step 117730 | Loss: 0.059501
+Step 117740 | Loss: 0.180883
+Step 117750 | Loss: 0.123331
+Step 117760 | Loss: 0.088647
+Step 117770 | Loss: 0.083045
+Step 117780 | Loss: 0.123078
+Step 117790 | Loss: 0.183793
+Step 117800 | Loss: 0.062309 | LR: 1.288331e-04 | Time: 19222.0s
+Step 117810 | Loss: 0.114545
+Step 117820 | Loss: 0.099728
+Step 117830 | Loss: 0.137871
+Step 117840 | Loss: 0.079542
+Step 117850 | Loss: 0.125219
+Step 117860 | Loss: 0.137277
+Step 117870 | Loss: 0.061502
+Step 117880 | Loss: 0.103482
+Step 117890 | Loss: 0.083104
+Step 117900 | Loss: 0.165796 | LR: 1.280968e-04 | Time: 19238.3s
+Step 117910 | Loss: 0.122577
+Step 117920 | Loss: 0.102478
+Step 117930 | Loss: 0.148082
+Step 117940 | Loss: 0.165844
+Step 117950 | Loss: 0.098473
+Step 117960 | Loss: 0.075144
+Step 117970 | Loss: 0.104067
+Step 117980 | Loss: 0.119014
+Step 117990 | Loss: 0.127920
+Step 118000 | Loss: 0.102370 | LR: 1.273621e-04 | Time: 19254.6s
+Step 118010 | Loss: 0.171828
+Step 118020 | Loss: 0.120928
+Step 118030 | Loss: 0.091752
+Step 118040 | Loss: 0.112298
+Step 118050 | Loss: 0.204410
+Step 118060 | Loss: 0.108342
+Step 118070 | Loss: 0.170322
+Step 118080 | Loss: 0.133894
+Step 118090 | Loss: 0.153069
+Step 118100 | Loss: 0.134780 | LR: 1.266290e-04 | Time: 19270.9s
+Step 118110 | Loss: 0.088820
+Step 118120 | Loss: 0.176706
+Step 118130 | Loss: 0.188917
+Step 118140 | Loss: 0.164064
+Step 118150 | Loss: 0.165760
+Step 118160 | Loss: 0.116527
+Step 118170 | Loss: 0.134976
+Step 118180 | Loss: 0.104848
+Step 118190 | Loss: 0.087703
+Step 118200 | Loss: 0.127951 | LR: 1.258974e-04 | Time: 19287.2s
+Step 118210 | Loss: 0.093768
+Step 118220 | Loss: 0.082538
+Step 118230 | Loss: 0.187984
+Step 118240 | Loss: 0.097493
+Step 118250 | Loss: 0.077715
+Step 118260 | Loss: 0.066339
+Step 118270 | Loss: 0.090597
+Step 118280 | Loss: 0.074451
+Step 118290 | Loss: 0.138092
+Step 118300 | Loss: 0.099953 | LR: 1.251674e-04 | Time: 19303.4s
+Step 118310 | Loss: 0.096819
+Step 118320 | Loss: 0.117531
+Step 118330 | Loss: 0.090253
+Step 118340 | Loss: 0.089685
+Step 118350 | Loss: 0.164990
+Step 118360 | Loss: 0.075261
+Step 118370 | Loss: 0.089899
+Step 118380 | Loss: 0.069944
+Step 118390 | Loss: 0.059004
+Step 118400 | Loss: 0.155127 | LR: 1.244389e-04 | Time: 19319.8s
+Step 118410 | Loss: 0.119755
+Step 118420 | Loss: 0.096316
+Step 118430 | Loss: 0.057162
+Step 118440 | Loss: 0.146209
+Step 118450 | Loss: 0.169358
+Step 118460 | Loss: 0.134798
+Step 118470 | Loss: 0.126893
+Step 118480 | Loss: 0.107488
+Step 118490 | Loss: 0.142422
+Step 118500 | Loss: 0.062811 | LR: 1.237121e-04 | Time: 19336.1s
+Step 118510 | Loss: 0.086362
+Step 118520 | Loss: 0.151895
+Step 118530 | Loss: 0.060239
+Step 118540 | Loss: 0.135736
+Step 118550 | Loss: 0.078966
+Step 118560 | Loss: 0.141093
+Step 118570 | Loss: 0.129571
+Step 118580 | Loss: 0.076001
+Step 118590 | Loss: 0.201338
+Step 118600 | Loss: 0.153576 | LR: 1.229867e-04 | Time: 19352.4s
+Step 118610 | Loss: 0.085683
+Step 118620 | Loss: 0.078170
+Step 118630 | Loss: 0.125316
+Step 118640 | Loss: 0.103959
+Step 118650 | Loss: 0.129637
+Step 118660 | Loss: 0.072331
+Step 118670 | Loss: 0.182345
+Step 118680 | Loss: 0.119572
+Step 118690 | Loss: 0.071521
+Step 118700 | Loss: 0.088196 | LR: 1.222630e-04 | Time: 19368.7s
+Step 118710 | Loss: 0.195413
+Step 118720 | Loss: 0.121588
+Step 118730 | Loss: 0.150231
+Step 118740 | Loss: 0.132328
+Step 118750 | Loss: 0.164875
+Step 118760 | Loss: 0.131596
+Step 118770 | Loss: 0.137340
+Step 118780 | Loss: 0.224866
+Step 118790 | Loss: 0.191443
+Step 118800 | Loss: 0.109920 | LR: 1.215409e-04 | Time: 19384.9s
+Step 118810 | Loss: 0.177320
+Step 118820 | Loss: 0.104891
+Step 118830 | Loss: 0.119453
+Step 118840 | Loss: 0.109024
+Step 118850 | Loss: 0.084560
+Step 118860 | Loss: 0.142853
+Step 118870 | Loss: 0.181011
+Step 118880 | Loss: 0.097922
+Step 118890 | Loss: 0.182668
+Step 118900 | Loss: 0.095562 | LR: 1.208204e-04 | Time: 19401.2s
+Step 118910 | Loss: 0.104003
+Step 118920 | Loss: 0.068434
+Step 118930 | Loss: 0.080594
+Step 118940 | Loss: 0.076426
+Step 118950 | Loss: 0.114197
+Step 118960 | Loss: 0.095357
+Step 118970 | Loss: 0.097902
+Step 118980 | Loss: 0.135482
+Step 118990 | Loss: 0.092427
+Step 119000 | Loss: 0.071608 | LR: 1.201014e-04 | Time: 19417.6s
+Step 119010 | Loss: 0.177661
+Step 119020 | Loss: 0.072562
+Step 119030 | Loss: 0.099736
+Step 119040 | Loss: 0.058942
+Step 119050 | Loss: 0.100769
+Step 119060 | Loss: 0.166697
+Step 119070 | Loss: 0.119003
+Step 119080 | Loss: 0.079535
+Step 119090 | Loss: 0.065437
+Step 119100 | Loss: 0.118018 | LR: 1.193841e-04 | Time: 19433.9s
+Step 119110 | Loss: 0.132398
+Step 119120 | Loss: 0.101270
+Step 119130 | Loss: 0.102968
+Step 119140 | Loss: 0.117857
+Step 119150 | Loss: 0.130689
+Step 119160 | Loss: 0.067966
+Step 119170 | Loss: 0.095360
+Step 119180 | Loss: 0.130973
+Step 119190 | Loss: 0.048656
+Step 119200 | Loss: 0.079691 | LR: 1.186684e-04 | Time: 19450.2s
+Step 119210 | Loss: 0.052063
+Step 119220 | Loss: 0.141111
+Step 119230 | Loss: 0.104638
+Step 119240 | Loss: 0.104863
+Step 119250 | Loss: 0.164445
+Step 119260 | Loss: 0.159472
+Step 119270 | Loss: 0.108063
+Step 119280 | Loss: 0.083363
+Step 119290 | Loss: 0.109922
+Step 119300 | Loss: 0.100644 | LR: 1.179543e-04 | Time: 19466.7s
+Step 119310 | Loss: 0.117137
+Step 119320 | Loss: 0.066116
+Step 119330 | Loss: 0.167781
+Step 119340 | Loss: 0.110961
+Step 119350 | Loss: 0.090522
+Step 119360 | Loss: 0.080775
+Step 119370 | Loss: 0.227295
+Step 119380 | Loss: 0.101137
+Step 119390 | Loss: 0.143270
+Step 119400 | Loss: 0.111441 | LR: 1.172419e-04 | Time: 19483.1s
+Step 119410 | Loss: 0.145644
+Step 119420 | Loss: 0.138383
+Step 119430 | Loss: 0.108813
+Step 119440 | Loss: 0.166036
+Step 119450 | Loss: 0.158121
+Step 119460 | Loss: 0.112619
+Step 119470 | Loss: 0.175860
+Step 119480 | Loss: 0.098586
+Step 119490 | Loss: 0.092763
+Step 119500 | Loss: 0.095972 | LR: 1.165311e-04 | Time: 19499.4s
+Step 119510 | Loss: 0.078861
+Step 119520 | Loss: 0.115078
+Step 119530 | Loss: 0.123885
+Step 119540 | Loss: 0.087509
+Step 119550 | Loss: 0.153026
+Step 119560 | Loss: 0.087461
+Step 119570 | Loss: 0.072196
+Step 119580 | Loss: 0.060849
+Step 119590 | Loss: 0.077311
+Step 119600 | Loss: 0.083824 | LR: 1.158219e-04 | Time: 19515.8s
+Step 119610 | Loss: 0.109181
+Step 119620 | Loss: 0.082819
+Step 119630 | Loss: 0.097099
+Step 119640 | Loss: 0.120546
+Step 119650 | Loss: 0.083951
+Step 119660 | Loss: 0.098972
+Step 119670 | Loss: 0.153742
+Step 119680 | Loss: 0.095510
+Step 119690 | Loss: 0.087662
+Step 119700 | Loss: 0.064244 | LR: 1.151144e-04 | Time: 19532.0s
+Step 119710 | Loss: 0.102582
+Step 119720 | Loss: 0.131849
+Step 119730 | Loss: 0.106768
+Step 119740 | Loss: 0.073014
+Step 119750 | Loss: 0.071258
+Step 119760 | Loss: 0.095722
+Step 119770 | Loss: 0.154071
+Step 119780 | Loss: 0.103478
+Step 119790 | Loss: 0.114295
+Step 119800 | Loss: 0.098992 | LR: 1.144085e-04 | Time: 19548.5s
+Step 119810 | Loss: 0.150380
+Step 119820 | Loss: 0.075285
+Step 119830 | Loss: 0.083489
+Step 119840 | Loss: 0.130498
+Step 119850 | Loss: 0.050208
+Step 119860 | Loss: 0.102558
+Step 119870 | Loss: 0.070717
+Step 119880 | Loss: 0.139662
+Step 119890 | Loss: 0.091279
+Step 119900 | Loss: 0.095840 | LR: 1.137043e-04 | Time: 19564.7s
+Step 119910 | Loss: 0.159285
+Step 119920 | Loss: 0.171225
+Step 119930 | Loss: 0.096012
+Step 119940 | Loss: 0.089984
+Step 119950 | Loss: 0.096567
+Step 119960 | Loss: 0.086746
+Step 119970 | Loss: 0.136025
+Step 119980 | Loss: 0.063711
+Step 119990 | Loss: 0.163594
+Step 120000 | Loss: 0.114634 | LR: 1.130018e-04 | Time: 19580.9s
+Step 120010 | Loss: 0.113218
+Step 120020 | Loss: 0.133512
+Step 120030 | Loss: 0.199189
+Step 120040 | Loss: 0.091337
+Step 120050 | Loss: 0.173917
+Step 120060 | Loss: 0.123323
+Step 120070 | Loss: 0.125257
+Step 120080 | Loss: 0.131029
+Step 120090 | Loss: 0.104948
+Step 120100 | Loss: 0.164866 | LR: 1.123009e-04 | Time: 19597.4s
+Step 120110 | Loss: 0.191103
+Step 120120 | Loss: 0.132500
+Step 120130 | Loss: 0.198057
+Step 120140 | Loss: 0.105630
+Step 120150 | Loss: 0.083107
+Step 120160 | Loss: 0.092221
+Step 120170 | Loss: 0.097523
+Step 120180 | Loss: 0.134790
+Step 120190 | Loss: 0.098087
+Step 120200 | Loss: 0.067155 | LR: 1.116017e-04 | Time: 19613.7s
+Step 120210 | Loss: 0.136084
+Step 120220 | Loss: 0.091486
+Step 120230 | Loss: 0.076602
+Step 120240 | Loss: 0.066869
+Step 120250 | Loss: 0.078877
+Step 120260 | Loss: 0.061943
+Step 120270 | Loss: 0.124333
+Step 120280 | Loss: 0.081010
+Step 120290 | Loss: 0.123105
+Step 120300 | Loss: 0.143743 | LR: 1.109042e-04 | Time: 19630.1s
+Step 120310 | Loss: 0.094707
+Step 120320 | Loss: 0.071421
+Step 120330 | Loss: 0.174227
+Step 120340 | Loss: 0.093626
+Step 120350 | Loss: 0.078234
+Step 120360 | Loss: 0.063575
+Step 120370 | Loss: 0.059777
+Step 120380 | Loss: 0.140907
+Step 120390 | Loss: 0.121322
+Step 120400 | Loss: 0.075662 | LR: 1.102084e-04 | Time: 19646.3s
+Step 120410 | Loss: 0.068254
+Step 120420 | Loss: 0.096281
+Step 120430 | Loss: 0.136683
+Step 120440 | Loss: 0.088304
+Step 120450 | Loss: 0.113373
+Step 120460 | Loss: 0.087721
+Step 120470 | Loss: 0.135327
+Step 120480 | Loss: 0.064454
+Step 120490 | Loss: 0.077094
+Step 120500 | Loss: 0.149461 | LR: 1.095143e-04 | Time: 19662.7s
+Step 120510 | Loss: 0.040621
+Step 120520 | Loss: 0.077540
+Step 120530 | Loss: 0.086731
+Step 120540 | Loss: 0.122145
+Step 120550 | Loss: 0.128547
+Step 120560 | Loss: 0.082613
+Step 120570 | Loss: 0.126950
+Step 120580 | Loss: 0.192969
+Step 120590 | Loss: 0.086642
+Step 120600 | Loss: 0.097878 | LR: 1.088219e-04 | Time: 19679.0s
+Step 120610 | Loss: 0.070985
+Step 120620 | Loss: 0.098070
+Step 120630 | Loss: 0.101821
+Step 120640 | Loss: 0.058892
+Step 120650 | Loss: 0.131473
+Step 120660 | Loss: 0.120467
+Step 120670 | Loss: 0.090742
+Step 120680 | Loss: 0.087052
+Step 120690 | Loss: 0.193161
+Step 120700 | Loss: 0.099443 | LR: 1.081312e-04 | Time: 19695.3s
+Step 120710 | Loss: 0.149984
+Step 120720 | Loss: 0.113940
+Step 120730 | Loss: 0.121693
+Step 120740 | Loss: 0.104333
+Step 120750 | Loss: 0.086904
+Step 120760 | Loss: 0.160031
+Step 120770 | Loss: 0.165505
+Step 120780 | Loss: 0.108537
+Step 120790 | Loss: 0.189365
+Step 120800 | Loss: 0.093608 | LR: 1.074423e-04 | Time: 19711.6s
+Step 120810 | Loss: 0.107367
+Step 120820 | Loss: 0.073059
+Step 120830 | Loss: 0.140119
+Step 120840 | Loss: 0.140756
+Step 120850 | Loss: 0.131142
+Step 120860 | Loss: 0.082959
+Step 120870 | Loss: 0.119615
+Step 120880 | Loss: 0.083025
+Step 120890 | Loss: 0.073510
+Step 120900 | Loss: 0.067283 | LR: 1.067550e-04 | Time: 19727.8s
+Step 120910 | Loss: 0.090280
+Step 120920 | Loss: 0.073522
+Step 120930 | Loss: 0.113502
+Step 120940 | Loss: 0.074829
+Step 120950 | Loss: 0.079315
+Step 120960 | Loss: 0.128211
+Step 120970 | Loss: 0.092337
+Step 120980 | Loss: 0.104896
+Step 120990 | Loss: 0.140577
+Step 121000 | Loss: 0.063564 | LR: 1.060695e-04 | Time: 19744.1s
+Step 121010 | Loss: 0.076198
+Step 121020 | Loss: 0.088859
+Step 121030 | Loss: 0.056904
+Step 121040 | Loss: 0.109572
+Step 121050 | Loss: 0.105910
+Step 121060 | Loss: 0.081716
+Step 121070 | Loss: 0.067521
+Step 121080 | Loss: 0.102802
+Step 121090 | Loss: 0.120224
+Step 121100 | Loss: 0.097281 | LR: 1.053857e-04 | Time: 19760.5s
+Step 121110 | Loss: 0.127130
+Step 121120 | Loss: 0.108128
+Step 121130 | Loss: 0.147952
+Step 121140 | Loss: 0.072645
+Step 121150 | Loss: 0.081177
+Step 121160 | Loss: 0.109623
+Step 121170 | Loss: 0.042639
+Step 121180 | Loss: 0.114300
+Step 121190 | Loss: 0.070314
+Step 121200 | Loss: 0.106505 | LR: 1.047037e-04 | Time: 19776.9s
+Step 121210 | Loss: 0.120873
+Step 121220 | Loss: 0.083997
+Step 121230 | Loss: 0.155229
+Step 121240 | Loss: 0.124045
+Step 121250 | Loss: 0.092300
+Step 121260 | Loss: 0.067691
+Step 121270 | Loss: 0.082830
+Step 121280 | Loss: 0.084300
+Step 121290 | Loss: 0.090844
+Step 121300 | Loss: 0.046233 | LR: 1.040234e-04 | Time: 19793.3s
+Step 121310 | Loss: 0.147990
+Step 121320 | Loss: 0.109174
+Step 121330 | Loss: 0.084883
+Step 121340 | Loss: 0.073933
+Step 121350 | Loss: 0.138133
+Step 121360 | Loss: 0.077338
+Step 121370 | Loss: 0.151195
+Step 121380 | Loss: 0.106583
+Step 121390 | Loss: 0.116610
+Step 121400 | Loss: 0.159696 | LR: 1.033449e-04 | Time: 19809.6s
+Step 121410 | Loss: 0.066941
+Step 121420 | Loss: 0.175786
+Step 121430 | Loss: 0.133403
+Step 121440 | Loss: 0.119010
+Step 121450 | Loss: 0.174867
+Step 121460 | Loss: 0.093266
+Step 121470 | Loss: 0.128248
+Step 121480 | Loss: 0.080853
+Step 121490 | Loss: 0.091647
+Step 121500 | Loss: 0.109939 | LR: 1.026681e-04 | Time: 19826.0s
+Step 121510 | Loss: 0.126327
+Step 121520 | Loss: 0.076773
+Step 121530 | Loss: 0.103926
+Step 121540 | Loss: 0.083974
+Step 121550 | Loss: 0.066255
+Step 121560 | Loss: 0.088286
+Step 121570 | Loss: 0.093180
+Step 121580 | Loss: 0.064351
+Step 121590 | Loss: 0.085853
+Step 121600 | Loss: 0.065144 | LR: 1.019931e-04 | Time: 19842.4s
+Step 121610 | Loss: 0.094896
+Step 121620 | Loss: 0.107852
+Step 121630 | Loss: 0.062276
+Step 121640 | Loss: 0.078950
+Step 121650 | Loss: 0.152681
+Step 121660 | Loss: 0.074224
+Step 121670 | Loss: 0.073716
+Step 121680 | Loss: 0.086004
+Step 121690 | Loss: 0.057763
+Step 121700 | Loss: 0.103980 | LR: 1.013199e-04 | Time: 19858.7s
+Step 121710 | Loss: 0.092710
+Step 121720 | Loss: 0.074662
+Step 121730 | Loss: 0.074196
+Step 121740 | Loss: 0.079793
+Step 121750 | Loss: 0.124009
+Step 121760 | Loss: 0.101452
+Step 121770 | Loss: 0.126197
+Step 121780 | Loss: 0.119418
+Step 121790 | Loss: 0.132097
+Step 121800 | Loss: 0.060556 | LR: 1.006484e-04 | Time: 19875.0s
+Step 121810 | Loss: 0.080649
+Step 121820 | Loss: 0.120243
+Step 121830 | Loss: 0.047658
+Step 121840 | Loss: 0.095889
+Step 121850 | Loss: 0.059506
+Step 121860 | Loss: 0.102702
+Step 121870 | Loss: 0.109250
+Step 121880 | Loss: 0.071801
+Step 121890 | Loss: 0.121312
+Step 121900 | Loss: 0.109514 | LR: 9.997877e-05 | Time: 19891.3s
+Step 121910 | Loss: 0.086047
+Step 121920 | Loss: 0.071280
+Step 121930 | Loss: 0.063878
+Step 121940 | Loss: 0.087896
+Step 121950 | Loss: 0.098574
+Step 121960 | Loss: 0.078680
+Step 121970 | Loss: 0.118026
+Step 121980 | Loss: 0.103337
+Step 121990 | Loss: 0.068468
+Step 122000 | Loss: 0.110370 | LR: 9.931089e-05 | Time: 19907.7s
+Step 122010 | Loss: 0.140157
+Step 122020 | Loss: 0.072567
+Step 122030 | Loss: 0.152682
+Step 122040 | Loss: 0.084260
+Step 122050 | Loss: 0.113158
+Step 122060 | Loss: 0.127763
+Step 122070 | Loss: 0.070392
+Step 122080 | Loss: 0.138541
+Step 122090 | Loss: 0.132138
+Step 122100 | Loss: 0.100267 | LR: 9.864481e-05 | Time: 19924.0s
+Step 122110 | Loss: 0.138403
+Step 122120 | Loss: 0.096219
+Step 122130 | Loss: 0.088408
+Step 122140 | Loss: 0.084974
+Step 122150 | Loss: 0.070765
+Step 122160 | Loss: 0.120103
+Step 122170 | Loss: 0.090315
+Step 122180 | Loss: 0.062058
+Step 122190 | Loss: 0.084043
+Step 122200 | Loss: 0.080443 | LR: 9.798054e-05 | Time: 19940.4s
+Step 122210 | Loss: 0.071334
+Step 122220 | Loss: 0.052192
+Step 122230 | Loss: 0.157011
+Step 122240 | Loss: 0.056719
+Step 122250 | Loss: 0.080789
+Step 122260 | Loss: 0.079933
+Step 122270 | Loss: 0.098454
+Step 122280 | Loss: 0.114598
+Step 122290 | Loss: 0.083204
+Step 122300 | Loss: 0.074923 | LR: 9.731807e-05 | Time: 19956.7s
+Step 122310 | Loss: 0.139022
+Step 122320 | Loss: 0.067650
+Step 122330 | Loss: 0.079448
+Step 122340 | Loss: 0.086038
+Step 122350 | Loss: 0.045820
+Step 122360 | Loss: 0.102346
+Step 122370 | Loss: 0.088749
+Step 122380 | Loss: 0.067692
+Step 122390 | Loss: 0.065738
+Step 122400 | Loss: 0.117128 | LR: 9.665742e-05 | Time: 19973.1s
+Step 122410 | Loss: 0.112103
+Step 122420 | Loss: 0.124857
+Step 122430 | Loss: 0.104352
+Step 122440 | Loss: 0.093935
+Step 122450 | Loss: 0.139156
+Step 122460 | Loss: 0.071112
+Step 122470 | Loss: 0.091156
+Step 122480 | Loss: 0.120720
+Step 122490 | Loss: 0.056681
+Step 122500 | Loss: 0.081884 | LR: 9.599858e-05 | Time: 19989.4s
+Step 122510 | Loss: 0.056863
+Step 122520 | Loss: 0.106088
+Step 122530 | Loss: 0.113000
+Step 122540 | Loss: 0.117469
+Step 122550 | Loss: 0.115369
+Step 122560 | Loss: 0.102437
+Step 122570 | Loss: 0.067101
+Step 122580 | Loss: 0.071643
+Step 122590 | Loss: 0.071728
+Step 122600 | Loss: 0.078597 | LR: 9.534158e-05 | Time: 20005.7s
+Step 122610 | Loss: 0.079063
+Step 122620 | Loss: 0.044235
+Step 122630 | Loss: 0.112852
+Step 122640 | Loss: 0.111242
+Step 122650 | Loss: 0.084232
+Step 122660 | Loss: 0.078697
+Step 122670 | Loss: 0.135852
+Step 122680 | Loss: 0.060738
+Step 122690 | Loss: 0.172703
+Step 122700 | Loss: 0.127818 | LR: 9.468640e-05 | Time: 20022.0s
+Step 122710 | Loss: 0.169277
+Step 122720 | Loss: 0.137907
+Step 122730 | Loss: 0.085629
+Step 122740 | Loss: 0.150355
+Step 122750 | Loss: 0.154406
+Step 122760 | Loss: 0.113940
+Step 122770 | Loss: 0.140734
+Step 122780 | Loss: 0.095930
+Step 122790 | Loss: 0.081712
+Step 122800 | Loss: 0.061520 | LR: 9.403307e-05 | Time: 20038.3s
+Step 122810 | Loss: 0.074200
+Step 122820 | Loss: 0.108043
+Step 122830 | Loss: 0.088859
+Step 122840 | Loss: 0.064738
+Step 122850 | Loss: 0.099988
+Step 122860 | Loss: 0.077603
+Step 122870 | Loss: 0.075996
+Step 122880 | Loss: 0.078681
+Step 122890 | Loss: 0.093693
+Step 122900 | Loss: 0.063088 | LR: 9.338158e-05 | Time: 20054.8s
+Step 122910 | Loss: 0.080474
+Step 122920 | Loss: 0.060564
+Step 122930 | Loss: 0.079532
+Step 122940 | Loss: 0.103921
+Step 122950 | Loss: 0.056379
+Step 122960 | Loss: 0.057375
+Step 122970 | Loss: 0.164877
+Step 122980 | Loss: 0.077572
+Step 122990 | Loss: 0.077737
+Step 123000 | Loss: 0.077216 | LR: 9.273194e-05 | Time: 20071.2s
+Step 123010 | Loss: 0.084550
+Step 123020 | Loss: 0.121896
+Step 123030 | Loss: 0.105511
+Step 123040 | Loss: 0.062300
+Step 123050 | Loss: 0.068705
+Step 123060 | Loss: 0.097530
+Step 123070 | Loss: 0.145148
+Step 123080 | Loss: 0.113147
+Step 123090 | Loss: 0.103536
+Step 123100 | Loss: 0.095229 | LR: 9.208415e-05 | Time: 20087.5s
+Step 123110 | Loss: 0.126531
+Step 123120 | Loss: 0.061138
+Step 123130 | Loss: 0.071913
+Step 123140 | Loss: 0.112875
+Step 123150 | Loss: 0.049772
+Step 123160 | Loss: 0.069941
+Step 123170 | Loss: 0.052789
+Step 123180 | Loss: 0.154853
+Step 123190 | Loss: 0.136478
+Step 123200 | Loss: 0.077844 | LR: 9.143823e-05 | Time: 20103.9s
+Step 123210 | Loss: 0.110623
+Step 123220 | Loss: 0.088056
+Step 123230 | Loss: 0.065855
+Step 123240 | Loss: 0.070570
+Step 123250 | Loss: 0.076332
+Step 123260 | Loss: 0.103081
+Step 123270 | Loss: 0.079112
+Step 123280 | Loss: 0.057133
+Step 123290 | Loss: 0.126721
+Step 123300 | Loss: 0.103757 | LR: 9.079417e-05 | Time: 20120.2s
+Step 123310 | Loss: 0.081209
+Step 123320 | Loss: 0.081184
+Step 123330 | Loss: 0.127427
+Step 123340 | Loss: 0.073541
+Step 123350 | Loss: 0.161786
+Step 123360 | Loss: 0.153270
+Step 123370 | Loss: 0.113191
+Step 123380 | Loss: 0.125856
+Step 123390 | Loss: 0.055192
+Step 123400 | Loss: 0.150296 | LR: 9.015199e-05 | Time: 20136.5s
+Step 123410 | Loss: 0.134561
+Step 123420 | Loss: 0.147315
+Step 123430 | Loss: 0.146169
+Step 123440 | Loss: 0.088134
+Step 123450 | Loss: 0.060657
+Step 123460 | Loss: 0.079058
+Step 123470 | Loss: 0.087468
+Step 123480 | Loss: 0.138280
+Step 123490 | Loss: 0.079967
+Step 123500 | Loss: 0.057240 | LR: 8.951168e-05 | Time: 20152.8s
+Step 123510 | Loss: 0.087257
+Step 123520 | Loss: 0.105978
+Step 123530 | Loss: 0.065638
+Step 123540 | Loss: 0.065047
+Step 123550 | Loss: 0.083672
+Step 123560 | Loss: 0.051286
+Step 123570 | Loss: 0.081045
+Step 123580 | Loss: 0.063795
+Step 123590 | Loss: 0.101753
+Step 123600 | Loss: 0.101075 | LR: 8.887326e-05 | Time: 20169.2s
+Step 123610 | Loss: 0.072858
+Step 123620 | Loss: 0.094324
+Step 123630 | Loss: 0.136094
+Step 123640 | Loss: 0.070473
+Step 123650 | Loss: 0.068556
+Step 123660 | Loss: 0.069325
+Step 123670 | Loss: 0.059793
+Step 123680 | Loss: 0.124215
+Step 123690 | Loss: 0.093107
+Step 123700 | Loss: 0.087363 | LR: 8.823673e-05 | Time: 20185.5s
+Step 123710 | Loss: 0.095773
+Step 123720 | Loss: 0.079877
+Step 123730 | Loss: 0.122946
+Step 123740 | Loss: 0.075683
+Step 123750 | Loss: 0.100530
+Step 123760 | Loss: 0.106747
+Step 123770 | Loss: 0.104706
+Step 123780 | Loss: 0.049189
+Step 123790 | Loss: 0.075297
+Step 123800 | Loss: 0.112842 | LR: 8.760210e-05 | Time: 20201.9s
+Step 123810 | Loss: 0.045682
+Step 123820 | Loss: 0.085788
+Step 123830 | Loss: 0.079192
+Step 123840 | Loss: 0.116307
+Step 123850 | Loss: 0.087303
+Step 123860 | Loss: 0.098489
+Step 123870 | Loss: 0.128596
+Step 123880 | Loss: 0.083889
+Step 123890 | Loss: 0.077811
+Step 123900 | Loss: 0.083660 | LR: 8.696937e-05 | Time: 20218.3s
+Step 123910 | Loss: 0.072645
+Step 123920 | Loss: 0.069660
+Step 123930 | Loss: 0.082603
+Step 123940 | Loss: 0.046503
+Step 123950 | Loss: 0.102786
+Step 123960 | Loss: 0.080310
+Step 123970 | Loss: 0.092812
+Step 123980 | Loss: 0.071061
+Step 123990 | Loss: 0.116548
+Step 124000 | Loss: 0.068285 | LR: 8.633854e-05 | Time: 20234.7s
+Step 124010 | Loss: 0.129301
+Step 124020 | Loss: 0.114448
+Step 124030 | Loss: 0.109748
+Step 124040 | Loss: 0.086739
+Step 124050 | Loss: 0.066797
+Step 124060 | Loss: 0.165430
+Step 124070 | Loss: 0.123079
+Step 124080 | Loss: 0.094781
+Step 124090 | Loss: 0.142180
+Step 124100 | Loss: 0.076365 | LR: 8.570963e-05 | Time: 20251.1s
+Step 124110 | Loss: 0.063969
+Step 124120 | Loss: 0.070948
+Step 124130 | Loss: 0.081944
+Step 124140 | Loss: 0.117929
+Step 124150 | Loss: 0.083403
+Step 124160 | Loss: 0.062119
+Step 124170 | Loss: 0.092711
+Step 124180 | Loss: 0.079782
+Step 124190 | Loss: 0.062429
+Step 124200 | Loss: 0.067339 | LR: 8.508264e-05 | Time: 20267.3s
+Step 124210 | Loss: 0.056719
+Step 124220 | Loss: 0.054897
+Step 124230 | Loss: 0.094209
+Step 124240 | Loss: 0.056678
+Step 124250 | Loss: 0.065397
+Step 124260 | Loss: 0.104943
+Step 124270 | Loss: 0.057465
+Step 124280 | Loss: 0.062806
+Step 124290 | Loss: 0.126749
+Step 124300 | Loss: 0.073590 | LR: 8.445757e-05 | Time: 20283.8s
+Step 124310 | Loss: 0.064629
+Step 124320 | Loss: 0.060058
+Step 124330 | Loss: 0.061962
+Step 124340 | Loss: 0.095567
+Step 124350 | Loss: 0.084584
+Step 124360 | Loss: 0.067517
+Step 124370 | Loss: 0.106058
+Step 124380 | Loss: 0.078066
+Step 124390 | Loss: 0.149856
+Step 124400 | Loss: 0.094414 | LR: 8.383443e-05 | Time: 20300.1s
+Step 124410 | Loss: 0.099028
+Step 124420 | Loss: 0.087016
+Step 124430 | Loss: 0.105414
+Step 124440 | Loss: 0.057367
+Step 124450 | Loss: 0.080215
+Step 124460 | Loss: 0.113795
+Step 124470 | Loss: 0.043870
+Step 124480 | Loss: 0.071461
+Step 124490 | Loss: 0.077779
+Step 124500 | Loss: 0.094809 | LR: 8.321322e-05 | Time: 20316.5s
+Step 124510 | Loss: 0.080848
+Step 124520 | Loss: 0.075674
+Step 124530 | Loss: 0.126029
+Step 124540 | Loss: 0.079722
+Step 124550 | Loss: 0.056300
+Step 124560 | Loss: 0.059593
+Step 124570 | Loss: 0.090988
+Step 124580 | Loss: 0.113609
+Step 124590 | Loss: 0.078539
+Step 124600 | Loss: 0.063820 | LR: 8.259396e-05 | Time: 20332.9s
+Step 124610 | Loss: 0.110963
+Step 124620 | Loss: 0.083645
+Step 124630 | Loss: 0.075075
+Step 124640 | Loss: 0.094485
+Step 124650 | Loss: 0.119506
+Step 124660 | Loss: 0.067509
+Step 124670 | Loss: 0.125050
+Step 124680 | Loss: 0.115859
+Step 124690 | Loss: 0.106022
+Step 124700 | Loss: 0.107144 | LR: 8.197665e-05 | Time: 20349.2s
+Step 124710 | Loss: 0.073739
+Step 124720 | Loss: 0.121425
+Step 124730 | Loss: 0.134942
+Step 124740 | Loss: 0.091493
+Step 124750 | Loss: 0.120527
+Step 124760 | Loss: 0.069367
+Step 124770 | Loss: 0.055493
+Step 124780 | Loss: 0.087728
+Step 124790 | Loss: 0.069895
+Step 124800 | Loss: 0.103193 | LR: 8.136128e-05 | Time: 20365.6s
+Step 124810 | Loss: 0.071547
+Step 124820 | Loss: 0.053240
+Step 124830 | Loss: 0.096428
+Step 124840 | Loss: 0.070430
+Step 124850 | Loss: 0.050537
+Step 124860 | Loss: 0.056324
+Step 124870 | Loss: 0.070926
+Step 124880 | Loss: 0.054931
+Step 124890 | Loss: 0.071610
+Step 124900 | Loss: 0.057011 | LR: 8.074787e-05 | Time: 20381.9s
+Step 124910 | Loss: 0.089293
+Step 124920 | Loss: 0.099544
+Step 124930 | Loss: 0.075413
+Step 124940 | Loss: 0.085470
+Step 124950 | Loss: 0.121697
+Step 124960 | Loss: 0.074729
+Step 124970 | Loss: 0.070498
+Step 124980 | Loss: 0.070200
+Step 124990 | Loss: 0.051775
+Step 125000 | Loss: 0.105377 | LR: 8.013643e-05 | Time: 20398.2s
+Step 125010 | Loss: 0.093030
+Step 125020 | Loss: 0.066645
+Step 125030 | Loss: 0.087763
+Step 125040 | Loss: 0.077578
+Step 125050 | Loss: 0.136967
+Step 125060 | Loss: 0.062506
+Step 125070 | Loss: 0.102389
+Step 125080 | Loss: 0.078041
+Step 125090 | Loss: 0.104627
+Step 125100 | Loss: 0.051127 | LR: 7.952695e-05 | Time: 20414.5s
+Step 125110 | Loss: 0.076845
+Step 125120 | Loss: 0.146516
+Step 125130 | Loss: 0.061220
+Step 125140 | Loss: 0.069963
+Step 125150 | Loss: 0.067202
+Step 125160 | Loss: 0.088304
+Step 125170 | Loss: 0.115733
+Step 125180 | Loss: 0.083352
+Step 125190 | Loss: 0.112232
+Step 125200 | Loss: 0.072246 | LR: 7.891945e-05 | Time: 20430.9s
+Step 125210 | Loss: 0.056365
+Step 125220 | Loss: 0.068452
+Step 125230 | Loss: 0.059968
+Step 125240 | Loss: 0.098194
+Step 125250 | Loss: 0.068353
+Step 125260 | Loss: 0.052451
+Step 125270 | Loss: 0.094462
+Step 125280 | Loss: 0.079040
+Step 125290 | Loss: 0.083501
+Step 125300 | Loss: 0.081059 | LR: 7.831393e-05 | Time: 20447.3s
+Step 125310 | Loss: 0.110252
+Step 125320 | Loss: 0.069687
+Step 125330 | Loss: 0.131677
+Step 125340 | Loss: 0.126378
+Step 125350 | Loss: 0.087681
+Step 125360 | Loss: 0.076137
+Step 125370 | Loss: 0.059019
+Step 125380 | Loss: 0.145266
+Step 125390 | Loss: 0.117043
+Step 125400 | Loss: 0.098186 | LR: 7.771039e-05 | Time: 20463.6s
+Step 125410 | Loss: 0.130727
+Step 125420 | Loss: 0.074282
+Step 125430 | Loss: 0.060397
+Step 125440 | Loss: 0.058546
+Step 125450 | Loss: 0.060822
+Step 125460 | Loss: 0.109167
+Step 125470 | Loss: 0.079708
+Step 125480 | Loss: 0.060047
+Step 125490 | Loss: 0.136860
+Step 125500 | Loss: 0.075739 | LR: 7.710885e-05 | Time: 20479.9s
+Step 125510 | Loss: 0.076940
+Step 125520 | Loss: 0.062425
+Step 125530 | Loss: 0.065182
+Step 125540 | Loss: 0.052574
+Step 125550 | Loss: 0.083619
+Step 125560 | Loss: 0.049008
+Step 125570 | Loss: 0.071022
+Step 125580 | Loss: 0.114312
+Step 125590 | Loss: 0.077507
+Step 125600 | Loss: 0.058263 | LR: 7.650930e-05 | Time: 20496.2s
+Step 125610 | Loss: 0.119860
+Step 125620 | Loss: 0.069120
+Step 125630 | Loss: 0.064385
+Step 125640 | Loss: 0.054750
+Step 125650 | Loss: 0.085633
+Step 125660 | Loss: 0.154424
+Step 125670 | Loss: 0.077332
+Step 125680 | Loss: 0.087005
+Step 125690 | Loss: 0.084831
+Step 125700 | Loss: 0.094881 | LR: 7.591174e-05 | Time: 20512.6s
+Step 125710 | Loss: 0.110582
+Step 125720 | Loss: 0.091622
+Step 125730 | Loss: 0.105199
+Step 125740 | Loss: 0.107265
+Step 125750 | Loss: 0.102058
+Step 125760 | Loss: 0.071241
+Step 125770 | Loss: 0.065839
+Step 125780 | Loss: 0.098119
+Step 125790 | Loss: 0.049987
+Step 125800 | Loss: 0.065942 | LR: 7.531620e-05 | Time: 20529.0s
+Step 125810 | Loss: 0.062795
+Step 125820 | Loss: 0.068864
+Step 125830 | Loss: 0.109222
+Step 125840 | Loss: 0.068511
+Step 125850 | Loss: 0.127667
+Step 125860 | Loss: 0.083379
+Step 125870 | Loss: 0.073356
+Step 125880 | Loss: 0.068662
+Step 125890 | Loss: 0.081092
+Step 125900 | Loss: 0.084374 | LR: 7.472267e-05 | Time: 20545.4s
+Step 125910 | Loss: 0.059022
+Step 125920 | Loss: 0.057588
+Step 125930 | Loss: 0.093259
+Step 125940 | Loss: 0.078048
+Step 125950 | Loss: 0.084007
+Step 125960 | Loss: 0.082190
+Step 125970 | Loss: 0.102790
+Step 125980 | Loss: 0.082924
+Step 125990 | Loss: 0.126585
+Step 126000 | Loss: 0.102194 | LR: 7.413115e-05 | Time: 20561.7s
+Step 126010 | Loss: 0.086742
+Step 126020 | Loss: 0.092055
+Step 126030 | Loss: 0.076773
+Step 126040 | Loss: 0.128121
+Step 126050 | Loss: 0.151514
+Step 126060 | Loss: 0.083028
+Step 126070 | Loss: 0.140995
+Step 126080 | Loss: 0.060738
+Step 126090 | Loss: 0.059297
+Step 126100 | Loss: 0.118801 | LR: 7.354166e-05 | Time: 20578.2s
+Step 126110 | Loss: 0.067954
+Step 126120 | Loss: 0.111505
+Step 126130 | Loss: 0.084175
+Step 126140 | Loss: 0.057887
+Step 126150 | Loss: 0.083890
+Step 126160 | Loss: 0.066300
+Step 126170 | Loss: 0.068827
+Step 126180 | Loss: 0.047421
+Step 126190 | Loss: 0.098766
+Step 126200 | Loss: 0.046632 | LR: 7.295419e-05 | Time: 20594.5s
+Step 126210 | Loss: 0.085550
+Step 126220 | Loss: 0.054613
+Step 126230 | Loss: 0.088178
+Step 126240 | Loss: 0.092396
+Step 126250 | Loss: 0.084437
+Step 126260 | Loss: 0.067926
+Step 126270 | Loss: 0.090830
+Step 126280 | Loss: 0.065178
+Step 126290 | Loss: 0.060984
+Step 126300 | Loss: 0.050531 | LR: 7.236876e-05 | Time: 20610.7s
+Step 126310 | Loss: 0.053780
+Step 126320 | Loss: 0.133582
+Step 126330 | Loss: 0.078040
+Step 126340 | Loss: 0.061526
+Step 126350 | Loss: 0.084906
+Step 126360 | Loss: 0.102511
+Step 126370 | Loss: 0.114742
+Step 126380 | Loss: 0.077748
+Step 126390 | Loss: 0.088118
+Step 126400 | Loss: 0.079188 | LR: 7.178537e-05 | Time: 20627.1s
+Step 126410 | Loss: 0.088947
+Step 126420 | Loss: 0.049086
+Step 126430 | Loss: 0.067033
+Step 126440 | Loss: 0.076362
+Step 126450 | Loss: 0.045051
+Step 126460 | Loss: 0.064347
+Step 126470 | Loss: 0.055034
+Step 126480 | Loss: 0.070130
+Step 126490 | Loss: 0.127288
+Step 126500 | Loss: 0.084341 | LR: 7.120401e-05 | Time: 20643.4s
+Step 126510 | Loss: 0.104630
+Step 126520 | Loss: 0.084817
+Step 126530 | Loss: 0.065457
+Step 126540 | Loss: 0.068515
+Step 126550 | Loss: 0.084202
+Step 126560 | Loss: 0.077710
+Step 126570 | Loss: 0.062295
+Step 126580 | Loss: 0.070231
+Step 126590 | Loss: 0.095489
+Step 126600 | Loss: 0.077599 | LR: 7.062471e-05 | Time: 20659.7s
+Step 126610 | Loss: 0.089026
+Step 126620 | Loss: 0.090056
+Step 126630 | Loss: 0.088084
+Step 126640 | Loss: 0.075510
+Step 126650 | Loss: 0.113631
+Step 126660 | Loss: 0.118309
+Step 126670 | Loss: 0.087194
+Step 126680 | Loss: 0.068317
+Step 126690 | Loss: 0.098235
+Step 126700 | Loss: 0.128187 | LR: 7.004746e-05 | Time: 20676.1s
+Step 126710 | Loss: 0.134018
+Step 126720 | Loss: 0.065666
+Step 126730 | Loss: 0.141053
+Step 126740 | Loss: 0.070681
+Step 126750 | Loss: 0.052463
+Step 126760 | Loss: 0.087947
+Step 126770 | Loss: 0.093320
+Step 126780 | Loss: 0.096992
+Step 126790 | Loss: 0.084368
+Step 126800 | Loss: 0.048891 | LR: 6.947227e-05 | Time: 20692.4s
+Step 126810 | Loss: 0.074095
+Step 126820 | Loss: 0.062245
+Step 126830 | Loss: 0.077217
+Step 126840 | Loss: 0.063569
+Step 126850 | Loss: 0.070798
+Step 126860 | Loss: 0.069984
+Step 126870 | Loss: 0.078259
+Step 126880 | Loss: 0.053737
+Step 126890 | Loss: 0.070916
+Step 126900 | Loss: 0.088111 | LR: 6.889914e-05 | Time: 20708.8s
+Step 126910 | Loss: 0.064534
+Step 126920 | Loss: 0.054156
+Step 126930 | Loss: 0.127595
+Step 126940 | Loss: 0.054864
+Step 126950 | Loss: 0.057145
+Step 126960 | Loss: 0.049239
+Step 126970 | Loss: 0.045942
+Step 126980 | Loss: 0.096142
+Step 126990 | Loss: 0.083433
+Step 127000 | Loss: 0.075042 | LR: 6.832808e-05 | Time: 20725.0s
+Step 127010 | Loss: 0.066520
+Step 127020 | Loss: 0.085982
+Step 127030 | Loss: 0.106610
+Step 127040 | Loss: 0.090070
+Step 127050 | Loss: 0.075949
+Step 127060 | Loss: 0.066405
+Step 127070 | Loss: 0.091225
+Step 127080 | Loss: 0.053577
+Step 127090 | Loss: 0.068609
+Step 127100 | Loss: 0.084768 | LR: 6.775910e-05 | Time: 20741.4s
+Step 127110 | Loss: 0.041044
+Step 127120 | Loss: 0.068688
+Step 127130 | Loss: 0.093471
+Step 127140 | Loss: 0.077946
+Step 127150 | Loss: 0.110550
+Step 127160 | Loss: 0.081844
+Step 127170 | Loss: 0.100756
+Step 127180 | Loss: 0.085602
+Step 127190 | Loss: 0.064188
+Step 127200 | Loss: 0.057693 | LR: 6.719220e-05 | Time: 20757.7s
+Step 127210 | Loss: 0.075137
+Step 127220 | Loss: 0.068516
+Step 127230 | Loss: 0.063347
+Step 127240 | Loss: 0.053546
+Step 127250 | Loss: 0.082890
+Step 127260 | Loss: 0.084723
+Step 127270 | Loss: 0.080995
+Step 127280 | Loss: 0.072117
+Step 127290 | Loss: 0.097738
+Step 127300 | Loss: 0.066348 | LR: 6.662738e-05 | Time: 20774.0s
+Step 127310 | Loss: 0.104114
+Step 127320 | Loss: 0.110053
+Step 127330 | Loss: 0.112034
+Step 127340 | Loss: 0.088818
+Step 127350 | Loss: 0.065866
+Step 127360 | Loss: 0.135029
+Step 127370 | Loss: 0.128796
+Step 127380 | Loss: 0.087765
+Step 127390 | Loss: 0.115835
+Step 127400 | Loss: 0.062341 | LR: 6.606465e-05 | Time: 20790.5s
+Step 127410 | Loss: 0.053705
+Step 127420 | Loss: 0.096498
+Step 127430 | Loss: 0.069500
+Step 127440 | Loss: 0.117453
+Step 127450 | Loss: 0.094216
+Step 127460 | Loss: 0.046031
+Step 127470 | Loss: 0.070280
+Step 127480 | Loss: 0.077635
+Step 127490 | Loss: 0.069903
+Step 127500 | Loss: 0.062415 | LR: 6.550401e-05 | Time: 20806.8s
+Step 127510 | Loss: 0.087439
+Step 127520 | Loss: 0.051162
+Step 127530 | Loss: 0.068687
+Step 127540 | Loss: 0.046448
+Step 127550 | Loss: 0.065379
+Step 127560 | Loss: 0.084990
+Step 127570 | Loss: 0.057491
+Step 127580 | Loss: 0.066521
+Step 127590 | Loss: 0.091092
+Step 127600 | Loss: 0.055958 | LR: 6.494547e-05 | Time: 20823.1s
+Step 127610 | Loss: 0.068973
+Step 127620 | Loss: 0.049696
+Step 127630 | Loss: 0.047541
+Step 127640 | Loss: 0.093991
+Step 127650 | Loss: 0.071507
+Step 127660 | Loss: 0.059137
+Step 127670 | Loss: 0.062124
+Step 127680 | Loss: 0.078464
+Step 127690 | Loss: 0.105104
+Step 127700 | Loss: 0.079887 | LR: 6.438904e-05 | Time: 20839.4s
+Step 127710 | Loss: 0.069437
+Step 127720 | Loss: 0.076608
+Step 127730 | Loss: 0.094021
+Step 127740 | Loss: 0.062334
+Step 127750 | Loss: 0.060665
+Step 127760 | Loss: 0.080811
+Step 127770 | Loss: 0.040565
+Step 127780 | Loss: 0.074846
+Step 127790 | Loss: 0.055665
+Step 127800 | Loss: 0.058876 | LR: 6.383472e-05 | Time: 20855.7s
+Step 127810 | Loss: 0.086806
+Step 127820 | Loss: 0.067515
+Step 127830 | Loss: 0.080492
+Step 127840 | Loss: 0.097062
+Step 127850 | Loss: 0.056591
+Step 127860 | Loss: 0.059632
+Step 127870 | Loss: 0.060197
+Step 127880 | Loss: 0.082078
+Step 127890 | Loss: 0.054624
+Step 127900 | Loss: 0.050521 | LR: 6.328251e-05 | Time: 20872.0s
+Step 127910 | Loss: 0.096501
+Step 127920 | Loss: 0.077373
+Step 127930 | Loss: 0.073909
+Step 127940 | Loss: 0.071639
+Step 127950 | Loss: 0.099214
+Step 127960 | Loss: 0.042349
+Step 127970 | Loss: 0.101912
+Step 127980 | Loss: 0.094713
+Step 127990 | Loss: 0.108655
+Step 128000 | Loss: 0.099788 | LR: 6.273242e-05 | Time: 20888.3s
+Step 128010 | Loss: 0.059697
+Step 128020 | Loss: 0.123071
+Step 128030 | Loss: 0.118508
+Step 128040 | Loss: 0.104966
+Step 128050 | Loss: 0.116869
+Step 128060 | Loss: 0.072039
+Step 128070 | Loss: 0.071304
+Step 128080 | Loss: 0.073135
+Step 128090 | Loss: 0.090397
+Step 128100 | Loss: 0.097323 | LR: 6.218446e-05 | Time: 20904.5s
+Step 128110 | Loss: 0.102950
+Step 128120 | Loss: 0.056472
+Step 128130 | Loss: 0.106251
+Step 128140 | Loss: 0.064127
+Step 128150 | Loss: 0.087750
+Step 128160 | Loss: 0.090441
+Step 128170 | Loss: 0.061895
+Step 128180 | Loss: 0.070694
+Step 128190 | Loss: 0.078956
+Step 128200 | Loss: 0.068165 | LR: 6.163862e-05 | Time: 20920.9s
+Step 128210 | Loss: 0.073551
+Step 128220 | Loss: 0.130865
+Step 128230 | Loss: 0.063163
+Step 128240 | Loss: 0.069389
+Step 128250 | Loss: 0.093826
+Step 128260 | Loss: 0.059261
+Step 128270 | Loss: 0.056254
+Step 128280 | Loss: 0.050582
+Step 128290 | Loss: 0.052115
+Step 128300 | Loss: 0.087329 | LR: 6.109492e-05 | Time: 20937.4s
+Step 128310 | Loss: 0.057939
+Step 128320 | Loss: 0.070171
+Step 128330 | Loss: 0.073912
+Step 128340 | Loss: 0.096003
+Step 128350 | Loss: 0.115054
+Step 128360 | Loss: 0.086480
+Step 128370 | Loss: 0.077668
+Step 128380 | Loss: 0.060217
+Step 128390 | Loss: 0.092601
+Step 128400 | Loss: 0.048033 | LR: 6.055336e-05 | Time: 20953.7s
+Step 128410 | Loss: 0.066404
+Step 128420 | Loss: 0.082727
+Step 128430 | Loss: 0.034794
+Step 128440 | Loss: 0.068382
+Step 128450 | Loss: 0.046894
+Step 128460 | Loss: 0.074995
+Step 128470 | Loss: 0.074589
+Step 128480 | Loss: 0.084269
+Step 128490 | Loss: 0.075491
+Step 128500 | Loss: 0.061756 | LR: 6.001394e-05 | Time: 20970.2s
+Step 128510 | Loss: 0.056270
+Step 128520 | Loss: 0.050773
+Step 128530 | Loss: 0.060090
+Step 128540 | Loss: 0.060428
+Step 128550 | Loss: 0.070292
+Step 128560 | Loss: 0.050357
+Step 128570 | Loss: 0.073561
+Step 128580 | Loss: 0.072367
+Step 128590 | Loss: 0.073101
+Step 128600 | Loss: 0.062124 | LR: 5.947667e-05 | Time: 20986.7s
+Step 128610 | Loss: 0.078636
+Step 128620 | Loss: 0.032064
+Step 128630 | Loss: 0.122632
+Step 128640 | Loss: 0.108205
+Step 128650 | Loss: 0.089203
+Step 128660 | Loss: 0.122419
+Step 128670 | Loss: 0.055739
+Step 128680 | Loss: 0.117328
+Step 128690 | Loss: 0.109181
+Step 128700 | Loss: 0.110490 | LR: 5.894155e-05 | Time: 21003.1s
+Step 128710 | Loss: 0.108129
+Step 128720 | Loss: 0.054210
+Step 128730 | Loss: 0.049892
+Step 128740 | Loss: 0.081493
+Step 128750 | Loss: 0.073604
+Step 128760 | Loss: 0.100771
+Step 128770 | Loss: 0.091742
+Step 128780 | Loss: 0.040780
+Step 128790 | Loss: 0.059203
+Step 128800 | Loss: 0.083237 | LR: 5.840859e-05 | Time: 21019.6s
+Step 128810 | Loss: 0.067402
+Step 128820 | Loss: 0.075417
+Step 128830 | Loss: 0.065317
+Step 128840 | Loss: 0.062281
+Step 128850 | Loss: 0.081898
+Step 128860 | Loss: 0.050706
+Step 128870 | Loss: 0.078457
+Step 128880 | Loss: 0.103318
+Step 128890 | Loss: 0.061141
+Step 128900 | Loss: 0.054644 | LR: 5.787780e-05 | Time: 21035.9s
+Step 128910 | Loss: 0.074560
+Step 128920 | Loss: 0.044800
+Step 128930 | Loss: 0.055484
+Step 128940 | Loss: 0.053737
+Step 128950 | Loss: 0.044521
+Step 128960 | Loss: 0.071254
+Step 128970 | Loss: 0.109449
+Step 128980 | Loss: 0.060696
+Step 128990 | Loss: 0.083898
+Step 129000 | Loss: 0.076454 | LR: 5.734917e-05 | Time: 21052.4s
+Step 129010 | Loss: 0.112690
+Step 129020 | Loss: 0.080526
+Step 129030 | Loss: 0.065241
+Step 129040 | Loss: 0.069450
+Step 129050 | Loss: 0.098066
+Step 129060 | Loss: 0.037669
+Step 129070 | Loss: 0.071822
+Step 129080 | Loss: 0.083713
+Step 129090 | Loss: 0.031406
+Step 129100 | Loss: 0.074892 | LR: 5.682272e-05 | Time: 21068.6s
+Step 129110 | Loss: 0.044573
+Step 129120 | Loss: 0.075418
+Step 129130 | Loss: 0.066898
+Step 129140 | Loss: 0.097265
+Step 129150 | Loss: 0.066600
+Step 129160 | Loss: 0.072785
+Step 129170 | Loss: 0.062997
+Step 129180 | Loss: 0.052118
+Step 129190 | Loss: 0.051266
+Step 129200 | Loss: 0.075921 | LR: 5.629844e-05 | Time: 21085.0s
+Step 129210 | Loss: 0.059010
+Step 129220 | Loss: 0.048702
+Step 129230 | Loss: 0.084824
+Step 129240 | Loss: 0.083907
+Step 129250 | Loss: 0.072450
+Step 129260 | Loss: 0.057892
+Step 129270 | Loss: 0.102157
+Step 129280 | Loss: 0.038327
+Step 129290 | Loss: 0.116494
+Step 129300 | Loss: 0.103358 | LR: 5.577634e-05 | Time: 21101.3s
+Step 129310 | Loss: 0.099070
+Step 129320 | Loss: 0.128395
+Step 129330 | Loss: 0.064388
+Step 129340 | Loss: 0.117070
+Step 129350 | Loss: 0.119458
+Step 129360 | Loss: 0.116911
+Step 129370 | Loss: 0.120910
+Step 129380 | Loss: 0.064418
+Step 129390 | Loss: 0.058416
+Step 129400 | Loss: 0.072145 | LR: 5.525643e-05 | Time: 21117.8s
+Step 129410 | Loss: 0.068779
+Step 129420 | Loss: 0.113694
+Step 129430 | Loss: 0.079341
+Step 129440 | Loss: 0.063582
+Step 129450 | Loss: 0.064793
+Step 129460 | Loss: 0.067145
+Step 129470 | Loss: 0.054437
+Step 129480 | Loss: 0.077780
+Step 129490 | Loss: 0.064920
+Step 129500 | Loss: 0.054667 | LR: 5.473872e-05 | Time: 21134.2s
+Step 129510 | Loss: 0.067197
+Step 129520 | Loss: 0.061444
+Step 129530 | Loss: 0.079548
+Step 129540 | Loss: 0.089899
+Step 129550 | Loss: 0.054208
+Step 129560 | Loss: 0.061398
+Step 129570 | Loss: 0.121637
+Step 129580 | Loss: 0.053190
+Step 129590 | Loss: 0.061796
+Step 129600 | Loss: 0.058062 | LR: 5.422319e-05 | Time: 21150.4s
+Step 129610 | Loss: 0.049418
+Step 129620 | Loss: 0.072843
+Step 129630 | Loss: 0.084266
+Step 129640 | Loss: 0.052549
+Step 129650 | Loss: 0.071223
+Step 129660 | Loss: 0.091397
+Step 129670 | Loss: 0.104532
+Step 129680 | Loss: 0.090999
+Step 129690 | Loss: 0.078135
+Step 129700 | Loss: 0.072185 | LR: 5.370987e-05 | Time: 21166.8s
+Step 129710 | Loss: 0.108864
+Step 129720 | Loss: 0.049664
+Step 129730 | Loss: 0.066007
+Step 129740 | Loss: 0.089652
+Step 129750 | Loss: 0.042978
+Step 129760 | Loss: 0.077369
+Step 129770 | Loss: 0.046627
+Step 129780 | Loss: 0.068739
+Step 129790 | Loss: 0.079849
+Step 129800 | Loss: 0.072808 | LR: 5.319875e-05 | Time: 21183.1s
+Step 129810 | Loss: 0.079215
+Step 129820 | Loss: 0.096321
+Step 129830 | Loss: 0.057845
+Step 129840 | Loss: 0.066583
+Step 129850 | Loss: 0.068593
+Step 129860 | Loss: 0.060884
+Step 129870 | Loss: 0.075682
+Step 129880 | Loss: 0.047977
+Step 129890 | Loss: 0.090377
+Step 129900 | Loss: 0.056760 | LR: 5.268985e-05 | Time: 21199.5s
+Step 129910 | Loss: 0.076737
+Step 129920 | Loss: 0.054340
+Step 129930 | Loss: 0.099042
+Step 129940 | Loss: 0.049776
+Step 129950 | Loss: 0.103431
+Step 129960 | Loss: 0.104502
+Step 129970 | Loss: 0.086317
+Step 129980 | Loss: 0.117675
+Step 129990 | Loss: 0.132007
+Step 130000 | Loss: 0.133391 | LR: 5.218315e-05 | Time: 21215.8s
+Step 130010 | Loss: 0.099708
+Step 130020 | Loss: 0.111626
+Step 130030 | Loss: 0.119809
+Step 130040 | Loss: 0.051268
+Step 130050 | Loss: 0.044777
+Step 130060 | Loss: 0.085571
+Step 130070 | Loss: 0.054834
+Step 130080 | Loss: 0.129368
+Step 130090 | Loss: 0.082475
+Step 130100 | Loss: 0.059032 | LR: 5.167868e-05 | Time: 21232.2s
+Step 130110 | Loss: 0.063516
+Step 130120 | Loss: 0.067144
+Step 130130 | Loss: 0.058307
+Step 130140 | Loss: 0.069995
+Step 130150 | Loss: 0.075007
+Step 130160 | Loss: 0.047830
+Step 130170 | Loss: 0.076382
+Step 130180 | Loss: 0.062718
+Step 130190 | Loss: 0.069081
+Step 130200 | Loss: 0.103364 | LR: 5.117643e-05 | Time: 21248.6s
+Step 130210 | Loss: 0.073816
+Step 130220 | Loss: 0.052610
+Step 130230 | Loss: 0.072838
+Step 130240 | Loss: 0.049203
+Step 130250 | Loss: 0.057306
+Step 130260 | Loss: 0.047162
+Step 130270 | Loss: 0.039818
+Step 130280 | Loss: 0.076061
+Step 130290 | Loss: 0.080772
+Step 130300 | Loss: 0.054861 | LR: 5.067641e-05 | Time: 21264.8s
+Step 130310 | Loss: 0.067827
+Step 130320 | Loss: 0.084217
+Step 130330 | Loss: 0.113087
+Step 130340 | Loss: 0.068527
+Step 130350 | Loss: 0.076080
+Step 130360 | Loss: 0.063173
+Step 130370 | Loss: 0.078279
+Step 130380 | Loss: 0.039730
+Step 130390 | Loss: 0.070265
+Step 130400 | Loss: 0.097759 | LR: 5.017862e-05 | Time: 21281.0s
+Step 130410 | Loss: 0.036199
+Step 130420 | Loss: 0.061817
+Step 130430 | Loss: 0.045225
+Step 130440 | Loss: 0.049971
+Step 130450 | Loss: 0.073385
+Step 130460 | Loss: 0.074331
+Step 130470 | Loss: 0.072772
+Step 130480 | Loss: 0.083256
+Step 130490 | Loss: 0.067118
+Step 130500 | Loss: 0.064273 | LR: 4.968306e-05 | Time: 21297.3s
+Step 130510 | Loss: 0.067739
+Step 130520 | Loss: 0.080430
+Step 130530 | Loss: 0.092165
+Step 130540 | Loss: 0.060518
+Step 130550 | Loss: 0.096279
+Step 130560 | Loss: 0.078364
+Step 130570 | Loss: 0.078937
+Step 130580 | Loss: 0.078568
+Step 130590 | Loss: 0.105481
+Step 130600 | Loss: 0.044695 | LR: 4.918975e-05 | Time: 21313.7s
+Step 130610 | Loss: 0.106043
+Step 130620 | Loss: 0.095244
+Step 130630 | Loss: 0.083118
+Step 130640 | Loss: 0.116995
+Step 130650 | Loss: 0.072649
+Step 130660 | Loss: 0.110780
+Step 130670 | Loss: 0.105876
+Step 130680 | Loss: 0.108470
+Step 130690 | Loss: 0.099077
+Step 130700 | Loss: 0.061603 | LR: 4.869868e-05 | Time: 21330.1s
+Step 130710 | Loss: 0.040166
+Step 130720 | Loss: 0.060769
+Step 130730 | Loss: 0.062348
+Step 130740 | Loss: 0.102488
+Step 130750 | Loss: 0.068697
+Step 130760 | Loss: 0.049309
+Step 130770 | Loss: 0.067660
+Step 130780 | Loss: 0.072925
+Step 130790 | Loss: 0.054091
+Step 130800 | Loss: 0.058823 | LR: 4.820986e-05 | Time: 21346.4s
+Step 130810 | Loss: 0.075723
+Step 130820 | Loss: 0.048159
+Step 130830 | Loss: 0.071890
+Step 130840 | Loss: 0.067038
+Step 130850 | Loss: 0.070242
+Step 130860 | Loss: 0.125777
+Step 130870 | Loss: 0.059052
+Step 130880 | Loss: 0.059013
+Step 130890 | Loss: 0.080154
+Step 130900 | Loss: 0.058584 | LR: 4.772330e-05 | Time: 21362.6s
+Step 130910 | Loss: 0.052444
+Step 130920 | Loss: 0.071508
+Step 130930 | Loss: 0.048396
+Step 130940 | Loss: 0.076989
+Step 130950 | Loss: 0.078668
+Step 130960 | Loss: 0.047187
+Step 130970 | Loss: 0.058213
+Step 130980 | Loss: 0.073034
+Step 130990 | Loss: 0.116069
+Step 131000 | Loss: 0.084457 | LR: 4.723899e-05 | Time: 21378.9s
+Step 131010 | Loss: 0.085586
+Step 131020 | Loss: 0.060449
+Step 131030 | Loss: 0.078072
+Step 131040 | Loss: 0.034260
+Step 131050 | Loss: 0.055298
+Step 131060 | Loss: 0.078093
+Step 131070 | Loss: 0.040832
+Step 131080 | Loss: 0.068101
+Step 131090 | Loss: 0.058626
+Step 131100 | Loss: 0.058840 | LR: 4.675695e-05 | Time: 21395.3s
+Step 131110 | Loss: 0.065302
+Step 131120 | Loss: 0.059184
+Step 131130 | Loss: 0.071093
+Step 131140 | Loss: 0.079882
+Step 131150 | Loss: 0.060380
+Step 131160 | Loss: 0.071459
+Step 131170 | Loss: 0.055469
+Step 131180 | Loss: 0.081299
+Step 131190 | Loss: 0.070517
+Step 131200 | Loss: 0.057844 | LR: 4.627718e-05 | Time: 21411.7s
+Step 131210 | Loss: 0.114168
+Step 131220 | Loss: 0.073602
+Step 131230 | Loss: 0.079521
+Step 131240 | Loss: 0.063194
+Step 131250 | Loss: 0.079429
+Step 131260 | Loss: 0.051350
+Step 131270 | Loss: 0.086957
+Step 131280 | Loss: 0.085044
+Step 131290 | Loss: 0.079213
+Step 131300 | Loss: 0.117044 | LR: 4.579967e-05 | Time: 21427.9s
+Step 131310 | Loss: 0.075414
+Step 131320 | Loss: 0.108848
+Step 131330 | Loss: 0.089291
+Step 131340 | Loss: 0.092211
+Step 131350 | Loss: 0.108076
+Step 131360 | Loss: 0.071483
+Step 131370 | Loss: 0.034546
+Step 131380 | Loss: 0.072126
+Step 131390 | Loss: 0.065631
+Step 131400 | Loss: 0.095178 | LR: 4.532445e-05 | Time: 21444.3s
+Step 131410 | Loss: 0.076092
+Step 131420 | Loss: 0.066410
+Step 131430 | Loss: 0.074105
+Step 131440 | Loss: 0.076258
+Step 131450 | Loss: 0.047759
+Step 131460 | Loss: 0.058236
+Step 131470 | Loss: 0.066091
+Step 131480 | Loss: 0.052255
+Step 131490 | Loss: 0.071865
+Step 131500 | Loss: 0.054777 | LR: 4.485150e-05 | Time: 21460.5s
+Step 131510 | Loss: 0.059337
+Step 131520 | Loss: 0.091163
+Step 131530 | Loss: 0.044786
+Step 131540 | Loss: 0.061401
+Step 131550 | Loss: 0.079929
+Step 131560 | Loss: 0.045552
+Step 131570 | Loss: 0.070684
+Step 131580 | Loss: 0.046125
+Step 131590 | Loss: 0.041301
+Step 131600 | Loss: 0.064673 | LR: 4.438084e-05 | Time: 21476.9s
+Step 131610 | Loss: 0.059775
+Step 131620 | Loss: 0.047543
+Step 131630 | Loss: 0.055413
+Step 131640 | Loss: 0.069366
+Step 131650 | Loss: 0.114957
+Step 131660 | Loss: 0.075072
+Step 131670 | Loss: 0.072594
+Step 131680 | Loss: 0.070338
+Step 131690 | Loss: 0.085240
+Step 131700 | Loss: 0.060341 | LR: 4.391246e-05 | Time: 21493.3s
+Step 131710 | Loss: 0.074156
+Step 131720 | Loss: 0.090475
+Step 131730 | Loss: 0.035529
+Step 131740 | Loss: 0.123463
+Step 131750 | Loss: 0.064110
+Step 131760 | Loss: 0.040968
+Step 131770 | Loss: 0.060060
+Step 131780 | Loss: 0.072480
+Step 131790 | Loss: 0.082135
+Step 131800 | Loss: 0.082848 | LR: 4.344638e-05 | Time: 21509.6s
+Step 131810 | Loss: 0.067892
+Step 131820 | Loss: 0.059711
+Step 131830 | Loss: 0.047828
+Step 131840 | Loss: 0.066130
+Step 131850 | Loss: 0.081809
+Step 131860 | Loss: 0.065247
+Step 131870 | Loss: 0.081550
+Step 131880 | Loss: 0.065101
+Step 131890 | Loss: 0.062493
+Step 131900 | Loss: 0.077025 | LR: 4.298260e-05 | Time: 21526.0s
+Step 131910 | Loss: 0.083321
+Step 131920 | Loss: 0.053240
+Step 131930 | Loss: 0.093024
+Step 131940 | Loss: 0.079743
+Step 131950 | Loss: 0.091273
+Step 131960 | Loss: 0.111893
+Step 131970 | Loss: 0.057411
+Step 131980 | Loss: 0.091731
+Step 131990 | Loss: 0.103469
+Step 132000 | Loss: 0.098582 | LR: 4.252112e-05 | Time: 21542.4s
+Step 132010 | Loss: 0.108046
+Step 132020 | Loss: 0.056993
+Step 132030 | Loss: 0.040942
+Step 132040 | Loss: 0.062494
+Step 132050 | Loss: 0.062684
+Step 132060 | Loss: 0.082005
+Step 132070 | Loss: 0.107625
+Step 132080 | Loss: 0.062112
+Step 132090 | Loss: 0.112455
+Step 132100 | Loss: 0.062284 | LR: 4.206194e-05 | Time: 21558.7s
+Step 132110 | Loss: 0.064175
+Step 132120 | Loss: 0.054358
+Step 132130 | Loss: 0.057599
+Step 132140 | Loss: 0.042395
+Step 132150 | Loss: 0.057508
+Step 132160 | Loss: 0.053049
+Step 132170 | Loss: 0.054212
+Step 132180 | Loss: 0.083920
+Step 132190 | Loss: 0.049340
+Step 132200 | Loss: 0.063558 | LR: 4.160507e-05 | Time: 21575.1s
+Step 132210 | Loss: 0.082844
+Step 132220 | Loss: 0.045884
+Step 132230 | Loss: 0.068275
+Step 132240 | Loss: 0.051629
+Step 132250 | Loss: 0.075929
+Step 132260 | Loss: 0.064256
+Step 132270 | Loss: 0.054967
+Step 132280 | Loss: 0.045369
+Step 132290 | Loss: 0.054492
+Step 132300 | Loss: 0.061602 | LR: 4.115051e-05 | Time: 21591.4s
+Step 132310 | Loss: 0.115987
+Step 132320 | Loss: 0.064851
+Step 132330 | Loss: 0.068317
+Step 132340 | Loss: 0.059898
+Step 132350 | Loss: 0.095647
+Step 132360 | Loss: 0.043288
+Step 132370 | Loss: 0.061265
+Step 132380 | Loss: 0.079526
+Step 132390 | Loss: 0.044219
+Step 132400 | Loss: 0.086267 | LR: 4.069828e-05 | Time: 21607.8s
+Step 132410 | Loss: 0.034166
+Step 132420 | Loss: 0.042134
+Step 132430 | Loss: 0.071676
+Step 132440 | Loss: 0.080742
+Step 132450 | Loss: 0.082725
+Step 132460 | Loss: 0.051966
+Step 132470 | Loss: 0.071940
+Step 132480 | Loss: 0.053996
+Step 132490 | Loss: 0.085397
+Step 132500 | Loss: 0.060332 | LR: 4.024836e-05 | Time: 21624.2s
+Step 132510 | Loss: 0.064992
+Step 132520 | Loss: 0.053920
+Step 132530 | Loss: 0.087365
+Step 132540 | Loss: 0.053832
+Step 132550 | Loss: 0.053797
+Step 132560 | Loss: 0.058966
+Step 132570 | Loss: 0.098992
+Step 132580 | Loss: 0.037001
+Step 132590 | Loss: 0.090540
+Step 132600 | Loss: 0.102182 | LR: 3.980077e-05 | Time: 21640.5s
+Step 132610 | Loss: 0.088421
+Step 132620 | Loss: 0.096140
+Step 132630 | Loss: 0.060972
+Step 132640 | Loss: 0.089904
+Step 132650 | Loss: 0.094268
+Step 132660 | Loss: 0.085618
+Step 132670 | Loss: 0.093377
+Step 132680 | Loss: 0.058941
+Step 132690 | Loss: 0.048900
+Step 132700 | Loss: 0.077241 | LR: 3.935551e-05 | Time: 21656.8s
+Step 132710 | Loss: 0.062158
+Step 132720 | Loss: 0.092316
+Step 132730 | Loss: 0.080780
+Step 132740 | Loss: 0.059097
+Step 132750 | Loss: 0.102716
+Step 132760 | Loss: 0.072190
+Step 132770 | Loss: 0.049112
+Step 132780 | Loss: 0.049146
+Step 132790 | Loss: 0.066783
+Step 132800 | Loss: 0.049538 | LR: 3.891258e-05 | Time: 21673.1s
+Step 132810 | Loss: 0.064253
+Step 132820 | Loss: 0.047006
+Step 132830 | Loss: 0.056940
+Step 132840 | Loss: 0.076098
+Step 132850 | Loss: 0.055292
+Step 132860 | Loss: 0.057066
+Step 132870 | Loss: 0.084532
+Step 132880 | Loss: 0.044163
+Step 132890 | Loss: 0.048189
+Step 132900 | Loss: 0.090938 | LR: 3.847199e-05 | Time: 21689.4s
+Step 132910 | Loss: 0.034443
+Step 132920 | Loss: 0.054447
+Step 132930 | Loss: 0.050960
+Step 132940 | Loss: 0.049054
+Step 132950 | Loss: 0.065316
+Step 132960 | Loss: 0.084447
+Step 132970 | Loss: 0.155724
+Step 132980 | Loss: 0.061456
+Step 132990 | Loss: 0.057346
+Step 133000 | Loss: 0.065916 | LR: 3.803374e-05 | Time: 21705.8s
+Step 133010 | Loss: 0.088110
+Step 133020 | Loss: 0.057446
+Step 133030 | Loss: 0.066440
+Step 133040 | Loss: 0.087641
+Step 133050 | Loss: 0.042136
+Step 133060 | Loss: 0.071175
+Step 133070 | Loss: 0.056458
+Step 133080 | Loss: 0.048357
+Step 133090 | Loss: 0.075537
+Step 133100 | Loss: 0.076695 | LR: 3.759784e-05 | Time: 21722.1s
+Step 133110 | Loss: 0.069160
+Step 133120 | Loss: 0.071239
+Step 133130 | Loss: 0.068924
+Step 133140 | Loss: 0.056334
+Step 133150 | Loss: 0.065274
+Step 133160 | Loss: 0.070304
+Step 133170 | Loss: 0.064379
+Step 133180 | Loss: 0.050726
+Step 133190 | Loss: 0.088159
+Step 133200 | Loss: 0.059402 | LR: 3.716429e-05 | Time: 21738.4s
+Step 133210 | Loss: 0.051591
+Step 133220 | Loss: 0.077000
+Step 133230 | Loss: 0.077256
+Step 133240 | Loss: 0.041717
+Step 133250 | Loss: 0.088076
+Step 133260 | Loss: 0.084310
+Step 133270 | Loss: 0.079478
+Step 133280 | Loss: 0.091416
+Step 133290 | Loss: 0.037685
+Step 133300 | Loss: 0.080739 | LR: 3.673308e-05 | Time: 21754.7s
+Step 133310 | Loss: 0.085049
+Step 133320 | Loss: 0.087683
+Step 133330 | Loss: 0.091763
+Step 133340 | Loss: 0.053179
+Step 133350 | Loss: 0.072936
+Step 133360 | Loss: 0.091439
+Step 133370 | Loss: 0.069432
+Step 133380 | Loss: 0.087135
+Step 133390 | Loss: 0.073698
+Step 133400 | Loss: 0.073569 | LR: 3.630424e-05 | Time: 21771.1s
+Step 133410 | Loss: 0.088832
+Step 133420 | Loss: 0.061309
+Step 133430 | Loss: 0.046363
+Step 133440 | Loss: 0.057376
+Step 133450 | Loss: 0.072220
+Step 133460 | Loss: 0.047829
+Step 133470 | Loss: 0.064781
+Step 133480 | Loss: 0.052249
+Step 133490 | Loss: 0.060331
+Step 133500 | Loss: 0.074495 | LR: 3.587776e-05 | Time: 21787.4s
+Step 133510 | Loss: 0.056464
+Step 133520 | Loss: 0.046205
+Step 133530 | Loss: 0.085979
+Step 133540 | Loss: 0.045417
+Step 133550 | Loss: 0.073727
+Step 133560 | Loss: 0.060174
+Step 133570 | Loss: 0.039969
+Step 133580 | Loss: 0.057524
+Step 133590 | Loss: 0.066873
+Step 133600 | Loss: 0.049275 | LR: 3.545364e-05 | Time: 21803.7s
+Step 133610 | Loss: 0.061927
+Step 133620 | Loss: 0.071781
+Step 133630 | Loss: 0.125065
+Step 133640 | Loss: 0.063425
+Step 133650 | Loss: 0.066034
+Step 133660 | Loss: 0.060948
+Step 133670 | Loss: 0.083166
+Step 133680 | Loss: 0.047868
+Step 133690 | Loss: 0.067769
+Step 133700 | Loss: 0.068859 | LR: 3.503189e-05 | Time: 21820.1s
+Step 133710 | Loss: 0.037966
+Step 133720 | Loss: 0.068127
+Step 133730 | Loss: 0.035977
+Step 133740 | Loss: 0.042838
+Step 133750 | Loss: 0.065974
+Step 133760 | Loss: 0.052100
+Step 133770 | Loss: 0.070203
+Step 133780 | Loss: 0.061480
+Step 133790 | Loss: 0.050457
+Step 133800 | Loss: 0.041037 | LR: 3.461251e-05 | Time: 21836.4s
+Step 133810 | Loss: 0.047880
+Step 133820 | Loss: 0.055370
+Step 133830 | Loss: 0.070347
+Step 133840 | Loss: 0.035766
+Step 133850 | Loss: 0.074877
+Step 133860 | Loss: 0.062757
+Step 133870 | Loss: 0.055034
+Step 133880 | Loss: 0.047027
+Step 133890 | Loss: 0.088557
+Step 133900 | Loss: 0.026297 | LR: 3.419551e-05 | Time: 21852.8s
+Step 133910 | Loss: 0.082234
+Step 133920 | Loss: 0.078292
+Step 133930 | Loss: 0.080983
+Step 133940 | Loss: 0.074241
+Step 133950 | Loss: 0.045327
+Step 133960 | Loss: 0.076739
+Step 133970 | Loss: 0.085389
+Step 133980 | Loss: 0.079566
+Step 133990 | Loss: 0.086729
+Step 134000 | Loss: 0.049535 | LR: 3.378089e-05 | Time: 21869.2s
+Step 134010 | Loss: 0.041954
+Step 134020 | Loss: 0.088135
+Step 134030 | Loss: 0.062462
+Step 134040 | Loss: 0.090059
+Step 134050 | Loss: 0.067465
+Step 134060 | Loss: 0.056836
+Step 134070 | Loss: 0.063814
+Step 134080 | Loss: 0.078543
+Step 134090 | Loss: 0.078092
+Step 134100 | Loss: 0.051580 | LR: 3.336865e-05 | Time: 21885.4s
+Step 134110 | Loss: 0.075404
+Step 134120 | Loss: 0.052253
+Step 134130 | Loss: 0.063802
+Step 134140 | Loss: 0.047521
+Step 134150 | Loss: 0.051958
+Step 134160 | Loss: 0.085822
+Step 134170 | Loss: 0.051522
+Step 134180 | Loss: 0.068421
+Step 134190 | Loss: 0.083248
+Step 134200 | Loss: 0.049417 | LR: 3.295880e-05 | Time: 21901.9s
+Step 134210 | Loss: 0.060902
+Step 134220 | Loss: 0.053318
+Step 134230 | Loss: 0.048501
+Step 134240 | Loss: 0.061052
+Step 134250 | Loss: 0.051868
+Step 134260 | Loss: 0.056177
+Step 134270 | Loss: 0.055276
+Step 134280 | Loss: 0.063698
+Step 134290 | Loss: 0.092574
+Step 134300 | Loss: 0.052279 | LR: 3.255134e-05 | Time: 21918.2s
+Step 134310 | Loss: 0.058853
+Step 134320 | Loss: 0.058885
+Step 134330 | Loss: 0.076479
+Step 134340 | Loss: 0.059386
+Step 134350 | Loss: 0.054061
+Step 134360 | Loss: 0.070711
+Step 134370 | Loss: 0.045773
+Step 134380 | Loss: 0.090244
+Step 134390 | Loss: 0.054258
+Step 134400 | Loss: 0.029870 | LR: 3.214628e-05 | Time: 21934.5s
+Step 134410 | Loss: 0.071374
+Step 134420 | Loss: 0.068514
+Step 134430 | Loss: 0.081622
+Step 134440 | Loss: 0.059597
+Step 134450 | Loss: 0.048366
+Step 134460 | Loss: 0.039658
+Step 134470 | Loss: 0.054790
+Step 134480 | Loss: 0.070166
+Step 134490 | Loss: 0.082904
+Step 134500 | Loss: 0.041683 | LR: 3.174361e-05 | Time: 21950.9s
+Step 134510 | Loss: 0.070408
+Step 134520 | Loss: 0.053761
+Step 134530 | Loss: 0.079712
+Step 134540 | Loss: 0.056861
+Step 134550 | Loss: 0.080174
+Step 134560 | Loss: 0.028342
+Step 134570 | Loss: 0.073740
+Step 134580 | Loss: 0.073407
+Step 134590 | Loss: 0.070186
+Step 134600 | Loss: 0.083865 | LR: 3.134334e-05 | Time: 21967.2s
+Step 134610 | Loss: 0.035516
+Step 134620 | Loss: 0.070124
+Step 134630 | Loss: 0.078415
+Step 134640 | Loss: 0.072459
+Step 134650 | Loss: 0.088407
+Step 134660 | Loss: 0.045618
+Step 134670 | Loss: 0.035341
+Step 134680 | Loss: 0.080463
+Step 134690 | Loss: 0.052651
+Step 134700 | Loss: 0.081342 | LR: 3.094548e-05 | Time: 21983.5s
+Step 134710 | Loss: 0.080673
+Step 134720 | Loss: 0.052916
+Step 134730 | Loss: 0.070130
+Step 134740 | Loss: 0.057682
+Step 134750 | Loss: 0.059347
+Step 134760 | Loss: 0.065272
+Step 134770 | Loss: 0.074206
+Step 134780 | Loss: 0.049357
+Step 134790 | Loss: 0.082447
+Step 134800 | Loss: 0.056469 | LR: 3.055003e-05 | Time: 21999.8s
+Step 134810 | Loss: 0.060679
+Step 134820 | Loss: 0.079657
+Step 134830 | Loss: 0.055638
+Step 134840 | Loss: 0.049379
+Step 134850 | Loss: 0.086995
+Step 134860 | Loss: 0.031924
+Step 134870 | Loss: 0.064097
+Step 134880 | Loss: 0.049494
+Step 134890 | Loss: 0.044435
+Step 134900 | Loss: 0.051025 | LR: 3.015699e-05 | Time: 22016.1s
+Step 134910 | Loss: 0.067952
+Step 134920 | Loss: 0.049788
+Step 134930 | Loss: 0.052280
+Step 134940 | Loss: 0.069392
+Step 134950 | Loss: 0.113114
+Step 134960 | Loss: 0.060123
+Step 134970 | Loss: 0.069009
+Step 134980 | Loss: 0.068119
+Step 134990 | Loss: 0.084261
+Step 135000 | Loss: 0.055908 | LR: 2.976637e-05 | Time: 22032.3s
+Step 135010 | Loss: 0.085904
+Step 135020 | Loss: 0.082018
+Step 135030 | Loss: 0.027803
+Step 135040 | Loss: 0.065397
+Step 135050 | Loss: 0.032478
+Step 135060 | Loss: 0.037855
+Step 135070 | Loss: 0.062752
+Step 135080 | Loss: 0.052486
+Step 135090 | Loss: 0.062668
+Step 135100 | Loss: 0.071591 | LR: 2.937816e-05 | Time: 22048.6s
+Step 135110 | Loss: 0.052544
+Step 135120 | Loss: 0.039266
+Step 135130 | Loss: 0.051330
+Step 135140 | Loss: 0.056505
+Step 135150 | Loss: 0.087234
+Step 135160 | Loss: 0.034705
+Step 135170 | Loss: 0.072854
+Step 135180 | Loss: 0.049122
+Step 135190 | Loss: 0.063533
+Step 135200 | Loss: 0.057152 | LR: 2.899238e-05 | Time: 22064.9s
+Step 135210 | Loss: 0.074130
+Step 135220 | Loss: 0.047687
+Step 135230 | Loss: 0.073584
+Step 135240 | Loss: 0.079091
+Step 135250 | Loss: 0.078916
+Step 135260 | Loss: 0.073700
+Step 135270 | Loss: 0.053946
+Step 135280 | Loss: 0.076175
+Step 135290 | Loss: 0.092258
+Step 135300 | Loss: 0.059468 | LR: 2.860903e-05 | Time: 22081.3s
+Step 135310 | Loss: 0.085174
+Step 135320 | Loss: 0.053976
+Step 135330 | Loss: 0.035109
+Step 135340 | Loss: 0.065669
+Step 135350 | Loss: 0.048723
+Step 135360 | Loss: 0.075801
+Step 135370 | Loss: 0.085364
+Step 135380 | Loss: 0.045725
+Step 135390 | Loss: 0.068965
+Step 135400 | Loss: 0.079137 | LR: 2.822810e-05 | Time: 22097.6s
+Step 135410 | Loss: 0.046805
+Step 135420 | Loss: 0.056696
+Step 135430 | Loss: 0.072714
+Step 135440 | Loss: 0.051054
+Step 135450 | Loss: 0.064404
+Step 135460 | Loss: 0.048644
+Step 135470 | Loss: 0.054478
+Step 135480 | Loss: 0.079813
+Step 135490 | Loss: 0.043234
+Step 135500 | Loss: 0.053054 | LR: 2.784961e-05 | Time: 22114.1s
+Step 135510 | Loss: 0.074726
+Step 135520 | Loss: 0.044533
+Step 135530 | Loss: 0.051418
+Step 135540 | Loss: 0.043238
+Step 135550 | Loss: 0.048361
+Step 135560 | Loss: 0.048914
+Step 135570 | Loss: 0.047969
+Step 135580 | Loss: 0.048663
+Step 135590 | Loss: 0.061887
+Step 135600 | Loss: 0.078020 | LR: 2.747356e-05 | Time: 22130.5s
+Step 135610 | Loss: 0.096605
+Step 135620 | Loss: 0.074859
+Step 135630 | Loss: 0.083119
+Step 135640 | Loss: 0.071071
+Step 135650 | Loss: 0.082713
+Step 135660 | Loss: 0.057888
+Step 135670 | Loss: 0.059209
+Step 135680 | Loss: 0.067923
+Step 135690 | Loss: 0.032584
+Step 135700 | Loss: 0.060085 | LR: 2.709994e-05 | Time: 22146.8s
+Step 135710 | Loss: 0.046068
+Step 135720 | Loss: 0.034260
+Step 135730 | Loss: 0.059091
+Step 135740 | Loss: 0.058463
+Step 135750 | Loss: 0.051951
+Step 135760 | Loss: 0.052249
+Step 135770 | Loss: 0.056344
+Step 135780 | Loss: 0.046396
+Step 135790 | Loss: 0.047676
+Step 135800 | Loss: 0.049492 | LR: 2.672877e-05 | Time: 22163.1s
+Step 135810 | Loss: 0.067492
+Step 135820 | Loss: 0.041523
+Step 135830 | Loss: 0.069668
+Step 135840 | Loss: 0.051198
+Step 135850 | Loss: 0.059231
+Step 135860 | Loss: 0.044404
+Step 135870 | Loss: 0.066252
+Step 135880 | Loss: 0.034411
+Step 135890 | Loss: 0.064768
+Step 135900 | Loss: 0.071103 | LR: 2.636004e-05 | Time: 22179.5s
+Step 135910 | Loss: 0.066544
+Step 135920 | Loss: 0.067528
+Step 135930 | Loss: 0.036228
+Step 135940 | Loss: 0.090716
+Step 135950 | Loss: 0.072742
+Step 135960 | Loss: 0.070384
+Step 135970 | Loss: 0.087684
+Step 135980 | Loss: 0.047987
+Step 135990 | Loss: 0.033951
+Step 136000 | Loss: 0.073423 | LR: 2.599377e-05 | Time: 22195.8s
+Step 136010 | Loss: 0.065475
+Step 136020 | Loss: 0.078004
+Step 136030 | Loss: 0.078378
+Step 136040 | Loss: 0.043017
+Step 136050 | Loss: 0.067554
+Step 136060 | Loss: 0.069896
+Step 136070 | Loss: 0.052251
+Step 136080 | Loss: 0.047930
+Step 136090 | Loss: 0.061702
+Step 136100 | Loss: 0.044272 | LR: 2.562995e-05 | Time: 22212.1s
+Step 136110 | Loss: 0.062984
+Step 136120 | Loss: 0.061718
+Step 136130 | Loss: 0.054539
+Step 136140 | Loss: 0.077380
+Step 136150 | Loss: 0.057276
+Step 136160 | Loss: 0.048714
+Step 136170 | Loss: 0.066863
+Step 136180 | Loss: 0.029957
+Step 136190 | Loss: 0.044164
+Step 136200 | Loss: 0.049601 | LR: 2.526858e-05 | Time: 22228.4s
+Step 136210 | Loss: 0.043594
+Step 136220 | Loss: 0.051400
+Step 136230 | Loss: 0.049335
+Step 136240 | Loss: 0.039754
+Step 136250 | Loss: 0.053078
+Step 136260 | Loss: 0.066098
+Step 136270 | Loss: 0.090300
+Step 136280 | Loss: 0.072763
+Step 136290 | Loss: 0.059164
+Step 136300 | Loss: 0.053313 | LR: 2.490967e-05 | Time: 22244.7s
+Step 136310 | Loss: 0.068939
+Step 136320 | Loss: 0.053619
+Step 136330 | Loss: 0.054247
+Step 136340 | Loss: 0.061753
+Step 136350 | Loss: 0.030033
+Step 136360 | Loss: 0.058001
+Step 136370 | Loss: 0.042100
+Step 136380 | Loss: 0.030506
+Step 136390 | Loss: 0.069405
+Step 136400 | Loss: 0.055558 | LR: 2.455323e-05 | Time: 22261.0s
+Step 136410 | Loss: 0.054140
+Step 136420 | Loss: 0.056021
+Step 136430 | Loss: 0.052445
+Step 136440 | Loss: 0.042906
+Step 136450 | Loss: 0.044291
+Step 136460 | Loss: 0.046172
+Step 136470 | Loss: 0.072124
+Step 136480 | Loss: 0.039101
+Step 136490 | Loss: 0.066540
+Step 136500 | Loss: 0.053768 | LR: 2.419925e-05 | Time: 22277.4s
+Step 136510 | Loss: 0.056773
+Step 136520 | Loss: 0.043717
+Step 136530 | Loss: 0.077359
+Step 136540 | Loss: 0.042184
+Step 136550 | Loss: 0.075399
+Step 136560 | Loss: 0.067384
+Step 136570 | Loss: 0.063759
+Step 136580 | Loss: 0.064766
+Step 136590 | Loss: 0.046407
+Step 136600 | Loss: 0.088564 | LR: 2.384775e-05 | Time: 22293.7s
+Step 136610 | Loss: 0.077414
+Step 136620 | Loss: 0.060305
+Step 136630 | Loss: 0.085320
+Step 136640 | Loss: 0.050399
+Step 136650 | Loss: 0.042617
+Step 136660 | Loss: 0.064135
+Step 136670 | Loss: 0.058969
+Step 136680 | Loss: 0.079006
+Step 136690 | Loss: 0.067255
+Step 136700 | Loss: 0.039794 | LR: 2.349871e-05 | Time: 22310.0s
+Step 136710 | Loss: 0.067256
+Step 136720 | Loss: 0.061457
+Step 136730 | Loss: 0.044442
+Step 136740 | Loss: 0.056268
+Step 136750 | Loss: 0.057248
+Step 136760 | Loss: 0.043462
+Step 136770 | Loss: 0.057227
+Step 136780 | Loss: 0.039331
+Step 136790 | Loss: 0.042439
+Step 136800 | Loss: 0.069677 | LR: 2.315215e-05 | Time: 22326.4s
+Step 136810 | Loss: 0.049574
+Step 136820 | Loss: 0.054467
+Step 136830 | Loss: 0.068815
+Step 136840 | Loss: 0.043343
+Step 136850 | Loss: 0.047590
+Step 136860 | Loss: 0.041711
+Step 136870 | Loss: 0.048465
+Step 136880 | Loss: 0.061157
+Step 136890 | Loss: 0.060208
+Step 136900 | Loss: 0.048766 | LR: 2.280807e-05 | Time: 22342.6s
+Step 136910 | Loss: 0.049251
+Step 136920 | Loss: 0.062197
+Step 136930 | Loss: 0.087775
+Step 136940 | Loss: 0.064080
+Step 136950 | Loss: 0.052675
+Step 136960 | Loss: 0.051833
+Step 136970 | Loss: 0.065025
+Step 136980 | Loss: 0.041228
+Step 136990 | Loss: 0.059898
+Step 137000 | Loss: 0.063650 | LR: 2.246647e-05 | Time: 22359.0s
+Step 137010 | Loss: 0.031604
+Step 137020 | Loss: 0.053076
+Step 137030 | Loss: 0.040658
+Step 137040 | Loss: 0.026573
+Step 137050 | Loss: 0.057420
+Step 137060 | Loss: 0.048021
+Step 137070 | Loss: 0.057082
+Step 137080 | Loss: 0.054398
+Step 137090 | Loss: 0.045471
+Step 137100 | Loss: 0.036090 | LR: 2.212735e-05 | Time: 22375.3s
+Step 137110 | Loss: 0.040615
+Step 137120 | Loss: 0.050275
+Step 137130 | Loss: 0.066412
+Step 137140 | Loss: 0.040750
+Step 137150 | Loss: 0.065822
+Step 137160 | Loss: 0.050466
+Step 137170 | Loss: 0.052449
+Step 137180 | Loss: 0.045729
+Step 137190 | Loss: 0.071980
+Step 137200 | Loss: 0.037446 | LR: 2.179073e-05 | Time: 22391.6s
+Step 137210 | Loss: 0.076344
+Step 137220 | Loss: 0.074127
+Step 137230 | Loss: 0.066892
+Step 137240 | Loss: 0.056310
+Step 137250 | Loss: 0.036398
+Step 137260 | Loss: 0.083901
+Step 137270 | Loss: 0.071227
+Step 137280 | Loss: 0.063185
+Step 137290 | Loss: 0.088404
+Step 137300 | Loss: 0.044338 | LR: 2.145659e-05 | Time: 22407.9s
+Step 137310 | Loss: 0.042371
+Step 137320 | Loss: 0.054987
+Step 137330 | Loss: 0.057708
+Step 137340 | Loss: 0.088059
+Step 137350 | Loss: 0.069856
+Step 137360 | Loss: 0.055136
+Step 137370 | Loss: 0.066592
+Step 137380 | Loss: 0.069578
+Step 137390 | Loss: 0.040661
+Step 137400 | Loss: 0.045233 | LR: 2.112495e-05 | Time: 22424.2s
+Step 137410 | Loss: 0.054718
+Step 137420 | Loss: 0.036496
+Step 137430 | Loss: 0.053064
+Step 137440 | Loss: 0.041032
+Step 137450 | Loss: 0.050167
+Step 137460 | Loss: 0.076807
+Step 137470 | Loss: 0.049604
+Step 137480 | Loss: 0.049886
+Step 137490 | Loss: 0.066526
+Step 137500 | Loss: 0.041082 | LR: 2.079580e-05 | Time: 22440.5s
+Step 137510 | Loss: 0.043678
+Step 137520 | Loss: 0.039835
+Step 137530 | Loss: 0.050481
+Step 137540 | Loss: 0.054441
+Step 137550 | Loss: 0.044845
+Step 137560 | Loss: 0.036080
+Step 137570 | Loss: 0.042628
+Step 137580 | Loss: 0.057081
+Step 137590 | Loss: 0.087430
+Step 137600 | Loss: 0.048743 | LR: 2.046916e-05 | Time: 22456.7s
+Step 137610 | Loss: 0.057703
+Step 137620 | Loss: 0.058855
+Step 137630 | Loss: 0.068726
+Step 137640 | Loss: 0.065403
+Step 137650 | Loss: 0.059594
+Step 137660 | Loss: 0.075513
+Step 137670 | Loss: 0.033265
+Step 137680 | Loss: 0.056634
+Step 137690 | Loss: 0.040542
+Step 137700 | Loss: 0.037807 | LR: 2.014501e-05 | Time: 22473.1s
+Step 137710 | Loss: 0.063045
+Step 137720 | Loss: 0.063432
+Step 137730 | Loss: 0.055411
+Step 137740 | Loss: 0.050959
+Step 137750 | Loss: 0.059343
+Step 137760 | Loss: 0.058078
+Step 137770 | Loss: 0.038362
+Step 137780 | Loss: 0.043509
+Step 137790 | Loss: 0.055454
+Step 137800 | Loss: 0.041442 | LR: 1.982337e-05 | Time: 22489.4s
+Step 137810 | Loss: 0.067098
+Step 137820 | Loss: 0.049306
+Step 137830 | Loss: 0.050880
+Step 137840 | Loss: 0.040189
+Step 137850 | Loss: 0.071300
+Step 137860 | Loss: 0.029089
+Step 137870 | Loss: 0.078069
+Step 137880 | Loss: 0.068699
+Step 137890 | Loss: 0.063204
+Step 137900 | Loss: 0.064896 | LR: 1.950424e-05 | Time: 22505.8s
+Step 137910 | Loss: 0.042696
+Step 137920 | Loss: 0.082477
+Step 137930 | Loss: 0.074335
+Step 137940 | Loss: 0.063738
+Step 137950 | Loss: 0.074891
+Step 137960 | Loss: 0.048807
+Step 137970 | Loss: 0.032444
+Step 137980 | Loss: 0.049919
+Step 137990 | Loss: 0.049585
+Step 138000 | Loss: 0.084288 | LR: 1.918763e-05 | Time: 22522.1s
+Step 138010 | Loss: 0.074990
+Step 138020 | Loss: 0.042506
+Step 138030 | Loss: 0.082540
+Step 138040 | Loss: 0.059421
+Step 138050 | Loss: 0.047679
+Step 138060 | Loss: 0.049150
+Step 138070 | Loss: 0.060139
+Step 138080 | Loss: 0.046336
+Step 138090 | Loss: 0.055277
+Step 138100 | Loss: 0.036144 | LR: 1.887352e-05 | Time: 22538.4s
+Step 138110 | Loss: 0.048111
+Step 138120 | Loss: 0.076013
+Step 138130 | Loss: 0.072491
+Step 138140 | Loss: 0.053986
+Step 138150 | Loss: 0.076760
+Step 138160 | Loss: 0.039045
+Step 138170 | Loss: 0.042771
+Step 138180 | Loss: 0.038065
+Step 138190 | Loss: 0.038182
+Step 138200 | Loss: 0.059447 | LR: 1.856193e-05 | Time: 22554.8s
+Step 138210 | Loss: 0.058520
+Step 138220 | Loss: 0.037931
+Step 138230 | Loss: 0.049205
+Step 138240 | Loss: 0.059949
+Step 138250 | Loss: 0.086669
+Step 138260 | Loss: 0.053787
+Step 138270 | Loss: 0.055252
+Step 138280 | Loss: 0.061421
+Step 138290 | Loss: 0.071212
+Step 138300 | Loss: 0.047916 | LR: 1.825287e-05 | Time: 22571.2s
+Step 138310 | Loss: 0.051330
+Step 138320 | Loss: 0.079532
+Step 138330 | Loss: 0.039406
+Step 138340 | Loss: 0.050004
+Step 138350 | Loss: 0.030115
+Step 138360 | Loss: 0.035522
+Step 138370 | Loss: 0.061518
+Step 138380 | Loss: 0.065566
+Step 138390 | Loss: 0.061270
+Step 138400 | Loss: 0.071890 | LR: 1.794632e-05 | Time: 22587.4s
+Step 138410 | Loss: 0.046033
+Step 138420 | Loss: 0.056766
+Step 138430 | Loss: 0.045900
+Step 138440 | Loss: 0.057483
+Step 138450 | Loss: 0.056455
+Step 138460 | Loss: 0.041145
+Step 138470 | Loss: 0.078658
+Step 138480 | Loss: 0.052915
+Step 138490 | Loss: 0.055110
+Step 138500 | Loss: 0.045330 | LR: 1.764230e-05 | Time: 22603.7s
+Step 138510 | Loss: 0.065494
+Step 138520 | Loss: 0.025356
+Step 138530 | Loss: 0.075170
+Step 138540 | Loss: 0.065914
+Step 138550 | Loss: 0.061157
+Step 138560 | Loss: 0.057170
+Step 138570 | Loss: 0.038063
+Step 138580 | Loss: 0.089628
+Step 138590 | Loss: 0.069928
+Step 138600 | Loss: 0.055412 | LR: 1.734081e-05 | Time: 22620.0s
+Step 138610 | Loss: 0.078184
+Step 138620 | Loss: 0.044584
+Step 138630 | Loss: 0.034678
+Step 138640 | Loss: 0.058941
+Step 138650 | Loss: 0.045454
+Step 138660 | Loss: 0.078460
+Step 138670 | Loss: 0.061197
+Step 138680 | Loss: 0.040641
+Step 138690 | Loss: 0.064089
+Step 138700 | Loss: 0.062591 | LR: 1.704185e-05 | Time: 22636.4s
+Step 138710 | Loss: 0.045599
+Step 138720 | Loss: 0.040419
+Step 138730 | Loss: 0.057324
+Step 138740 | Loss: 0.046196
+Step 138750 | Loss: 0.052625
+Step 138760 | Loss: 0.044457
+Step 138770 | Loss: 0.046768
+Step 138780 | Loss: 0.077546
+Step 138790 | Loss: 0.054532
+Step 138800 | Loss: 0.054719 | LR: 1.674542e-05 | Time: 22652.7s
+Step 138810 | Loss: 0.069447
+Step 138820 | Loss: 0.033745
+Step 138830 | Loss: 0.040558
+Step 138840 | Loss: 0.038430
+Step 138850 | Loss: 0.038144
+Step 138860 | Loss: 0.052443
+Step 138870 | Loss: 0.041688
+Step 138880 | Loss: 0.039606
+Step 138890 | Loss: 0.052278
+Step 138900 | Loss: 0.058608 | LR: 1.645153e-05 | Time: 22669.1s
+Step 138910 | Loss: 0.085947
+Step 138920 | Loss: 0.046645
+Step 138930 | Loss: 0.050414
+Step 138940 | Loss: 0.067582
+Step 138950 | Loss: 0.067509
+Step 138960 | Loss: 0.035791
+Step 138970 | Loss: 0.044567
+Step 138980 | Loss: 0.063687
+Step 138990 | Loss: 0.031347
+Step 139000 | Loss: 0.060494 | LR: 1.616017e-05 | Time: 22685.4s
+Step 139010 | Loss: 0.038252
+Step 139020 | Loss: 0.036999
+Step 139030 | Loss: 0.065927
+Step 139040 | Loss: 0.062686
+Step 139050 | Loss: 0.062525
+Step 139060 | Loss: 0.083389
+Step 139070 | Loss: 0.056719
+Step 139080 | Loss: 0.049378
+Step 139090 | Loss: 0.037580
+Step 139100 | Loss: 0.054732 | LR: 1.587136e-05 | Time: 22701.8s
+Step 139110 | Loss: 0.054411
+Step 139120 | Loss: 0.040289
+Step 139130 | Loss: 0.065492
+Step 139140 | Loss: 0.040901
+Step 139150 | Loss: 0.054852
+Step 139160 | Loss: 0.053489
+Step 139170 | Loss: 0.069062
+Step 139180 | Loss: 0.036104
+Step 139190 | Loss: 0.067546
+Step 139200 | Loss: 0.070981 | LR: 1.558509e-05 | Time: 22718.2s
+Step 139210 | Loss: 0.059474
+Step 139220 | Loss: 0.058181
+Step 139230 | Loss: 0.044700
+Step 139240 | Loss: 0.072488
+Step 139250 | Loss: 0.076793
+Step 139260 | Loss: 0.055300
+Step 139270 | Loss: 0.080790
+Step 139280 | Loss: 0.040922
+Step 139290 | Loss: 0.032718
+Step 139300 | Loss: 0.055865 | LR: 1.530137e-05 | Time: 22734.5s
+Step 139310 | Loss: 0.049140
+Step 139320 | Loss: 0.075186
+Step 139330 | Loss: 0.063133
+Step 139340 | Loss: 0.041765
+Step 139350 | Loss: 0.060503
+Step 139360 | Loss: 0.056790
+Step 139370 | Loss: 0.046143
+Step 139380 | Loss: 0.049425
+Step 139390 | Loss: 0.047623
+Step 139400 | Loss: 0.039023 | LR: 1.502020e-05 | Time: 22750.9s
+Step 139410 | Loss: 0.049721
+Step 139420 | Loss: 0.032747
+Step 139430 | Loss: 0.049763
+Step 139440 | Loss: 0.073470
+Step 139450 | Loss: 0.049146
+Step 139460 | Loss: 0.053682
+Step 139470 | Loss: 0.067230
+Step 139480 | Loss: 0.032194
+Step 139490 | Loss: 0.037151
+Step 139500 | Loss: 0.034783 | LR: 1.474158e-05 | Time: 22767.1s
+Step 139510 | Loss: 0.033549
+Step 139520 | Loss: 0.051427
+Step 139530 | Loss: 0.050908
+Step 139540 | Loss: 0.040101
+Step 139550 | Loss: 0.053023
+Step 139560 | Loss: 0.057090
+Step 139570 | Loss: 0.080532
+Step 139580 | Loss: 0.045309
+Step 139590 | Loss: 0.055149
+Step 139600 | Loss: 0.072372 | LR: 1.446551e-05 | Time: 22783.6s
+Step 139610 | Loss: 0.061121
+Step 139620 | Loss: 0.042317
+Step 139630 | Loss: 0.049844
+Step 139640 | Loss: 0.061953
+Step 139650 | Loss: 0.031607
+Step 139660 | Loss: 0.055213
+Step 139670 | Loss: 0.038851
+Step 139680 | Loss: 0.042098
+Step 139690 | Loss: 0.059233
+Step 139700 | Loss: 0.065888 | LR: 1.419200e-05 | Time: 22800.0s
+Step 139710 | Loss: 0.052781
+Step 139720 | Loss: 0.061422
+Step 139730 | Loss: 0.053914
+Step 139740 | Loss: 0.039136
+Step 139750 | Loss: 0.049895
+Step 139760 | Loss: 0.046482
+Step 139770 | Loss: 0.058205
+Step 139780 | Loss: 0.036136
+Step 139790 | Loss: 0.064064
+Step 139800 | Loss: 0.042245 | LR: 1.392104e-05 | Time: 22816.3s
+Step 139810 | Loss: 0.053199
+Step 139820 | Loss: 0.049247
+Step 139830 | Loss: 0.070764
+Step 139840 | Loss: 0.031655
+Step 139850 | Loss: 0.063487
+Step 139860 | Loss: 0.076451
+Step 139870 | Loss: 0.060110
+Step 139880 | Loss: 0.068005
+Step 139890 | Loss: 0.035898
+Step 139900 | Loss: 0.067841 | LR: 1.365265e-05 | Time: 22832.7s
+Step 139910 | Loss: 0.074298
+Step 139920 | Loss: 0.051065
+Step 139930 | Loss: 0.087055
+Step 139940 | Loss: 0.043875
+Step 139950 | Loss: 0.031473
+Step 139960 | Loss: 0.053216
+Step 139970 | Loss: 0.050462
+Step 139980 | Loss: 0.083741
+Step 139990 | Loss: 0.061013
+Step 140000 | Loss: 0.041297 | LR: 1.338683e-05 | Time: 22849.0s
+Step 140010 | Loss: 0.069891
+Step 140020 | Loss: 0.058983
+Step 140030 | Loss: 0.054962
+Step 140040 | Loss: 0.044865
+Step 140050 | Loss: 0.053235
+Step 140060 | Loss: 0.044750
+Step 140070 | Loss: 0.051373
+Step 140080 | Loss: 0.042715
+Step 140090 | Loss: 0.058133
+Step 140100 | Loss: 0.070073 | LR: 1.312356e-05 | Time: 22865.3s
+Step 140110 | Loss: 0.051108
+Step 140120 | Loss: 0.053569
+Step 140130 | Loss: 0.073373
+Step 140140 | Loss: 0.030895
+Step 140150 | Loss: 0.043792
+Step 140160 | Loss: 0.033296
+Step 140170 | Loss: 0.037972
+Step 140180 | Loss: 0.047834
+Step 140190 | Loss: 0.044872
+Step 140200 | Loss: 0.042549 | LR: 1.286287e-05 | Time: 22881.7s
+Step 140210 | Loss: 0.050299
+Step 140220 | Loss: 0.060611
+Step 140230 | Loss: 0.079828
+Step 140240 | Loss: 0.050483
+Step 140250 | Loss: 0.054709
+Step 140260 | Loss: 0.050317
+Step 140270 | Loss: 0.054140
+Step 140280 | Loss: 0.046871
+Step 140290 | Loss: 0.045457
+Step 140300 | Loss: 0.061323 | LR: 1.260475e-05 | Time: 22898.0s
+Step 140310 | Loss: 0.031271
+Step 140320 | Loss: 0.050896
+Step 140330 | Loss: 0.039021
+Step 140340 | Loss: 0.031889
+Step 140350 | Loss: 0.054719
+Step 140360 | Loss: 0.061820
+Step 140370 | Loss: 0.053181
+Step 140380 | Loss: 0.051828
+Step 140390 | Loss: 0.044324
+Step 140400 | Loss: 0.036810 | LR: 1.234920e-05 | Time: 22914.3s
+Step 140410 | Loss: 0.052473
+Step 140420 | Loss: 0.044275
+Step 140430 | Loss: 0.058665
+Step 140440 | Loss: 0.038700
+Step 140450 | Loss: 0.086695
+Step 140460 | Loss: 0.042124
+Step 140470 | Loss: 0.055352
+Step 140480 | Loss: 0.038297
+Step 140490 | Loss: 0.062630
+Step 140500 | Loss: 0.039159 | LR: 1.209622e-05 | Time: 22930.6s
+Step 140510 | Loss: 0.062013
+Step 140520 | Loss: 0.073001
+Step 140530 | Loss: 0.056638
+Step 140540 | Loss: 0.066868
+Step 140550 | Loss: 0.031659
+Step 140560 | Loss: 0.067443
+Step 140570 | Loss: 0.064580
+Step 140580 | Loss: 0.059745
+Step 140590 | Loss: 0.075096
+Step 140600 | Loss: 0.043750 | LR: 1.184583e-05 | Time: 22947.0s
+Step 140610 | Loss: 0.029741
+Step 140620 | Loss: 0.057091
+Step 140630 | Loss: 0.044039
+Step 140640 | Loss: 0.087869
+Step 140650 | Loss: 0.072285
+Step 140660 | Loss: 0.038034
+Step 140670 | Loss: 0.058033
+Step 140680 | Loss: 0.057635
+Step 140690 | Loss: 0.042726
+Step 140700 | Loss: 0.042746 | LR: 1.159801e-05 | Time: 22963.2s
+Step 140710 | Loss: 0.050743
+Step 140720 | Loss: 0.048320
+Step 140730 | Loss: 0.051953
+Step 140740 | Loss: 0.037888
+Step 140750 | Loss: 0.048065
+Step 140760 | Loss: 0.069510
+Step 140770 | Loss: 0.048759
+Step 140780 | Loss: 0.049871
+Step 140790 | Loss: 0.059122
+Step 140800 | Loss: 0.029362 | LR: 1.135278e-05 | Time: 22979.7s
+Step 140810 | Loss: 0.040410
+Step 140820 | Loss: 0.034742
+Step 140830 | Loss: 0.032603
+Step 140840 | Loss: 0.051311
+Step 140850 | Loss: 0.044392
+Step 140860 | Loss: 0.042738
+Step 140870 | Loss: 0.047460
+Step 140880 | Loss: 0.056590
+Step 140890 | Loss: 0.088955
+Step 140900 | Loss: 0.047099 | LR: 1.111012e-05 | Time: 22996.1s
+Step 140910 | Loss: 0.057688
+Step 140920 | Loss: 0.057626
+Step 140930 | Loss: 0.058282
+Step 140940 | Loss: 0.043700
+Step 140950 | Loss: 0.044387
+Step 140960 | Loss: 0.048124
+Step 140970 | Loss: 0.031884
+Step 140980 | Loss: 0.058361
+Step 140990 | Loss: 0.037813
+Step 141000 | Loss: 0.033429 | LR: 1.087006e-05 | Time: 23012.4s
+Step 141010 | Loss: 0.061596
+Step 141020 | Loss: 0.069562
+Step 141030 | Loss: 0.056152
+Step 141040 | Loss: 0.051510
+Step 141050 | Loss: 0.050733
+Step 141060 | Loss: 0.049501
+Step 141070 | Loss: 0.056258
+Step 141080 | Loss: 0.048506
+Step 141090 | Loss: 0.051545
+Step 141100 | Loss: 0.032927 | LR: 1.063259e-05 | Time: 23028.8s
+Step 141110 | Loss: 0.080666
+Step 141120 | Loss: 0.044968
+Step 141130 | Loss: 0.053117
+Step 141140 | Loss: 0.033146
+Step 141150 | Loss: 0.066857
+Step 141160 | Loss: 0.028000
+Step 141170 | Loss: 0.062897
+Step 141180 | Loss: 0.077707
+Step 141190 | Loss: 0.060097
+Step 141200 | Loss: 0.064088 | LR: 1.039770e-05 | Time: 23045.2s
+Step 141210 | Loss: 0.033543
+Step 141220 | Loss: 0.073928
+Step 141230 | Loss: 0.066694
+Step 141240 | Loss: 0.057734
+Step 141250 | Loss: 0.081685
+Step 141260 | Loss: 0.039768
+Step 141270 | Loss: 0.031782
+Step 141280 | Loss: 0.053813
+Step 141290 | Loss: 0.046271
+Step 141300 | Loss: 0.091642 | LR: 1.016541e-05 | Time: 23061.6s
+Step 141310 | Loss: 0.066332
+Step 141320 | Loss: 0.040691
+Step 141330 | Loss: 0.055422
+Step 141340 | Loss: 0.061818
+Step 141350 | Loss: 0.045035
+Step 141360 | Loss: 0.041432
+Step 141370 | Loss: 0.053438
+Step 141380 | Loss: 0.040742
+Step 141390 | Loss: 0.053547
+Step 141400 | Loss: 0.036219 | LR: 9.935711e-06 | Time: 23078.0s
+Step 141410 | Loss: 0.045285
+Step 141420 | Loss: 0.063092
+Step 141430 | Loss: 0.047640
+Step 141440 | Loss: 0.047812
+Step 141450 | Loss: 0.056304
+Step 141460 | Loss: 0.029172
+Step 141470 | Loss: 0.039904
+Step 141480 | Loss: 0.028041
+Step 141490 | Loss: 0.040268
+Step 141500 | Loss: 0.046422 | LR: 9.708611e-06 | Time: 23094.3s
+Step 141510 | Loss: 0.046660
+Step 141520 | Loss: 0.044454
+Step 141530 | Loss: 0.044317
+Step 141540 | Loss: 0.055723
+Step 141550 | Loss: 0.081093
+Step 141560 | Loss: 0.048305
+Step 141570 | Loss: 0.064185
+Step 141580 | Loss: 0.055258
+Step 141590 | Loss: 0.055738
+Step 141600 | Loss: 0.042371 | LR: 9.484109e-06 | Time: 23110.6s
+Step 141610 | Loss: 0.046597
+Step 141620 | Loss: 0.053076
+Step 141630 | Loss: 0.029766
+Step 141640 | Loss: 0.053974
+Step 141650 | Loss: 0.037537
+Step 141660 | Loss: 0.035444
+Step 141670 | Loss: 0.064664
+Step 141680 | Loss: 0.088737
+Step 141690 | Loss: 0.050170
+Step 141700 | Loss: 0.049400 | LR: 9.262209e-06 | Time: 23126.9s
+Step 141710 | Loss: 0.047286
+Step 141720 | Loss: 0.045541
+Step 141730 | Loss: 0.047862
+Step 141740 | Loss: 0.045577
+Step 141750 | Loss: 0.073954
+Step 141760 | Loss: 0.033617
+Step 141770 | Loss: 0.079351
+Step 141780 | Loss: 0.045781
+Step 141790 | Loss: 0.048637
+Step 141800 | Loss: 0.035186 | LR: 9.042911e-06 | Time: 23143.3s
+Step 141810 | Loss: 0.074962
+Step 141820 | Loss: 0.030127
+Step 141830 | Loss: 0.069271
+Step 141840 | Loss: 0.082891
+Step 141850 | Loss: 0.054531
+Step 141860 | Loss: 0.066159
+Step 141870 | Loss: 0.037162
+Step 141880 | Loss: 0.069514
+Step 141890 | Loss: 0.072722
+Step 141900 | Loss: 0.060998 | LR: 8.826219e-06 | Time: 23159.6s
+Step 141910 | Loss: 0.076497
+Step 141920 | Loss: 0.043468
+Step 141930 | Loss: 0.031983
+Step 141940 | Loss: 0.052898
+Step 141950 | Loss: 0.054276
+Step 141960 | Loss: 0.087898
+Step 141970 | Loss: 0.063969
+Step 141980 | Loss: 0.042798
+Step 141990 | Loss: 0.054783
+Step 142000 | Loss: 0.063538 | LR: 8.612133e-06 | Time: 23176.0s
+Step 142010 | Loss: 0.041353
+Step 142020 | Loss: 0.040152
+Step 142030 | Loss: 0.061174
+Step 142040 | Loss: 0.039154
+Step 142050 | Loss: 0.053272
+Step 142060 | Loss: 0.039237
+Step 142070 | Loss: 0.045476
+Step 142080 | Loss: 0.060877
+Step 142090 | Loss: 0.046664
+Step 142100 | Loss: 0.049729 | LR: 8.400656e-06 | Time: 23192.2s
+Step 142110 | Loss: 0.056786
+Step 142120 | Loss: 0.029272
+Step 142130 | Loss: 0.034821
+Step 142140 | Loss: 0.031299
+Step 142150 | Loss: 0.039806
+Step 142160 | Loss: 0.047093
+Step 142170 | Loss: 0.042624
+Step 142180 | Loss: 0.039766
+Step 142190 | Loss: 0.054729
+Step 142200 | Loss: 0.052713 | LR: 8.191790e-06 | Time: 23208.6s
+Step 142210 | Loss: 0.080321
+Step 142220 | Loss: 0.047964
+Step 142230 | Loss: 0.062720
+Step 142240 | Loss: 0.053252
+Step 142250 | Loss: 0.055894
+Step 142260 | Loss: 0.040121
+Step 142270 | Loss: 0.041888
+Step 142280 | Loss: 0.060150
+Step 142290 | Loss: 0.031491
+Step 142300 | Loss: 0.050570 | LR: 7.985537e-06 | Time: 23224.9s
+Step 142310 | Loss: 0.037374
+Step 142320 | Loss: 0.035484
+Step 142330 | Loss: 0.068214
+Step 142340 | Loss: 0.087068
+Step 142350 | Loss: 0.048292
+Step 142360 | Loss: 0.048253
+Step 142370 | Loss: 0.054425
+Step 142380 | Loss: 0.043944
+Step 142390 | Loss: 0.041857
+Step 142400 | Loss: 0.041973 | LR: 7.781897e-06 | Time: 23241.2s
+Step 142410 | Loss: 0.066813
+Step 142420 | Loss: 0.031306
+Step 142430 | Loss: 0.076323
+Step 142440 | Loss: 0.047835
+Step 142450 | Loss: 0.049951
+Step 142460 | Loss: 0.034282
+Step 142470 | Loss: 0.067802
+Step 142480 | Loss: 0.036882
+Step 142490 | Loss: 0.064386
+Step 142500 | Loss: 0.083756 | LR: 7.580874e-06 | Time: 23257.6s
+Step 142510 | Loss: 0.060880
+Step 142520 | Loss: 0.072806
+Step 142530 | Loss: 0.032979
+Step 142540 | Loss: 0.076946
+Step 142550 | Loss: 0.093704
+Step 142560 | Loss: 0.063520
+Step 142570 | Loss: 0.076880
+Step 142580 | Loss: 0.042713
+Step 142590 | Loss: 0.034766
+Step 142600 | Loss: 0.052849 | LR: 7.382469e-06 | Time: 23273.9s
+Step 142610 | Loss: 0.051164
+Step 142620 | Loss: 0.084834
+Step 142630 | Loss: 0.058874
+Step 142640 | Loss: 0.041258
+Step 142650 | Loss: 0.055977
+Step 142660 | Loss: 0.061412
+Step 142670 | Loss: 0.041663
+Step 142680 | Loss: 0.043018
+Step 142690 | Loss: 0.055853
+Step 142700 | Loss: 0.042418 | LR: 7.186684e-06 | Time: 23290.2s
+Step 142710 | Loss: 0.054265
+Step 142720 | Loss: 0.036758
+Step 142730 | Loss: 0.047194
+Step 142740 | Loss: 0.066952
+Step 142750 | Loss: 0.044638
+Step 142760 | Loss: 0.049542
+Step 142770 | Loss: 0.058288
+Step 142780 | Loss: 0.032788
+Step 142790 | Loss: 0.036265
+Step 142800 | Loss: 0.046531 | LR: 6.993520e-06 | Time: 23306.5s
+Step 142810 | Loss: 0.034817
+Step 142820 | Loss: 0.052756
+Step 142830 | Loss: 0.042976
+Step 142840 | Loss: 0.041051
+Step 142850 | Loss: 0.047540
+Step 142860 | Loss: 0.053581
+Step 142870 | Loss: 0.079939
+Step 142880 | Loss: 0.046229
+Step 142890 | Loss: 0.059020
+Step 142900 | Loss: 0.067651 | LR: 6.802980e-06 | Time: 23322.9s
+Step 142910 | Loss: 0.055332
+Step 142920 | Loss: 0.040133
+Step 142930 | Loss: 0.049307
+Step 142940 | Loss: 0.066937
+Step 142950 | Loss: 0.031743
+Step 142960 | Loss: 0.056203
+Step 142970 | Loss: 0.033531
+Step 142980 | Loss: 0.031644
+Step 142990 | Loss: 0.066642
+Step 143000 | Loss: 0.070370 | LR: 6.615064e-06 | Time: 23339.2s
+Step 143010 | Loss: 0.051524
+Step 143020 | Loss: 0.049805
+Step 143030 | Loss: 0.063866
+Step 143040 | Loss: 0.044959
+Step 143050 | Loss: 0.037219
+Step 143060 | Loss: 0.045154
+Step 143070 | Loss: 0.065758
+Step 143080 | Loss: 0.032298
+Step 143090 | Loss: 0.079324
+Step 143100 | Loss: 0.051627 | LR: 6.429775e-06 | Time: 23355.5s
+Step 143110 | Loss: 0.048806
+Step 143120 | Loss: 0.036435
+Step 143130 | Loss: 0.071132
+Step 143140 | Loss: 0.054115
+Step 143150 | Loss: 0.073219
+Step 143160 | Loss: 0.082122
+Step 143170 | Loss: 0.061348
+Step 143180 | Loss: 0.070383
+Step 143190 | Loss: 0.035142
+Step 143200 | Loss: 0.077446 | LR: 6.247115e-06 | Time: 23371.7s
+Step 143210 | Loss: 0.089272
+Step 143220 | Loss: 0.071009
+Step 143230 | Loss: 0.070848
+Step 143240 | Loss: 0.045033
+Step 143250 | Loss: 0.031981
+Step 143260 | Loss: 0.065042
+Step 143270 | Loss: 0.051688
+Step 143280 | Loss: 0.093632
+Step 143290 | Loss: 0.058882
+Step 143300 | Loss: 0.045311 | LR: 6.067084e-06 | Time: 23388.0s
+Step 143310 | Loss: 0.056892
+Step 143320 | Loss: 0.062269
+Step 143330 | Loss: 0.042864
+Step 143340 | Loss: 0.045930
+Step 143350 | Loss: 0.054476
+Step 143360 | Loss: 0.060014
+Step 143370 | Loss: 0.058880
+Step 143380 | Loss: 0.040367
+Step 143390 | Loss: 0.043600
+Step 143400 | Loss: 0.068665 | LR: 5.889685e-06 | Time: 23404.2s
+Step 143410 | Loss: 0.047812
+Step 143420 | Loss: 0.047110
+Step 143430 | Loss: 0.070455
+Step 143440 | Loss: 0.044416
+Step 143450 | Loss: 0.039483
+Step 143460 | Loss: 0.038124
+Step 143470 | Loss: 0.035077
+Step 143480 | Loss: 0.055342
+Step 143490 | Loss: 0.048452
+Step 143500 | Loss: 0.044143 | LR: 5.714919e-06 | Time: 23420.5s
+Step 143510 | Loss: 0.045155
+Step 143520 | Loss: 0.060482
+Step 143530 | Loss: 0.086923
+Step 143540 | Loss: 0.050480
+Step 143550 | Loss: 0.057480
+Step 143560 | Loss: 0.062251
+Step 143570 | Loss: 0.052969
+Step 143580 | Loss: 0.039050
+Step 143590 | Loss: 0.046065
+Step 143600 | Loss: 0.056717 | LR: 5.542788e-06 | Time: 23436.8s
+Step 143610 | Loss: 0.029448
+Step 143620 | Loss: 0.058111
+Step 143630 | Loss: 0.036245
+Step 143640 | Loss: 0.030627
+Step 143650 | Loss: 0.064314
+Step 143660 | Loss: 0.064466
+Step 143670 | Loss: 0.049301
+Step 143680 | Loss: 0.054326
+Step 143690 | Loss: 0.058381
+Step 143700 | Loss: 0.051340 | LR: 5.373293e-06 | Time: 23453.2s
+Step 143710 | Loss: 0.036128
+Step 143720 | Loss: 0.044698
+Step 143730 | Loss: 0.066618
+Step 143740 | Loss: 0.037555
+Step 143750 | Loss: 0.068698
+Step 143760 | Loss: 0.057691
+Step 143770 | Loss: 0.046247
+Step 143780 | Loss: 0.039409
+Step 143790 | Loss: 0.066537
+Step 143800 | Loss: 0.043945 | LR: 5.206436e-06 | Time: 23469.5s
+Step 143810 | Loss: 0.072899
+Step 143820 | Loss: 0.080827
+Step 143830 | Loss: 0.057579
+Step 143840 | Loss: 0.064046
+Step 143850 | Loss: 0.035330
+Step 143860 | Loss: 0.073104
+Step 143870 | Loss: 0.075179
+Step 143880 | Loss: 0.079875
+Step 143890 | Loss: 0.070697
+Step 143900 | Loss: 0.043067 | LR: 5.042218e-06 | Time: 23485.8s
+Step 143910 | Loss: 0.031164
+Step 143920 | Loss: 0.062166
+Step 143930 | Loss: 0.050400
+Step 143940 | Loss: 0.099089
+Step 143950 | Loss: 0.067866
+Step 143960 | Loss: 0.041689
+Step 143970 | Loss: 0.059103
+Step 143980 | Loss: 0.063585
+Step 143990 | Loss: 0.043391
+Step 144000 | Loss: 0.046226 | LR: 4.880641e-06 | Time: 23502.2s
+Step 144010 | Loss: 0.055561
+Step 144020 | Loss: 0.042484
+Step 144030 | Loss: 0.051913
+Step 144040 | Loss: 0.039538
+Step 144050 | Loss: 0.041713
+Step 144060 | Loss: 0.065399
+Step 144070 | Loss: 0.048026
+Step 144080 | Loss: 0.051041
+Step 144090 | Loss: 0.071526
+Step 144100 | Loss: 0.060902 | LR: 4.721706e-06 | Time: 23518.6s
+Step 144110 | Loss: 0.057012
+Step 144120 | Loss: 0.037885
+Step 144130 | Loss: 0.040213
+Step 144140 | Loss: 0.060329
+Step 144150 | Loss: 0.055692
+Step 144160 | Loss: 0.044296
+Step 144170 | Loss: 0.044375
+Step 144180 | Loss: 0.060452
+Step 144190 | Loss: 0.102272
+Step 144200 | Loss: 0.066160 | LR: 4.565415e-06 | Time: 23535.1s
+Step 144210 | Loss: 0.055463
+Step 144220 | Loss: 0.054911
+Step 144230 | Loss: 0.052477
+Step 144240 | Loss: 0.037007
+Step 144250 | Loss: 0.041965
+Step 144260 | Loss: 0.062060
+Step 144270 | Loss: 0.028869
+Step 144280 | Loss: 0.055173
+Step 144290 | Loss: 0.032201
+Step 144300 | Loss: 0.032881 | LR: 4.411769e-06 | Time: 23551.3s
+Step 144310 | Loss: 0.060556
+Step 144320 | Loss: 0.061786
+Step 144330 | Loss: 0.048519
+Step 144340 | Loss: 0.056880
+Step 144350 | Loss: 0.059944
+Step 144360 | Loss: 0.044342
+Step 144370 | Loss: 0.038930
+Step 144380 | Loss: 0.044452
+Step 144390 | Loss: 0.061086
+Step 144400 | Loss: 0.036958 | LR: 4.260769e-06 | Time: 23567.7s
+Step 144410 | Loss: 0.065782
+Step 144420 | Loss: 0.065633
+Step 144430 | Loss: 0.057906
+Step 144440 | Loss: 0.062141
+Step 144450 | Loss: 0.075936
+Step 144460 | Loss: 0.054665
+Step 144470 | Loss: 0.069267
+Step 144480 | Loss: 0.079807
+Step 144490 | Loss: 0.062363
+Step 144500 | Loss: 0.061421 | LR: 4.112417e-06 | Time: 23584.0s
+Step 144510 | Loss: 0.037107
+Step 144520 | Loss: 0.074501
+Step 144530 | Loss: 0.071579
+Step 144540 | Loss: 0.072476
+Step 144550 | Loss: 0.078568
+Step 144560 | Loss: 0.043967
+Step 144570 | Loss: 0.031735
+Step 144580 | Loss: 0.064427
+Step 144590 | Loss: 0.058249
+Step 144600 | Loss: 0.092411 | LR: 3.966713e-06 | Time: 23600.3s
+Step 144610 | Loss: 0.072189
+Step 144620 | Loss: 0.043512
+Step 144630 | Loss: 0.064301
+Step 144640 | Loss: 0.069266
+Step 144650 | Loss: 0.042142
+Step 144660 | Loss: 0.048813
+Step 144670 | Loss: 0.057887
+Step 144680 | Loss: 0.037993
+Step 144690 | Loss: 0.050402
+Step 144700 | Loss: 0.041152 | LR: 3.823661e-06 | Time: 23616.8s
+Step 144710 | Loss: 0.043081
+Step 144720 | Loss: 0.067630
+Step 144730 | Loss: 0.050625
+Step 144740 | Loss: 0.052086
+Step 144750 | Loss: 0.061129
+Step 144760 | Loss: 0.046205
+Step 144770 | Loss: 0.047159
+Step 144780 | Loss: 0.037874
+Step 144790 | Loss: 0.040709
+Step 144800 | Loss: 0.064185 | LR: 3.683259e-06 | Time: 23633.1s
+Step 144810 | Loss: 0.055234
+Step 144820 | Loss: 0.044615
+Step 144830 | Loss: 0.047952
+Step 144840 | Loss: 0.055159
+Step 144850 | Loss: 0.105140
+Step 144860 | Loss: 0.063508
+Step 144870 | Loss: 0.052984
+Step 144880 | Loss: 0.054891
+Step 144890 | Loss: 0.052832
+Step 144900 | Loss: 0.043895 | LR: 3.545511e-06 | Time: 23649.5s
+Step 144910 | Loss: 0.047354
+Step 144920 | Loss: 0.066274
+Step 144930 | Loss: 0.030145
+Step 144940 | Loss: 0.053557
+Step 144950 | Loss: 0.037182
+Step 144960 | Loss: 0.037197
+Step 144970 | Loss: 0.056667
+Step 144980 | Loss: 0.059736
+Step 144990 | Loss: 0.050621
+Step 145000 | Loss: 0.053010 | LR: 3.410417e-06 | Time: 23666.0s
+Step 145010 | Loss: 0.081770
+Step 145020 | Loss: 0.050129
+Step 145030 | Loss: 0.045661
+Step 145040 | Loss: 0.046720
+Step 145050 | Loss: 0.059160
+Step 145060 | Loss: 0.035661
+Step 145070 | Loss: 0.070491
+Step 145080 | Loss: 0.068263
+Step 145090 | Loss: 0.057541
+Step 145100 | Loss: 0.051996 | LR: 3.277978e-06 | Time: 23682.2s
+Step 145110 | Loss: 0.080073
+Step 145120 | Loss: 0.048053
+Step 145130 | Loss: 0.067933
+Step 145140 | Loss: 0.076505
+Step 145150 | Loss: 0.064816
+Step 145160 | Loss: 0.058791
+Step 145170 | Loss: 0.037252
+Step 145180 | Loss: 0.076736
+Step 145190 | Loss: 0.072740
+Step 145200 | Loss: 0.063923 | LR: 3.148196e-06 | Time: 23698.4s
+Step 145210 | Loss: 0.098197
+Step 145220 | Loss: 0.048848
+Step 145230 | Loss: 0.033331
+Step 145240 | Loss: 0.067172
+Step 145250 | Loss: 0.057943
+Step 145260 | Loss: 0.096658
+Step 145270 | Loss: 0.073760
+Step 145280 | Loss: 0.039651
+Step 145290 | Loss: 0.069448
+Step 145300 | Loss: 0.074047 | LR: 3.021071e-06 | Time: 23714.8s
+Step 145310 | Loss: 0.046206
+Step 145320 | Loss: 0.066807
+Step 145330 | Loss: 0.063101
+Step 145340 | Loss: 0.039180
+Step 145350 | Loss: 0.050251
+Step 145360 | Loss: 0.047396
+Step 145370 | Loss: 0.057676
+Step 145380 | Loss: 0.072243
+Step 145390 | Loss: 0.043986
+Step 145400 | Loss: 0.062036 | LR: 2.896606e-06 | Time: 23731.1s
+Step 145410 | Loss: 0.059611
+Step 145420 | Loss: 0.040714
+Step 145430 | Loss: 0.043512
+Step 145440 | Loss: 0.032124
+Step 145450 | Loss: 0.040576
+Step 145460 | Loss: 0.062952
+Step 145470 | Loss: 0.054153
+Step 145480 | Loss: 0.047217
+Step 145490 | Loss: 0.043757
+Step 145500 | Loss: 0.058062 | LR: 2.774800e-06 | Time: 23747.5s
+Step 145510 | Loss: 0.103252
+Step 145520 | Loss: 0.070906
+Step 145530 | Loss: 0.054383
+Step 145540 | Loss: 0.053609
+Step 145550 | Loss: 0.055065
+Step 145560 | Loss: 0.041308
+Step 145570 | Loss: 0.091497
+Step 145580 | Loss: 0.072750
+Step 145590 | Loss: 0.028717
+Step 145600 | Loss: 0.054510 | LR: 2.655655e-06 | Time: 23763.8s
+Step 145610 | Loss: 0.044903
+Step 145620 | Loss: 0.051277
+Step 145630 | Loss: 0.053766
+Step 145640 | Loss: 0.067417
+Step 145650 | Loss: 0.058219
+Step 145660 | Loss: 0.061973
+Step 145670 | Loss: 0.072986
+Step 145680 | Loss: 0.052439
+Step 145690 | Loss: 0.049702
+Step 145700 | Loss: 0.044851 | LR: 2.539173e-06 | Time: 23780.2s
+Step 145710 | Loss: 0.056938
+Step 145720 | Loss: 0.040283
+Step 145730 | Loss: 0.071382
+Step 145740 | Loss: 0.074235
+Step 145750 | Loss: 0.063664
+Step 145760 | Loss: 0.052252
+Step 145770 | Loss: 0.078996
+Step 145780 | Loss: 0.056463
+Step 145790 | Loss: 0.073518
+Step 145800 | Loss: 0.086027 | LR: 2.425353e-06 | Time: 23796.6s
+Step 145810 | Loss: 0.061884
+Step 145820 | Loss: 0.067417
+Step 145830 | Loss: 0.034975
+Step 145840 | Loss: 0.074423
+Step 145850 | Loss: 0.075583
+Step 145860 | Loss: 0.065194
+Step 145870 | Loss: 0.090292
+Step 145880 | Loss: 0.056476
+Step 145890 | Loss: 0.036377
+Step 145900 | Loss: 0.066393 | LR: 2.314198e-06 | Time: 23812.9s
+Step 145910 | Loss: 0.059818
+Step 145920 | Loss: 0.092291
+Step 145930 | Loss: 0.072751
+Step 145940 | Loss: 0.036857
+Step 145950 | Loss: 0.072059
+Step 145960 | Loss: 0.076895
+Step 145970 | Loss: 0.049047
+Step 145980 | Loss: 0.079593
+Step 145990 | Loss: 0.081924
+Step 146000 | Loss: 0.069829 | LR: 2.205708e-06 | Time: 23829.2s
+Step 146010 | Loss: 0.053831
+Step 146020 | Loss: 0.051737
+Step 146030 | Loss: 0.060561
+Step 146040 | Loss: 0.073735
+Step 146050 | Loss: 0.045729
+Step 146060 | Loss: 0.062310
+Step 146070 | Loss: 0.063850
+Step 146080 | Loss: 0.037095
+Step 146090 | Loss: 0.044298
+Step 146100 | Loss: 0.031371 | LR: 2.099883e-06 | Time: 23845.6s
+Step 146110 | Loss: 0.040549
+Step 146120 | Loss: 0.061574
+Step 146130 | Loss: 0.052012
+Step 146140 | Loss: 0.055281
+Step 146150 | Loss: 0.047545
+Step 146160 | Loss: 0.059828
+Step 146170 | Loss: 0.097512
+Step 146180 | Loss: 0.061536
+Step 146190 | Loss: 0.054398
+Step 146200 | Loss: 0.052334 | LR: 1.996726e-06 | Time: 23862.0s
+Step 146210 | Loss: 0.052236
+Step 146220 | Loss: 0.037684
+Step 146230 | Loss: 0.086428
+Step 146240 | Loss: 0.080400
+Step 146250 | Loss: 0.028159
+Step 146260 | Loss: 0.049799
+Step 146270 | Loss: 0.046551
+Step 146280 | Loss: 0.047742
+Step 146290 | Loss: 0.055781
+Step 146300 | Loss: 0.067558 | LR: 1.896237e-06 | Time: 23878.3s
+Step 146310 | Loss: 0.061822
+Step 146320 | Loss: 0.056000
+Step 146330 | Loss: 0.070324
+Step 146340 | Loss: 0.051805
+Step 146350 | Loss: 0.050605
+Step 146360 | Loss: 0.048247
+Step 146370 | Loss: 0.059763
+Step 146380 | Loss: 0.040881
+Step 146390 | Loss: 0.082694
+Step 146400 | Loss: 0.079081 | LR: 1.798417e-06 | Time: 23894.6s
+Step 146410 | Loss: 0.066494
+Step 146420 | Loss: 0.047001
+Step 146430 | Loss: 0.079675
+Step 146440 | Loss: 0.054805
+Step 146450 | Loss: 0.073383
+Step 146460 | Loss: 0.091501
+Step 146470 | Loss: 0.067842
+Step 146480 | Loss: 0.079686
+Step 146490 | Loss: 0.039813
+Step 146500 | Loss: 0.071529 | LR: 1.703267e-06 | Time: 23910.9s
+Step 146510 | Loss: 0.076698
+Step 146520 | Loss: 0.059065
+Step 146530 | Loss: 0.089032
+Step 146540 | Loss: 0.056711
+Step 146550 | Loss: 0.036798
+Step 146560 | Loss: 0.066524
+Step 146570 | Loss: 0.057384
+Step 146580 | Loss: 0.093673
+Step 146590 | Loss: 0.071566
+Step 146600 | Loss: 0.038410 | LR: 1.610787e-06 | Time: 23927.3s
+Step 146610 | Loss: 0.065163
+Step 146620 | Loss: 0.076238
+Step 146630 | Loss: 0.051709
+Step 146640 | Loss: 0.086924
+Step 146650 | Loss: 0.079246
+Step 146660 | Loss: 0.069644
+Step 146670 | Loss: 0.060373
+Step 146680 | Loss: 0.060629
+Step 146690 | Loss: 0.059726
+Step 146700 | Loss: 0.096384 | LR: 1.520979e-06 | Time: 23943.7s
+Step 146710 | Loss: 0.049138
+Step 146720 | Loss: 0.068865
+Step 146730 | Loss: 0.070177
+Step 146740 | Loss: 0.039721
+Step 146750 | Loss: 0.049149
+Step 146760 | Loss: 0.032906
+Step 146770 | Loss: 0.043132
+Step 146780 | Loss: 0.065396
+Step 146790 | Loss: 0.052201
+Step 146800 | Loss: 0.059285 | LR: 1.433843e-06 | Time: 23960.0s
+Step 146810 | Loss: 0.058431
+Step 146820 | Loss: 0.059890
+Step 146830 | Loss: 0.098102
+Step 146840 | Loss: 0.063358
+Step 146850 | Loss: 0.059931
+Step 146860 | Loss: 0.072631
+Step 146870 | Loss: 0.051607
+Step 146880 | Loss: 0.040850
+Step 146890 | Loss: 0.084460
+Step 146900 | Loss: 0.088077 | LR: 1.349380e-06 | Time: 23976.3s
+Step 146910 | Loss: 0.029323
+Step 146920 | Loss: 0.053128
+Step 146930 | Loss: 0.045065
+Step 146940 | Loss: 0.046459
+Step 146950 | Loss: 0.061008
+Step 146960 | Loss: 0.069464
+Step 146970 | Loss: 0.068765
+Step 146980 | Loss: 0.056068
+Step 146990 | Loss: 0.069537
+Step 147000 | Loss: 0.047709 | LR: 1.267591e-06 | Time: 23992.5s
+Step 147010 | Loss: 0.048856
+Step 147020 | Loss: 0.060338
+Step 147030 | Loss: 0.057336
+Step 147040 | Loss: 0.039593
+Step 147050 | Loss: 0.100960
+Step 147060 | Loss: 0.079166
+Step 147070 | Loss: 0.071469
+Step 147080 | Loss: 0.058853
+Step 147090 | Loss: 0.083474
+Step 147100 | Loss: 0.047799 | LR: 1.188476e-06 | Time: 24008.8s
+Step 147110 | Loss: 0.071707
+Step 147120 | Loss: 0.107509
+Step 147130 | Loss: 0.084227
+Step 147140 | Loss: 0.089883
+Step 147150 | Loss: 0.049873
+Step 147160 | Loss: 0.073785
+Step 147170 | Loss: 0.080543
+Step 147180 | Loss: 0.061580
+Step 147190 | Loss: 0.099214
+Step 147200 | Loss: 0.059260 | LR: 1.112037e-06 | Time: 24025.2s
+Step 147210 | Loss: 0.052405
+Step 147220 | Loss: 0.071302
+Step 147230 | Loss: 0.065928
+Step 147240 | Loss: 0.100555
+Step 147250 | Loss: 0.075751
+Step 147260 | Loss: 0.049914
+Step 147270 | Loss: 0.060666
+Step 147280 | Loss: 0.079556
+Step 147290 | Loss: 0.055744
+Step 147300 | Loss: 0.095728 | LR: 1.038274e-06 | Time: 24041.6s
+Step 147310 | Loss: 0.071414
+Step 147320 | Loss: 0.071949
+Step 147330 | Loss: 0.062655
+Step 147340 | Loss: 0.060052
+Step 147350 | Loss: 0.061646
+Step 147360 | Loss: 0.099973
+Step 147370 | Loss: 0.058361
+Step 147380 | Loss: 0.075146
+Step 147390 | Loss: 0.081679
+Step 147400 | Loss: 0.040810 | LR: 9.671866e-07 | Time: 24057.9s
+Step 147410 | Loss: 0.050833
+Step 147420 | Loss: 0.037452
+Step 147430 | Loss: 0.058960
+Step 147440 | Loss: 0.070120
+Step 147450 | Loss: 0.064979
+Step 147460 | Loss: 0.059507
+Step 147470 | Loss: 0.071819
+Step 147480 | Loss: 0.063029
+Step 147490 | Loss: 0.103190
+Step 147500 | Loss: 0.068808 | LR: 8.987770e-07 | Time: 24074.2s
+Step 147510 | Loss: 0.064314
+Step 147520 | Loss: 0.069043
+Step 147530 | Loss: 0.053285
+Step 147540 | Loss: 0.043931
+Step 147550 | Loss: 0.108195
+Step 147560 | Loss: 0.086498
+Step 147570 | Loss: 0.035903
+Step 147580 | Loss: 0.068104
+Step 147590 | Loss: 0.047074
+Step 147600 | Loss: 0.052750 | LR: 8.330451e-07 | Time: 24090.5s
+Step 147610 | Loss: 0.073382
+Step 147620 | Loss: 0.076698
+Step 147630 | Loss: 0.074731
+Step 147640 | Loss: 0.063722
+Step 147650 | Loss: 0.081275
+Step 147660 | Loss: 0.055333
+Step 147670 | Loss: 0.049832
+Step 147680 | Loss: 0.066109
+Step 147690 | Loss: 0.070345
+Step 147700 | Loss: 0.052265 | LR: 7.699917e-07 | Time: 24106.8s
+Step 147710 | Loss: 0.104157
+Step 147720 | Loss: 0.089390
+Step 147730 | Loss: 0.086970
+Step 147740 | Loss: 0.084160
+Step 147750 | Loss: 0.104062
+Step 147760 | Loss: 0.068075
+Step 147770 | Loss: 0.086090
+Step 147780 | Loss: 0.137962
+Step 147790 | Loss: 0.114967
+Step 147800 | Loss: 0.101252 | LR: 7.096172e-07 | Time: 24123.2s
+Step 147810 | Loss: 0.064781
+Step 147820 | Loss: 0.084812
+Step 147830 | Loss: 0.091808
+Step 147840 | Loss: 0.076227
+Step 147850 | Loss: 0.115599
+Step 147860 | Loss: 0.065303
+Step 147870 | Loss: 0.064454
+Step 147880 | Loss: 0.084691
+Step 147890 | Loss: 0.081594
+Step 147900 | Loss: 0.107178 | LR: 6.519223e-07 | Time: 24139.5s
+Step 147910 | Loss: 0.079426
+Step 147920 | Loss: 0.058728
+Step 147930 | Loss: 0.066449
+Step 147940 | Loss: 0.092469
+Step 147950 | Loss: 0.069574
+Step 147960 | Loss: 0.097607
+Step 147970 | Loss: 0.067588
+Step 147980 | Loss: 0.073131
+Step 147990 | Loss: 0.068608
+Step 148000 | Loss: 0.058706 | LR: 5.969074e-07 | Time: 24155.7s
+Step 148010 | Loss: 0.073691
+Step 148020 | Loss: 0.108866
+Step 148030 | Loss: 0.076067
+Step 148040 | Loss: 0.098283
+Step 148050 | Loss: 0.105514
+Step 148060 | Loss: 0.054751
+Step 148070 | Loss: 0.055045
+Step 148080 | Loss: 0.045982
+Step 148090 | Loss: 0.104856
+Step 148100 | Loss: 0.097018 | LR: 5.445730e-07 | Time: 24172.1s
+Step 148110 | Loss: 0.081136
+Step 148120 | Loss: 0.066437
+Step 148130 | Loss: 0.090259
+Step 148140 | Loss: 0.088960
+Step 148150 | Loss: 0.140018
+Step 148160 | Loss: 0.076433
+Step 148170 | Loss: 0.088164
+Step 148180 | Loss: 0.086977
+Step 148190 | Loss: 0.062877
+Step 148200 | Loss: 0.061646 | LR: 4.949196e-07 | Time: 24188.4s
+============================================================
+Training complete!
+Final loss: 0.172128
+Total time: 24188.8s (403.0 minutes)
+Time per step: 0.16s
